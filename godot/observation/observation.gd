@@ -39,6 +39,7 @@ var _yaw_goal := 0.0
 var _pitch_goal := 0.5
 var _distance_goal := 8.0
 var _dragging := false
+var _drag_button := MOUSE_BUTTON_NONE
 var _ui_scale := 1.0
 var _orbit_speed := 0.5
 var _state_index := 0
@@ -208,7 +209,7 @@ func _build_ui() -> void:
 	_status.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	box.add_child(_status)
 	var help := Label.new()
-	help.text = "ドラッグ / 2本指: 回す\nホイール / ピンチ: 寄る・引く\nO: 全景　C: 接写"
+	help.text = "左・右ドラッグ / 2本指: 回す\nホイール / ピンチ: 寄る・引く\nO: 全景　C: 接写"
 	help.add_theme_font_size_override("font_size", 13)
 	box.add_child(help)
 	_fps = Label.new()
@@ -262,8 +263,9 @@ func _input(event: InputEvent) -> void:
 		return
 	if not _dragging:
 		return
-	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and not event.pressed:
+	if event is InputEventMouseButton and event.button_index == _drag_button and not event.pressed:
 		_dragging = false
+		_drag_button = MOUSE_BUTTON_NONE
 		get_viewport().set_input_as_handled()
 	elif event is InputEventMouseMotion:
 		_orbit(event.screen_relative / _ui_scale)
@@ -296,8 +298,10 @@ func _unhandled_input(event: InputEvent) -> void:
 	var recognized := false
 	if event is InputEventMouseButton and event.pressed:
 		match event.button_index:
-			MOUSE_BUTTON_LEFT:
-				_dragging = true
+			MOUSE_BUTTON_LEFT, MOUSE_BUTTON_RIGHT:
+				if not _dragging:
+					_dragging = true
+					_drag_button = event.button_index
 				recognized = true
 			MOUSE_BUTTON_WHEEL_UP:
 				_distance_goal *= 0.92

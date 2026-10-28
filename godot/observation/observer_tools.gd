@@ -110,6 +110,7 @@ func _toggle_ui() -> void:
 	_panel.visible = not _panel.visible
 	_restore_button.visible = not _panel.visible
 	_dragging = false
+	_drag_button = MOUSE_BUTTON_NONE
 
 
 func _toggle_pause() -> void:
@@ -154,6 +155,7 @@ func _reset_observation() -> void:
 	_tree_choice.select(0)
 	_update_environment_visibility()
 	_dragging = false
+	_drag_button = MOUSE_BUTTON_NONE
 	_set_view("overview")
 
 
