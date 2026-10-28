@@ -127,6 +127,15 @@ godot/    Godot 4.6 の「蝉ビューア」
   - Claude Code はこの Mac の Blender 5.0.1 をコマンドラインで動かして .blend を編集・レンダーできる（v5〜v7 はこれで作成）
   - Godot は 4.6.2（/Applications/Godot.app）
 
+## 5.5 クラウド環境（Claude Code on the web）での作業メモ（2026-10-28・作業途中）
+- `$BPY_PYTHON`（/opt/tools/bpy/bin/python）は bpy が入っていなかった → `uv pip install --python /opt/tools/bpy/bin/python bpy==5.0.1` で入れて動いた（コンテナが作り直されると消える）
+- `$GODOT`（/opt/tools/godot）は存在しない。GitHub から Godot 4.6.2 を取ってくる操作は許可されなかったので未確認
+- GPU が無い（/dev/dri も無い）。EEVEE はソフトウェア描画で動くが1枚目に約43秒かかる
+- `render_check.py` を直した：`--engine=auto|eevee|cycles|workbench`（環境変数 `CHECK_ENGINE` でも可）。auto は Mac と GPU のある Linux で EEVEE、GPU の無い Linux で Cycles（CPU・32サンプル）。失敗したら EEVEE → Cycles → Workbench の順に切り替える。bpy モジュールからは `$BPY_PYTHON scripts/render_check.py <.blend> <出力フォルダ>` で動く
+  - v7 を Cycles で全部描いて EEVEE 版とほぼ同じ見た目になることを確認（約8分）。renders/v7 の既存画像は差し替えていない
+- **作業中**：`scripts/reference_compare.py`（写真と v7 を同じ縮尺にそろえ、部品ごとの輪郭を写真に重ねる）。書いたが**まだ一度も動かしていない**。次はこれを動かして `renders/v7/` に比較画像を出し、形の気になる点を報告する
+  - 目で測った途中結果（ref_top.jpg、全長80mm にそろえた値）：頭の幅 写真17mm／v7 30mm、中胸の幅 写真19mm／v7 27mm、翅の左右の幅 写真35mm／v7 33mm。**頭と胸が写真の約1.4〜1.8倍太い**。翅は写真より短く、付け根が後ろ寄り
+
 ## 6. 次にやること
 1. ビューアで7つのアクションを見て、動きの直したいところを決める
    ```

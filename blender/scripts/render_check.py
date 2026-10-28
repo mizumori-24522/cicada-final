@@ -2,18 +2,31 @@
 #
 # 使い方:
 #   Blender -b <リグ入り.blend> --python render_check.py -- <出力フォルダ> [アクション名 ...]
+#   $BPY_PYTHON render_check.py <リグ入り.blend> <出力フォルダ> [アクション名 ...]   （bpy モジュールで動かす場合）
+#
+# 描画方式: --engine=auto|eevee|cycles|workbench（既定 auto。環境変数 CHECK_ENGINE でも指定できる）
+#   auto は macOS / Windows と、GPU のある Linux では EEVEE。GPU の無い Linux（クラウド環境など）では
+#   Cycles を CPU で使う。EEVEE がソフトウェア描画だと1枚目に40秒以上かかるため。
+#   描画に失敗したら EEVEE → Cycles → Workbench の順に切り替える
 #
 # 出力: top/side/three_quarter/bottom.png（静止ポーズ）と、
 #       actions_three_quarter.png / actions_side.png（行=アクション、列=時間）
 
 import bpy
+import glob
 import math
 import os
 import sys
 import numpy as np
 from mathutils import Vector
 
-argv = sys.argv[sys.argv.index("--") + 1:]
+argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else sys.argv[1:]
+ENGINE = os.environ.get("CHECK_ENGINE", "auto").lower()
+for a in [a for a in argv if a.startswith("--engine=")]:
+    ENGINE = a.split("=", 1)[1].lower()
+    argv.remove(a)
+if argv and argv[0].endswith(".blend"):            # bpy モジュールのときは .blend を自分で開く
+    bpy.ops.wm.open_mainfile(filepath=os.path.abspath(argv.pop(0)))
 OUT = argv[0]
 ONLY = argv[1:]
 os.makedirs(OUT, exist_ok=True)
@@ -26,7 +39,36 @@ ad = arm.animation_data if arm else None
 ground_z = min((o.matrix_world @ v.co).z for o in bpy.data.objects
                if o.type == 'MESH' and o.name.startswith("Leg_") for v in o.data.vertices)
 
-scene.render.engine = 'BLENDER_EEVEE'
+
+def has_gpu():
+    if sys.platform != "linux":
+        return True
+    return glob.glob("/dev/dri/renderD*") != [] or os.path.exists("/dev/nvidia0")
+
+
+def use_engine(name):
+    if name == "eevee":
+        scene.render.engine = 'BLENDER_EEVEE'
+    elif name == "cycles":
+        scene.render.engine = 'CYCLES'
+        scene.cycles.device = 'CPU'
+        scene.cycles.samples = 32
+        scene.cycles.use_denoising = True
+        scene.cycles.max_bounces = 4
+    else:
+        scene.render.engine = 'BLENDER_WORKBENCH'
+        scene.display.shading.light = 'STUDIO'
+        scene.display.shading.color_type = 'MATERIAL'
+    print("CHECK_ENGINE", scene.render.engine)
+
+
+ENGINES = ["eevee", "cycles", "workbench"]
+if ENGINE == "auto":
+    ENGINE = "eevee" if has_gpu() else "cycles"
+if ENGINE not in ENGINES:
+    sys.exit(f"--engine は auto / eevee / cycles / workbench のどれか: {ENGINE}")
+FALLBACK = ENGINES[ENGINES.index(ENGINE) + 1:]
+use_engine(ENGINE)
 scene.render.resolution_x = scene.render.resolution_y = SIZE
 scene.render.resolution_percentage = 100
 scene.render.image_settings.file_format = 'PNG'
@@ -76,7 +118,20 @@ VIEWS = {
 
 def render(path):
     scene.render.filepath = path
-    bpy.ops.render.render(write_still=True)
+    while True:
+        if os.path.exists(path):
+            os.remove(path)
+        try:
+            bpy.ops.render.render(write_still=True)
+            if os.path.exists(path):
+                return
+            err = "画像が書き出されなかった"
+        except RuntimeError as e:
+            err = e
+        if not FALLBACK:
+            raise RuntimeError(f"どの描画方式でも描けなかった: {err}")
+        print("CHECK_FALLBACK", scene.render.engine, err)
+        use_engine(FALLBACK.pop(0))
 
 
 def load(path):
