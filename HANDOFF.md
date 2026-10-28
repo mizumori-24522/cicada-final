@@ -1,3 +1,7 @@
+> **2026-10-28 作業中：Codex**
+> 120案の第1段階（環境素材の小範囲移行・Godot観察シーン）に着手。
+> [担当・競合を避けるルール](docs/development/WORK_ALLOCATION.md) と [120案](docs/development/DEVELOPMENT_BACKLOG.md) を先に確認。以下はv7までの経緯。
+
 # 🪲 蝉Final 引き継ぎメモ（2026-10-13 時点・v7 まで）
 
 Claude Code / Codex どちらが読んでも作業を続けられるように、ここまでの経緯・ルール・次の作業をまとめたもの。
