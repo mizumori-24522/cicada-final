@@ -38,6 +38,7 @@ Godotエディタでは `motion_observation.tscn` を選んでF6。元ビュー�
 - 模擬AnimationPlayerによる移動制御：**208条件成功**。30／60fpsでの到着、落下高さの単調減少、有限姿勢、取り消し、未知の足場・動作の拒否を確認。
 - 実際のGLBによるheadless検証：**足場・飛行・落下の10項目成功**。3足場の位置・有限姿勢、幹への到着とIdle、地面への到着とOnBackを確認。元の33骨・7動作・寸法検証も成功。
 - 描画起動：**既存13項目の入力確認成功**。別途F／Dでの移動開始・着地・OnBackの4項目も成功。
+- 簡単な床・幹のfixtureでも、3足場の取得と球sweepによる壁・床での停止を確認（`checks/stage3_godot/perch_checks.log`）。
 - Mac／Godot 4.6.2／Mobile・Metal。保存画像2880×1800px（論理1440×900）。この試作では性能計測を採取していないため、reportのframe_msが0でも高速化の意味ではない。
 
 結果は [描画レポート](checks/stage3_godot/report.json)、[実モデル検証ログ](checks/stage3_godot/validate.log)。画像は同フォルダの `perch_stump.png`、`perch_trunk.png`、`perch_ground.png`、`flight_midpoint.png`、`flight_landed.png`、`fall_midpoint.png`、`fall_onback.png`、`final.png`、`dead.png`。

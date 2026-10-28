@@ -1,3 +1,7 @@
+> **作業中：第4段階／Codex／2026-10-28**
+> ブランチ `codex/observation-stage4`。`godot/observation/` の観察UI・写真保存・一時停止・リセットと、草の停止用時計を担当。原本のモデル・リグ・音声・ゲームルールは変更しない。
+> Claudeは `docs/audio/` または `docs/gameplay/` を別担当で進められる。
+
 > **第3段階の区切り：Codex／2026-10-28**
 > ブランチ `codex/observation-stage3`。3足場と飛行／落下、カメラの地面・幹への接触を追加。検証と保存を終えた状態をmainへ統合する。
 > 次は第4段階の観察UI・撮影・一時停止。Claudeは `docs/audio/` または `docs/gameplay/` を別担当で進められる。

@@ -1,3 +1,5 @@
+> **Codexが第4段階を作業中**：観察UI・撮影・一時停止・リセット。範囲は [担当表](docs/development/WORK_ALLOCATION.md)。
+
 > **最新：動作観察 v003（2026-10-28）**
 > 切り株・幹・地面への配置、足場間の飛行、落下から仰向け、接写の追従を追加。実モデル・13入力・208制御条件を確認。
 > 起動は `godot/observation/動作観察を開く.command`。[第3段階の記録](docs/development/OBSERVATION_STAGE3.md)。
