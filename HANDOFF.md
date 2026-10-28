@@ -1,3 +1,5 @@
+> **Codexが第6段階を作業中**：同じ構図で昼／夕方の光を比較するシーン。範囲は [担当表](docs/development/WORK_ALLOCATION.md)。
+
 > **最新：観察 v005（2026-10-28）**
 > 視点のしおり3枠・表示設定の保存・不正設定からの復帰を追加。実機3分間の飛行／落下／リセット反復を確認。
 > 起動は `godot/observation/しおり付き観察を開く.command`。[第5段階の記録](docs/development/OBSERVATION_STAGE5.md)。

@@ -1,3 +1,7 @@
+> **作業中：第6段階／Codex／2026-10-28**
+> ブランチ `codex/observation-stage6`。`godot/observation/light_compare.*` と確認画像で昼／夕方を比較。既存設定形式・モデル・リグ・音声は変更しない。
+> Claudeは `docs/audio/` または `docs/gameplay/` を別担当で進められる。
+
 > **第5段階の区切り：Codex／2026-10-28**
 > ブランチ `codex/observation-stage5`。視点しおり・表示設定保存・不正値復帰・3分間の確認を完了。
 > 次は昼／夕方の光の比較。Claudeは `docs/audio/` または `docs/gameplay/` を別担当で進められる。
