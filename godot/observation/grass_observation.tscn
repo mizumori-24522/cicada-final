@@ -1,0 +1,13 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://observation/light_compare.tscn" id="1_scene"]
+[ext_resource type="Script" path="res://observation/grass_observation.gd" id="2_script"]
+[ext_resource type="Script" path="res://observation/grass_patch_v007.gd" id="3_grass"]
+
+[node name="Observation" instance=ExtResource("1_scene")]
+script = ExtResource("2_script")
+title_text = "蝉Final 観察 v007"
+
+[node name="Grass" parent="."]
+script = ExtResource("3_grass")
+density = 32.0
