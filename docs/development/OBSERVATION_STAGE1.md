@@ -108,3 +108,9 @@ Blenderの練習はひとつだけ：新環境blendを開き、アウトライ�
 描画試験で、ピンチと2本指スワイプが二重に反映されることを検出した。Godot 4.6.2の公式ソース `core/input/input.cpp` ではGestureの配送と末尾の共通配送があり、この環境では同一元イベントが2回届いた。Window.window_inputで元イベントIDごとに一度だけ適用し、Viewport側の変換コピーは消費する。別々の同じ値の操作は両方有効にする。UI上の操作では視点を動かさない。テストの期待値を半分にして回避してはいない。
 
 参照：[Godot 4.6.2のInput実装](https://github.com/godotengine/godot/blob/4.6.2-stable/core/input/input.cpp)。既存main.gdは今回の担当外なので変更していない。
+
+## 最終確認と統合
+
+2026-10-28、普段の `/Users/mizumori/cicada-final` へ統合後、ダブルクリック用commandと同じ実行経路で初回インポート→描画起動→13項目の入力確認→9画像保存を再確認。終了コード0、errors/warningsは空。結果は `checks/canonical_launch_v001.json`。元の動作ビューアでも7画像の撮影とドラッグ解除確認が成功した。
+
+このMac（Apple M2、Godot 4.6.2、Mobile/Metal）では2880×1800pxの画像を保存。レポートのviewport_pixelsは論理サイズ1440×900。実測フレーム時間の平均は約18.8ms、p95は約17.5msで、固定60fpsの達成宣言ではない。大木・草の負荷を含まない基準値として使う。

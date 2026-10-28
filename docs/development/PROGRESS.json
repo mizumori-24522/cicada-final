@@ -31,5 +31,7 @@
     "source_hash_unchanged": true,
     "existing_viewer_drag_check": "passed",
     "errors": []
-  }
+  },
+  "main_integrated": true,
+  "canonical_launcher_verified": true
 }
