@@ -1,3 +1,7 @@
+> **作業中：第3段階／Codex／2026-10-28**
+> ブランチ `codex/observation-stage3`。`godot/observation/` の新しい動作シーンと、足場・飛行・落下の制御を担当。環境v001/v002と蝉v7の原本は変更しない。
+> Claudeは引き続き `docs/audio/` または `docs/gameplay/` を別担当で進められる。
+
 > **第2段階の区切り：Codex／2026-10-28**
 > ブランチ：`codex/observation-stage2`。対象は `godot/observation/`、`godot/models/environment/`、`blender/environment/`、環境書き出し用スクリプト、`docs/development/`。
 > 草原・大木の移行と計測を完了。次は第3段階の足場と移動。Claudeは `docs/audio/`、`docs/gameplay/` を別担当で進められる。蝉v7・既存ビューア・リグ生成コードは今回も変更しない。
