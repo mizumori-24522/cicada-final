@@ -89,8 +89,8 @@
     "normal_input_and_accumulation_restored": true,
     "display_test_screen": "MacBook内蔵（screen 1）"
   },
-  "main_integrated": false,
-  "canonical_launcher_verified": false,
+  "main_integrated": true,
+  "canonical_launcher_verified": true,
   "scope_notes": {
     "011": "木全体の比較と部品別面数を実施。部品別の時間計測は未実施。",
     "016": "草束は1メッシュの向き・大きさ・明度違い。複数種類はこれから。",
