@@ -209,7 +209,7 @@ func _build_ui() -> void:
 	_status.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	box.add_child(_status)
 	var help := Label.new()
-	help.text = "左・右ドラッグ / 2本指: 回す\nホイール / ピンチ: 寄る・引く\nO: 全景　C: 接写"
+	help.text = "右ドラッグ / 2本指: 回す\n左クリック: ボタン操作\nホイール / ピンチ: 寄る・引く\nO: 全景　C: 接写"
 	help.add_theme_font_size_override("font_size", 13)
 	box.add_child(help)
 	_fps = Label.new()
@@ -298,7 +298,7 @@ func _unhandled_input(event: InputEvent) -> void:
 	var recognized := false
 	if event is InputEventMouseButton and event.pressed:
 		match event.button_index:
-			MOUSE_BUTTON_LEFT, MOUSE_BUTTON_RIGHT:
+			MOUSE_BUTTON_RIGHT:
 				if not _dragging:
 					_dragging = true
 					_drag_button = event.button_index
@@ -544,8 +544,8 @@ func _input_smoke() -> void:
 	var inside := Vector2(40, 60)
 	_set_view("closeup")
 	var press := InputEventMouseButton.new()
-	press.button_index = MOUSE_BUTTON_LEFT
-	press.button_mask = MOUSE_BUTTON_MASK_LEFT
+	press.button_index = MOUSE_BUTTON_RIGHT
+	press.button_mask = MOUSE_BUTTON_MASK_RIGHT
 	press.pressed = true
 	press.position = outside
 	_parse_test_input(press)
@@ -553,7 +553,7 @@ func _input_smoke() -> void:
 	_record_input_check("drag_started_outside_panel", _dragging, _dragging, true)
 	var before_yaw := _yaw_goal
 	var motion := InputEventMouseMotion.new()
-	motion.button_mask = MOUSE_BUTTON_MASK_LEFT
+	motion.button_mask = MOUSE_BUTTON_MASK_RIGHT
 	motion.position = inside
 	motion.relative = Vector2(-20, 0)
 	motion.screen_relative = motion.relative * _ui_scale

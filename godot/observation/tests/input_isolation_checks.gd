@@ -15,15 +15,15 @@ func _run() -> void:
 	var errors: Array = []
 	for i in 30:
 		var press := InputEventMouseButton.new()
-		press.button_index = MOUSE_BUTTON_LEFT
-		press.button_mask = MOUSE_BUTTON_MASK_LEFT
+		press.button_index = MOUSE_BUTTON_RIGHT
+		press.button_mask = MOUSE_BUTTON_MASK_RIGHT
 		press.pressed = true
 		press.position = scene.get_viewport().get_visible_rect().end - Vector2(48, 48)
 		scene._parse_test_input(press)
 		await process_frame
 		var before: float = scene._yaw_goal
 		var motion := InputEventMouseMotion.new()
-		motion.button_mask = MOUSE_BUTTON_MASK_LEFT
+		motion.button_mask = MOUSE_BUTTON_MASK_RIGHT
 		motion.position = Vector2(40, 60)
 		motion.relative = Vector2(-20, 0)
 		motion.screen_relative = motion.relative * scene._ui_scale
@@ -47,7 +47,7 @@ func _run() -> void:
 	# 判定区間の外では、タグなしの通常入力もその場で処理される。
 	var normal_press := InputEventMouseButton.new()
 	normal_press.position = scene.get_viewport().get_visible_rect().end - Vector2(48, 48)
-	normal_press.button_index = MOUSE_BUTTON_LEFT
+	normal_press.button_index = MOUSE_BUTTON_RIGHT
 	normal_press.pressed = true
 	Input.parse_input_event(normal_press)
 	Input.flush_buffered_events()
