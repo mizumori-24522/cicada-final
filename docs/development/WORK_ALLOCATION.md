@@ -1,10 +1,10 @@
 # 作業担当と引き継ぎ
 
-2026-10-28：Codex作業中。
+2026-10-28：Codexの第1段階・最小観察シーンを実装。確認後にmainへ統合。次の作業開始時は最新のgitとこの記録を読む。
 
-## Codexの範囲
+## 今回Codexが変更した範囲
 
-- ブランチ予定：`codex/observation-stage1`。原本のmainとは分離した作業フォルダを使う。
+- 制作ブランチ：`codex/observation-stage1`。原本のmainとは分離した作業フォルダを使う。
 - 追加するファイル：`godot/observation/`、`godot/models/environment/`、`blender/environment/`、`blender/scripts/export_observation_environment.py`、`docs/development/`。
 - 共通ファイルはHANDOFF.mdとREADME.mdの案内だけ。既存main.gd、蝉v7、リグ生成コード、動作ビューアは編集しない。
 - 目標：地面・切り株・蝉の観察シーン、全景／接写、素材の点検・出力手順、確認画像。
@@ -19,3 +19,13 @@
 - 蝉の造形・動作を変えるなら新しい版と専用ブランチで作り、`godot/models/aburazemi.glb` の差し替えはCodex作業の統合後にする。
 
 同じファイルを並行保存しない。担当が分からないファイルは変更前に最新HANDOFFを確認。完成時はテスト結果と未完了を記録し、この担当欄を更新する。
+
+## 区切り後の担当
+
+この区切りがmainに統合されていれば、未保存の作業や実行中の長期処理は残していない。次の環境作業は「第2段階：大木・草の試験導入」。着手する担当は、先に自分のブランチと対象ファイルを追記する。
+
+Claudeへの依頼例：
+
+> 最新のAGENTS.mdとHANDOFF.mdを読んで、`docs/audio/` にアブラゼミの鳴き声の候補・利用条件・SingとFinalの使い分けを整理してください。Codexが作った `godot/observation/` と環境素材、既存モデルは編集しないでください。音源は未確定ならリンクで残してください。
+
+> または、`docs/gameplay/` に「観察」「環境への間接操作」から1〜2案を短く比較するメモを作ってください。ルールを本編へ実装する前に比較材料を残してください。

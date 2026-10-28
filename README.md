@@ -11,3 +11,17 @@
 ```bash
 /Applications/Godot.app/Contents/MacOS/Godot --path godot
 ```
+
+## 2026-10-28：環境付き観察試作 v001
+
+地面・切り株・蝉を一緒に見る最初の観察シーンを追加。既存ビューアとは別に起動できる。草と大木の導入は次の段階。
+
+Macでは `godot/observation/観察試作を開く.command` をダブルクリック。または：
+
+```sh
+/Applications/Godot.app/Contents/MacOS/Godot --path godot res://observation/observation.tscn
+```
+
+- [操作・検証結果・残り](docs/development/OBSERVATION_STAGE1.md)
+- [120案の開発計画](docs/development/DEVELOPMENT_BACKLOG.md)
+- [担当・競合を避ける記録](docs/development/WORK_ALLOCATION.md)

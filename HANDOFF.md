@@ -1,6 +1,8 @@
-> **2026-10-28 作業中：Codex**
-> 120案の第1段階（環境素材の小範囲移行・Godot観察シーン）に着手。
-> [担当・競合を避けるルール](docs/development/WORK_ALLOCATION.md) と [120案](docs/development/DEVELOPMENT_BACKLOG.md) を先に確認。以下はv7までの経緯。
+> **最新の進捗：2026-10-28／環境付き観察試作 v001**
+> 地面約8m区画・切り株・蝉をGodotへ導入。全景／接写と7動作を確認。
+> 起動・検証・残り：[第1段階の記録](docs/development/OBSERVATION_STAGE1.md)。
+> 担当と並行作業：[WORK_ALLOCATION.md](docs/development/WORK_ALLOCATION.md)。全計画：[120案](docs/development/DEVELOPMENT_BACKLOG.md)。
+> 以下は蝉モデルv7までの経緯。環境の作業は別名・別シーンで追加し、元モデルと既存ビューアを保っている。
 
 # 🪲 蝉Final 引き継ぎメモ（2026-10-13 時点・v7 まで）
 

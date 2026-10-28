@@ -1,0 +1,35 @@
+{
+  "date": "2026-10-28",
+  "milestone": "環境付き観察試作 v001（第1段階の最小区画）",
+  "status": "verified",
+  "completed": [
+    "003",
+    "004",
+    "006",
+    "021",
+    "022",
+    "023"
+  ],
+  "partial": [
+    "001",
+    "002",
+    "005",
+    "007",
+    "008",
+    "009",
+    "010",
+    "031",
+    "034"
+  ],
+  "other_items": "未着手または今回の対象外。101以降は採用未定。",
+  "details": "OBSERVATION_STAGE1.md",
+  "next": "第2段階：大木1本・草の小区画をGodotへ試験導入し、同条件で計測",
+  "verification": {
+    "input_checks": 13,
+    "passed": 13,
+    "bone_pose_samples": 693,
+    "source_hash_unchanged": true,
+    "existing_viewer_drag_check": "passed",
+    "errors": []
+  }
+}
