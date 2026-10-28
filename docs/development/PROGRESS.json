@@ -87,6 +87,6 @@
     "source_hash_unchanged": true,
     "errors": []
   },
-  "main_integrated": false,
-  "canonical_launcher_verified": false
+  "main_integrated": true,
+  "canonical_launcher_verified": true
 }
