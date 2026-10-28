@@ -1,0 +1,15 @@
+{
+  "Wing_HL": true,
+  "Wing_FL": true,
+  "Wing_HR": true,
+  "Wing_FR": true,
+  "Abdomen": true,
+  "Operculum_L": true,
+  "Operculum_R": true,
+  "Leg_L1": true,
+  "Leg_L2": true,
+  "Leg_L3": true,
+  "Leg_R1": true,
+  "Leg_R2": true,
+  "Leg_R3": true
+}
