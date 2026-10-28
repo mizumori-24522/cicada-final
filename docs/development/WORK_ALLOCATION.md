@@ -1,3 +1,7 @@
+> **作業中：第7段階／Codex／2026-10-29**
+> ブランチ `codex/observation-stage7`。草3種類・足元の配置・同構図の負荷比較をv007へ追加。対象は `godot/observation/` と `docs/development/`。過去の草・モデル・原本は維持。
+> 他担当は `docs/audio/` または `docs/gameplay/` で別作業を進められる。
+
 # 作業担当と引き継ぎ
 
 2026-10-28：Codexは第1〜6段階を実装・検証して保存。mainへ統合した区切りを次の担当へ渡す。音源と本編ルールは未導入。
