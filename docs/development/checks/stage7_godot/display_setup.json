@@ -1,0 +1,21 @@
+{
+  "confirmed_by": "CoreGraphics CGGetActiveDisplayList / CGDisplayIsBuiltin",
+  "active_displays": [
+    {
+      "index": 0,
+      "built_in": true,
+      "logical_bounds": [
+        0,
+        0,
+        1710,
+        1112
+      ]
+    }
+  ],
+  "godot_window_screen": 0,
+  "godot_window_position_pixels": [
+    270,
+    212
+  ],
+  "note": "今回の確認時はMacBook内蔵1画面のみ。LG接続時の番号1から構成が変わっている。"
+}

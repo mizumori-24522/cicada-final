@@ -1,12 +1,14 @@
 {
-  "date": "2026-10-28",
-  "milestone": "観察 v006（昼・夕方の同構図比較）",
+  "date": "2026-10-29",
+  "milestone": "観察 v007（草3種類・足元の配置・描画比較）",
   "status": "verified",
   "completed": [
     "003",
     "004",
     "006",
     "012",
+    "016",
+    "017",
     "018",
     "019",
     "021",
@@ -52,8 +54,6 @@
     "013",
     "014",
     "015",
-    "016",
-    "017",
     "020",
     "027",
     "035",
@@ -65,6 +65,7 @@
     "050",
     "062",
     "066",
+    "067",
     "070",
     "073",
     "078",
@@ -74,27 +75,30 @@
     "096"
   ],
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
-  "details": "OBSERVATION_STAGE6.md",
-  "next": "草束の複数種類／部位別の木の負荷計測／音源条件整理。遊び方は選定してから実装",
+  "details": "OBSERVATION_STAGE7.md",
+  "next": "木の部位別負荷計測・幹と切り株の接写表現・音源条件整理。遊び方は選定してから実装",
   "verification": {
-    "input_checks": 13,
-    "light_checks": 63,
-    "light_images": 8,
-    "previous_tools_checks": 25,
+    "grass_variants_headless_checks": 131,
+    "legacy_grass_clock_checks": 23,
+    "camera_handler_checks": 11,
     "real_model_motion_checks": 10,
-    "soak_seconds_previous_stage": 180.034,
+    "real_model_grass_type_checks": 3,
+    "input_checks": 13,
+    "grass_render_checks": 17,
+    "gpu_transform_readback": "全6設定でCPU生成値と全instance照合成功",
+    "comparison_cases": 8,
     "source_hash_unchanged": true,
     "errors": [],
-    "input_isolation_drag_trials": 30,
-    "normal_input_and_accumulation_restored": true,
-    "display_test_screen": "MacBook内蔵（screen 1）"
+    "display_test_screen": "MacBook内蔵のみの構成でscreen 0（CoreGraphics確認）",
+    "visible_test_launches": 1
   },
   "main_integrated": true,
   "canonical_launcher_verified": true,
   "scope_notes": {
     "011": "木全体の比較と部品別面数を実施。部品別の時間計測は未実施。",
-    "016": "草束は1メッシュの向き・大きさ・明度違い。複数種類はこれから。",
-    "017": "区画・密度・seed・除外配置を実装。種類の指定はこれから。",
-    "076": "導入済みの蝉移動・骨・草を停止。音は未導入。"
+    "016": "v007で短草・長草・広葉の草株の3形状を実装。",
+    "017": "v007で種類指定・混合、密度とseed、除外範囲、境界の密度減衰を実装。",
+    "076": "導入済みの蝉移動・骨・草を停止。音は未導入。",
+    "067": "草の境界密度・種類・風量をなだらかにした。土と草の色境界・地面模様の調整は残る。"
   }
 }

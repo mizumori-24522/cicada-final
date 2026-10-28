@@ -1,8 +1,8 @@
 # 蝉Final（cicada-final）
 
-**最新は観察 v006です。** Finderで `godot/observation/光を比べる観察を開く.command` をダブルクリック。
-[初めて開くときの案内](docs/development/START_HERE.md)に操作と保存先をまとめています。
-[昼・夕方の比較画像と検証](docs/development/OBSERVATION_STAGE6.md)、[引き継ぎ](HANDOFF.md)も参照できます。以下には各段階の記録を残しています。
+**最新は観察 v007です。** Finderで `godot/observation/草原の足元を観察する.command` をダブルクリック。
+Gで足元へ寄り、詳細欄で草3種類と従来版を切り替えられます。
+[初めて開くときの案内](docs/development/START_HERE.md)、[第7段階の画像・実測・検証](docs/development/OBSERVATION_STAGE7.md)、[引き継ぎ](HANDOFF.md)を参照できます。以下には各段階の記録を残しています。
 
 
 蝉（アブラゼミ）の最期を描く PC ゲームの制作リポジトリ。タイトルは「セミファイナル」＝仰向けで死んだふりをして、近づくと暴れる蝉との掛け言葉。
