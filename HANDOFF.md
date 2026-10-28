@@ -1,3 +1,5 @@
+> **第2段階を作業中（Codex）**：大木1本・草の小区画・3視点・負荷比較を追加中。担当は [WORK_ALLOCATION.md](docs/development/WORK_ALLOCATION.md)。
+
 > **最新の進捗：2026-10-28／環境付き観察試作 v001**
 > 地面約8m区画・切り株・蝉をGodotへ導入。全景／接写と7動作を確認。
 > 起動・検証・残り：[第1段階の記録](docs/development/OBSERVATION_STAGE1.md)。

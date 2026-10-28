@@ -1,3 +1,7 @@
+> **作業中：第2段階／Codex／2026-10-28**
+> ブランチ：`codex/observation-stage2`。対象は `godot/observation/`、`godot/models/environment/`、`blender/environment/`、環境書き出し用スクリプト、`docs/development/`。
+> 草原・大木の移行と計測を進める。Claudeは `docs/audio/`、`docs/gameplay/` を別担当で進められる。蝉v7・既存ビューア・リグ生成コードは今回も変更しない。
+
 # 作業担当と引き継ぎ
 
 2026-10-28：Codexの第1段階・最小観察シーンを実装・検証し、mainへ統合済み。次の作業開始時は最新のgitとこの記録を読む。
