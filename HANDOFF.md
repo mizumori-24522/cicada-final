@@ -1,3 +1,5 @@
+> **Codexが第5段階を作業中**：視点のしおり・表示設定保存・設定異常からの復帰。範囲は [担当表](docs/development/WORK_ALLOCATION.md)。
+
 > **最新：観察 v004（2026-10-28）**
 > 撮影P・一時停止Space・UI非表示H・リセットRと詳細欄の折りたたみを追加。写真は実機2880×1800px、停止中もカメラと撮影を使える。
 > 起動は `godot/observation/蝉Final観察を開く.command`。[第4段階の記録](docs/development/OBSERVATION_STAGE4.md)。

@@ -1,3 +1,7 @@
+> **作業中：第5段階／Codex／2026-10-28**
+> ブランチ `codex/observation-stage5`。`godot/observation/` の視点しおり、表示設定保存と異常値復帰を担当。音声・本編ルール・モデル原本は変更しない。
+> Claudeは `docs/audio/` または `docs/gameplay/` を別担当で進められる。
+
 > **第4段階の区切り：Codex／2026-10-28**
 > ブランチ `codex/observation-stage4`。観察UI・撮影・一時停止・リセットを実装し、実機検証済み。`godot/observation/` の新シーンと、草を止める時計を更新。
 > 次は視点のしおり・設定保存。Claudeは `docs/audio/` または `docs/gameplay/` を別担当で進められる。
