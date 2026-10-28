@@ -25,3 +25,9 @@ Macでは `godot/observation/観察試作を開く.command` をダブルクリ�
 - [操作・検証結果・残り](docs/development/OBSERVATION_STAGE1.md)
 - [120案の開発計画](docs/development/DEVELOPMENT_BACKLOG.md)
 - [担当・競合を避ける記録](docs/development/WORK_ALLOCATION.md)
+
+## 草原観察 v002
+
+大木1本・草の小区画・全景／接写／見上げを追加。`godot/observation/草原観察を開く.command` をダブルクリックで起動。
+
+[第2段階の進捗・比較結果](docs/development/OBSERVATION_STAGE2.md)。元の木と軽量木、草の表示を切り替えて確認できる。

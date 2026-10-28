@@ -1,0 +1,1742 @@
+{
+  "version": "v002",
+  "source_name": "SemiFinal_Meadow_Kusunoki_v003.blend",
+  "source_sha256": "3cafe1cc02f0480cb69298031f5122394e17f80975fe15e913e7edb232d24b68",
+  "units": "metres",
+  "conversion": "Blender (x,y,z) -> Godot (x,z,-y)",
+  "scope": "36m草原＋切り株・小物＋大木（原型／軽量比較）。草はGodot側MultiMesh。",
+  "cicada": {
+    "anchor": [
+      -0.85,
+      0.3320139,
+      0.32
+    ],
+    "yaw_rad": -0.44999998807907104,
+    "expected_bones": 33,
+    "expected_actions": [
+      "Idle",
+      "Sing",
+      "Fly",
+      "Fall",
+      "OnBack",
+      "Final",
+      "Dead"
+    ],
+    "expected_durations_seconds": {
+      "Idle": 4.0,
+      "Sing": 3.0,
+      "Fly": 0.4,
+      "Fall": 1.0,
+      "OnBack": 4.0,
+      "Final": 2.0,
+      "Dead": 1.0
+    },
+    "expected_size_m": [
+      0.0634160041809082,
+      0.025693804025650024,
+      0.08619049191474915
+    ]
+  },
+  "cameras": {
+    "overview": {
+      "position": [
+        17,
+        16,
+        24
+      ],
+      "target": [
+        -2,
+        7.5,
+        -3
+      ],
+      "fov_deg": 40
+    },
+    "closeup": {
+      "position": [
+        -0.64,
+        0.5020139,
+        0.58
+      ],
+      "target": [
+        -0.85,
+        0.3370139,
+        0.32
+      ],
+      "fov_deg": 35
+    },
+    "upward": {
+      "position": [
+        -2.9,
+        0.691,
+        -1.55
+      ],
+      "target": [
+        -3,
+        6.3,
+        -4.1
+      ],
+      "fov_deg": 75
+    }
+  },
+  "environment_meshes": [
+    {
+      "name": "MeadowGround",
+      "vertices": 10201,
+      "faces": 10000
+    },
+    {
+      "name": "Trail pebble",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.001",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.002",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.003",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.004",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.005",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.006",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.007",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.008",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.009",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.010",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.011",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.012",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.013",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.014",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.015",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.016",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.017",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.018",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.019",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.020",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.021",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.022",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.023",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.024",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.025",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.026",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.027",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.028",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.029",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.030",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.031",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.032",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.033",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.034",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.035",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.036",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.037",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.038",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Trail pebble.039",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.001",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.002",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.003",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.004",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.005",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.006",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.007",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.008",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.009",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.001",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.010",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.011",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.012",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.013",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.014",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.002",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.015",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.016",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.017",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.018",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.019",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.003",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.020",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.021",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.022",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.023",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.024",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.004",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.025",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.026",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.027",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.028",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.029",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.005",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.030",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.031",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.032",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.033",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.034",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.006",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.035",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.036",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.037",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.038",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.039",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.007",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.040",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.041",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.042",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.043",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.044",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.008",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.045",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.046",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.047",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.048",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.049",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.009",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.050",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.051",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.052",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.053",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.054",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.010",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.055",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.056",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.057",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.058",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.059",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.011",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.060",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.061",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.062",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.063",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.064",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.012",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.065",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.066",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.067",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.068",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.069",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.013",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.070",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.071",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.072",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.073",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.074",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.014",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.075",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.076",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.077",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.078",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.079",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.015",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.080",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.081",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.082",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.083",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.084",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.016",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.085",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.086",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.087",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.088",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.089",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.017",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.090",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.091",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.092",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.093",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.094",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.018",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.095",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.096",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.097",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.098",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.099",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.019",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.100",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.101",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.102",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.103",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.104",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.020",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.105",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.106",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.107",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.108",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.109",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.021",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.110",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.111",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.112",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.113",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.114",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.022",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.115",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.116",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.117",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.118",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.119",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.023",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.120",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.121",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.122",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.123",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.124",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.024",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.125",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.126",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.127",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.128",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.129",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.025",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.130",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.131",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.132",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.133",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.134",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.026",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.135",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.136",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.137",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.138",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.139",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.027",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.140",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.141",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.142",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.143",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.144",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.028",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.145",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.146",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.147",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.148",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.149",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.029",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.150",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.151",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.152",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.153",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.154",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.030",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.155",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.156",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.157",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.158",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.159",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.031",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.160",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.161",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.162",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.163",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.164",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.032",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.165",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.166",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.167",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.168",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.169",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.033",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.170",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.171",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.172",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.173",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.174",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.034",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.175",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.176",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.177",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.178",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.179",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.035",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.180",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.181",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.182",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.183",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.184",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.036",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.185",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.186",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.187",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.188",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower petal.189",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Wildflower heart.037",
+      "vertices": 12,
+      "faces": 20
+    },
+    {
+      "name": "Distant meadow rise",
+      "vertices": 162,
+      "faces": 320
+    },
+    {
+      "name": "Distant meadow rise.001",
+      "vertices": 162,
+      "faces": 320
+    },
+    {
+      "name": "Distant meadow rise.002",
+      "vertices": 162,
+      "faces": 320
+    },
+    {
+      "name": "Stump / growth ring_mesh",
+      "vertices": 384,
+      "faces": 384
+    },
+    {
+      "name": "Stump / growth ring.001_mesh",
+      "vertices": 384,
+      "faces": 384
+    },
+    {
+      "name": "Stump / growth ring.002_mesh",
+      "vertices": 384,
+      "faces": 384
+    },
+    {
+      "name": "Stump / growth ring.003_mesh",
+      "vertices": 384,
+      "faces": 384
+    },
+    {
+      "name": "Wildflower stem_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.001_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.002_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.003_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.004_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.005_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.006_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.007_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.008_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.009_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.010_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.011_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.012_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.013_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.014_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.015_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.016_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.017_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.018_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.019_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.020_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.021_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.022_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.023_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.024_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.025_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.026_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.027_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.028_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.029_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.030_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.031_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.032_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.033_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.034_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.035_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.036_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Wildflower stem.037_mesh",
+      "vertices": 24,
+      "faces": 12
+    },
+    {
+      "name": "Cicada perch / small old stump_mesh",
+      "vertices": 84,
+      "faces": 72
+    }
+  ],
+  "known_limitations": [
+    "細枝は単純色近似",
+    "葉の透過・SSSは未移植、両面不透明色",
+    "樹皮の凹凸は色ベイクのみ",
+    "軽量版は葉半数・平面4tri、細い葉柄・樹皮片を省略"
+  ],
+  "environment": {
+    "expected_bounds": {
+      "position": [
+        -28.0,
+        -5.5,
+        -37.0
+      ],
+      "size": [
+        62.0,
+        7.599999904632568,
+        53.0
+      ]
+    }
+  },
+  "tree_bounds": {
+    "reference": {
+      "position": [
+        -12.743281364440918,
+        -0.4151470959186554,
+        -12.983860969543457
+      ],
+      "size": [
+        19.79825210571289,
+        17.50367546081543,
+        18.114587783813477
+      ]
+    },
+    "game": {
+      "position": [
+        -12.69731330871582,
+        -0.4151470959186554,
+        -12.983860969543457
+      ],
+      "size": [
+        19.721881866455078,
+        17.487260818481445,
+        18.114587783813477
+      ]
+    }
+  },
+  "tree_metrics": {
+    "reference": {
+      "faces": 683802,
+      "vertices": 782174,
+      "objects": 5,
+      "bounds": {
+        "position": [
+          -12.743281364440918,
+          -0.4151470959186554,
+          -12.983860969543457
+        ],
+        "size": [
+          19.79825210571289,
+          17.50367546081543,
+          18.114587783813477
+        ]
+      },
+      "triangles": 838152
+    },
+    "game": {
+      "faces": 219951,
+      "vertices": 291677,
+      "objects": 3,
+      "bounds": {
+        "position": [
+          -12.69731330871582,
+          -0.4151470959186554,
+          -12.983860969543457
+        ],
+        "size": [
+          19.721881866455078,
+          17.487260818481445,
+          18.114587783813477
+        ]
+      },
+      "triangles": 250899
+    }
+  }
+}

@@ -3,14 +3,19 @@ extends Node3D
 ## --observation-validate は構造検証、--observation-captures=<絶対パス> は描画確認。
 
 const MODEL_PATH := "res://models/aburazemi.glb"
-const MANIFEST_PATH := "res://models/environment/observation_manifest_v001.json"
-const ENVIRONMENT_PATH := "res://models/environment/observation_environment_v001.glb"
+@export_file("*.json") var manifest_path := "res://models/environment/observation_manifest_v001.json"
+@export_file("*.glb") var environment_path := "res://models/environment/observation_environment_v001.glb"
 const SETTINGS_PATH := "user://observation.cfg"
 const STATES := [
 	["Idle", "とまる", 0.0], ["Sing", "鳴く", 0.0], ["Fly", "飛ぶ", 0.07],
 	["Fall", "落ちる", 0.07], ["OnBack", "仰向け", 0.0],
 	["Final", "セミファイナル", 0.0], ["Dead", "動かない", 0.0],
 ]
+
+@export var title_text := "蝉Final 観察試作 v001"
+@export var max_orbit_distance := 20.0
+
+var _ui_box: VBoxContainer
 
 @onready var _camera: Camera3D = $Camera3D
 @onready var _cicada: Node3D = $Cicada
@@ -83,12 +88,12 @@ func _load_settings() -> void:
 
 
 func _load_manifest() -> void:
-	if not FileAccess.file_exists(MANIFEST_PATH):
-		_errors.append("配置情報がありません: " + MANIFEST_PATH)
+	if not FileAccess.file_exists(manifest_path):
+		_errors.append("配置情報がありません: " + manifest_path)
 		return
-	var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(MANIFEST_PATH))
+	var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(manifest_path))
 	if not parsed is Dictionary:
-		_errors.append("配置情報を読めません: " + MANIFEST_PATH)
+		_errors.append("配置情報を読めません: " + manifest_path)
 		return
 	_manifest = parsed
 	var ci: Dictionary = _manifest.get("cicada", {})
@@ -148,10 +153,11 @@ func _build_ui() -> void:
 		margin.add_theme_constant_override("margin_" + side, 12)
 	panel.add_child(margin)
 	var box := VBoxContainer.new()
+	_ui_box = box
 	box.add_theme_constant_override("separation", 6)
 	margin.add_child(box)
 	var title := Label.new()
-	title.text = "蝉Final 観察試作 v001"
+	title.text = title_text
 	title.add_theme_font_size_override("font_size", 20)
 	box.add_child(title)
 	var views := HBoxContainer.new()
@@ -224,7 +230,7 @@ func _set_view(key: String) -> void:
 	var info: Dictionary = cameras[key]
 	_target = _vec(info.get("target", [0, 0, 0]))
 	var offset := _vec(info.get("position", [3, 3, 5])) - _target
-	_distance = clampf(offset.length(), 0.08, 20.0)
+	_distance = clampf(offset.length(), 0.08, max_orbit_distance)
 	_yaw = atan2(offset.x, offset.z)
 	_pitch = asin(clampf(offset.y / maxf(offset.length(), 0.001), -1, 1))
 	_yaw_goal = _yaw
@@ -265,7 +271,7 @@ func _window_gesture_input(event: InputEvent) -> void:
 	if _panel and _panel.get_global_rect().has_point(logical_position):
 		return
 	if event is InputEventMagnifyGesture:
-		_distance_goal = clampf(_distance_goal / maxf(event.factor, 0.01), 0.08, 20.0)
+		_distance_goal = clampf(_distance_goal / maxf(event.factor, 0.01), 0.08, max_orbit_distance)
 	else:
 		_orbit(-event.delta / 0.03)
 
@@ -295,7 +301,7 @@ func _unhandled_input(event: InputEvent) -> void:
 			if index >= 0 and index < STATES.size():
 				_set_state(index)
 				recognized = true
-	_distance_goal = clampf(_distance_goal, 0.08, 20.0)
+	_distance_goal = clampf(_distance_goal, 0.08, max_orbit_distance)
 	if recognized:
 		# 処理済みのジェスチャーが別の入力経路へ伝わって二重に適用されるのを防ぐ。
 		get_viewport().set_input_as_handled()
@@ -303,7 +309,7 @@ func _unhandled_input(event: InputEvent) -> void:
 
 func _orbit(moved: Vector2) -> void:
 	_yaw_goal -= moved.x * deg_to_rad(_orbit_speed)
-	_pitch_goal = clampf(_pitch_goal + moved.y * deg_to_rad(_orbit_speed), deg_to_rad(6), deg_to_rad(85))
+	_pitch_goal = clampf(_pitch_goal + moved.y * deg_to_rad(_orbit_speed), deg_to_rad(-85 if _view_name == "upward" else 6), deg_to_rad(85))
 
 
 func _process(delta: float) -> void:
@@ -365,8 +371,8 @@ func _report() -> Dictionary:
 		mean /= _frame_ms.size()
 		p95 = sorted[mini(int(ceil(sorted.size() * 0.95)) - 1, sorted.size() - 1)]
 	return {
-		"scene": scene_file_path, "model_path": MODEL_PATH, "environment_path": ENVIRONMENT_PATH,
-		"manifest_path": MANIFEST_PATH, "errors": _errors, "warnings": _warnings,
+		"scene": scene_file_path, "model_path": MODEL_PATH, "environment_path": environment_path,
+		"manifest_path": manifest_path, "errors": _errors, "warnings": _warnings,
 		"bone_count": _skeleton.get_bone_count() if _skeleton else 0, "animations_seconds": durations,
 		"environment_bounds": _box_dict(_bounds(_environment)), "cicada_bounds": _box_dict(_bounds(_cicada)),
 		"cameras": _manifest.get("cameras", {}), "node_count": get_tree().get_node_count(),
@@ -519,7 +525,7 @@ func _input_smoke() -> void:
 	wheel.pressed = true
 	Input.parse_input_event(wheel)
 	await get_tree().process_frame
-	var expected_distance := clampf(before_distance * 0.92, 0.08, 20.0)
+	var expected_distance := clampf(before_distance * 0.92, 0.08, max_orbit_distance)
 	_record_input_check("wheel_zoom", absf(_distance_goal - expected_distance) < 0.00001, _distance_goal, expected_distance)
 	before_distance = _distance_goal
 	var pinch := InputEventMagnifyGesture.new()
@@ -527,7 +533,7 @@ func _input_smoke() -> void:
 	pinch.factor = 2.0
 	Input.parse_input_event(pinch)
 	await get_tree().process_frame
-	expected_distance = clampf(before_distance / 2.0, 0.08, 20.0)
+	expected_distance = clampf(before_distance / 2.0, 0.08, max_orbit_distance)
 	_record_input_check("pinch_zoom", absf(_distance_goal - expected_distance) < 0.00001, _distance_goal, expected_distance)
 	before_yaw = _yaw_goal
 	var pan := InputEventPanGesture.new()

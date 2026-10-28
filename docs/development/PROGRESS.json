@@ -1,14 +1,28 @@
 {
   "date": "2026-10-28",
-  "milestone": "環境付き観察試作 v001（第1段階の最小区画）",
+  "milestone": "草原観察 v002（大木・草区画・3視点）",
   "status": "verified",
   "completed": [
     "003",
     "004",
     "006",
+    "011",
+    "012",
+    "013",
+    "015",
+    "016",
+    "017",
+    "019",
     "021",
     "022",
-    "023"
+    "023",
+    "024",
+    "025",
+    "028",
+    "030",
+    "031",
+    "063",
+    "081"
   ],
   "partial": [
     "001",
@@ -18,20 +32,27 @@
     "008",
     "009",
     "010",
-    "031",
-    "034"
+    "014",
+    "018",
+    "020",
+    "026",
+    "027",
+    "033",
+    "034",
+    "062",
+    "083"
   ],
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
-  "details": "OBSERVATION_STAGE1.md",
-  "next": "第2段階：大木1本・草の小区画をGodotへ試験導入し、同条件で計測",
+  "details": "OBSERVATION_STAGE2.md",
+  "next": "第3段階：幹・地面・切り株への姿勢付き配置と実際の飛行／落下",
   "verification": {
-    "input_checks": 13,
-    "passed": 13,
+    "input_checks": 14,
+    "passed": 14,
     "bone_pose_samples": 693,
     "source_hash_unchanged": true,
     "existing_viewer_drag_check": "passed",
     "errors": []
   },
-  "main_integrated": true,
+  "main_integrated": false,
   "canonical_launcher_verified": true
 }
