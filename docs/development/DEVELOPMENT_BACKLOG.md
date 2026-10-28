@@ -1,6 +1,6 @@
 # 蝉Final — 継続開発のための120案
 
-> **進行状況**：環境付き観察v001と、大木・草のv002を実装。[第2段階の記録](OBSERVATION_STAGE2.md)も参照。[完了・部分完了・残りの記録](OBSERVATION_STAGE1.md)、[担当表](WORK_ALLOCATION.md)を参照。以下の現状欄は計画作成時の出発点。
+> **進行状況**：環境v001、草原・大木v002、3足場と飛行／落下v003を実装。[最新の第3段階](OBSERVATION_STAGE3.md)、[機械可読の進捗](PROGRESS.json)、[担当表](WORK_ALLOCATION.md)を参照。以下の現状欄は計画作成時の出発点。
 
 作成日：2026-10-28。開発メモ・制作コード・Godotコード・Blenderで開いた実シーンを確認して作成。
 

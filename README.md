@@ -31,3 +31,9 @@ Macでは `godot/observation/観察試作を開く.command` をダブルクリ�
 大木1本・草の小区画・全景／接写／見上げを追加。`godot/observation/草原観察を開く.command` をダブルクリックで起動。
 
 [第2段階の進捗・比較結果](docs/development/OBSERVATION_STAGE2.md)。元の木と軽量木、草の表示を切り替えて確認できる。
+
+## 動作観察 v003
+
+切り株・幹・地面へ蝉を置き、足場の間を飛ぶ／地面へ落下する流れを追加。`godot/observation/動作観察を開く.command` をダブルクリックで起動。
+
+[第3段階の操作・検証・残り](docs/development/OBSERVATION_STAGE3.md)。接写は移動する蝉を追い、元の7動作と既存ビューアも残しています。
