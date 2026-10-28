@@ -49,6 +49,8 @@ var _automated := false
 var _input_checks: Dictionary = {}
 var _panel: PanelContainer
 var _recent_gesture_ids: Array[int] = []
+var _input_smoke_active := false
+var _smoke_previous_accumulation := true
 
 
 func _ready() -> void:
@@ -253,6 +255,7 @@ func _set_view(key: String) -> void:
 
 
 func _input(event: InputEvent) -> void:
+	if _consume_external_smoke_input(event): return
 	# ジェスチャーはWindowの元イベントで一度処理済み。Viewportの変換コピーはここで消費する。
 	if event is InputEventMagnifyGesture or event is InputEventPanGesture:
 		get_viewport().set_input_as_handled()
@@ -268,6 +271,7 @@ func _input(event: InputEvent) -> void:
 
 
 func _window_gesture_input(event: InputEvent) -> void:
+	if _consume_external_smoke_input(event): return
 	if not (event is InputEventMagnifyGesture or event is InputEventPanGesture):
 		return
 	# Godot 4.6.2では同じGestureがInput内から二重配送される。
@@ -390,6 +394,8 @@ func _report() -> Dictionary:
 		"cameras": _manifest.get("cameras", {}), "node_count": get_tree().get_node_count(),
 		"renderer": RenderingServer.get_current_rendering_method(), "display": DisplayServer.get_name(),
 		"viewport_pixels": [get_viewport().get_visible_rect().size.x, get_viewport().get_visible_rect().size.y],
+		"window_screen": get_window().current_screen,
+		"window_position_pixels": [get_window().position.x, get_window().position.y],
 		"input_checks": _input_checks,
 		"sample_count": _frame_ms.size(), "frame_ms_mean": mean, "frame_ms_p95": p95,
 		"measurement_note": "同一実行内の経過時間。シェーダー準備後に採取。目標fpsの合否判定ではない。"
@@ -486,19 +492,48 @@ func _record_input_check(name: String, passed: bool, actual: Variant, expected: 
 		_errors.append("入力確認に失敗: " + name)
 
 
+func _consume_external_smoke_input(event: InputEvent) -> bool:
+	# 自動入力の判定中だけ、同時に届いたOS側の入力を混ぜない。
+	# 通常の観察ではこのフラグはfalseで、実入力を従来どおり処理する。
+	if _input_smoke_active and not event.get_meta("semifinal_test_input", false):
+		get_viewport().set_input_as_handled()
+		return true
+	return false
+
+
+func _begin_input_smoke() -> void:
+	_smoke_previous_accumulation = Input.use_accumulated_input
+	_input_smoke_active = true
+	# 合成後はタグ付きの移動へOS側のdeltaが混ざり、区別できなくなる。
+	Input.use_accumulated_input = false
+	Input.flush_buffered_events()
+
+
+func _end_input_smoke() -> void:
+	Input.flush_buffered_events()
+	_input_smoke_active = false
+	Input.use_accumulated_input = _smoke_previous_accumulation
+
+
+func _parse_test_input(event: InputEvent) -> void:
+	event.set_meta("semifinal_test_input", true)
+	Input.parse_input_event(event)
+
+
 func _inject_key(code: Key) -> void:
 	var event := InputEventKey.new()
 	event.keycode = code
 	event.pressed = true
-	Input.parse_input_event(event)
+	_parse_test_input(event)
 	await get_tree().process_frame
 	event = event.duplicate() as InputEventKey
 	event.pressed = false
-	Input.parse_input_event(event)
+	_parse_test_input(event)
 	await get_tree().process_frame
 
 
 func _input_smoke() -> void:
+	_begin_input_smoke()
 	# イベントの位置はViewportの論理座標。screen_relativeは物理ピクセルなのでRetina倍率を掛ける。
 	# ヘッドレスの64px画面ではなく、実際の描画ウィンドウでUIを横切る経路を確認する。
 	var outside := get_viewport().get_visible_rect().end - Vector2(48, 48)
@@ -509,7 +544,7 @@ func _input_smoke() -> void:
 	press.button_mask = MOUSE_BUTTON_MASK_LEFT
 	press.pressed = true
 	press.position = outside
-	Input.parse_input_event(press)
+	_parse_test_input(press)
 	await get_tree().process_frame
 	_record_input_check("drag_started_outside_panel", _dragging, _dragging, true)
 	var before_yaw := _yaw_goal
@@ -518,7 +553,7 @@ func _input_smoke() -> void:
 	motion.position = inside
 	motion.relative = Vector2(-20, 0)
 	motion.screen_relative = motion.relative * _ui_scale
-	Input.parse_input_event(motion)
+	_parse_test_input(motion)
 	await get_tree().process_frame
 	var actual_turn := rad_to_deg(_yaw_goal - before_yaw)
 	_record_input_check("drag_20_points_across_panel", absf(actual_turn - 20.0 * _orbit_speed) < 0.001, actual_turn, 20.0 * _orbit_speed)
@@ -526,7 +561,7 @@ func _input_smoke() -> void:
 	release.position = inside
 	release.button_mask = 0
 	release.pressed = false
-	Input.parse_input_event(release)
+	_parse_test_input(release)
 	await get_tree().process_frame
 	_record_input_check("drag_released_over_panel", not _dragging, _dragging, false)
 
@@ -535,7 +570,7 @@ func _input_smoke() -> void:
 	wheel.position = outside
 	wheel.button_index = MOUSE_BUTTON_WHEEL_UP
 	wheel.pressed = true
-	Input.parse_input_event(wheel)
+	_parse_test_input(wheel)
 	await get_tree().process_frame
 	var expected_distance := clampf(before_distance * 0.92, 0.08, max_orbit_distance)
 	_record_input_check("wheel_zoom", absf(_distance_goal - expected_distance) < 0.00001, _distance_goal, expected_distance)
@@ -543,7 +578,7 @@ func _input_smoke() -> void:
 	var pinch := InputEventMagnifyGesture.new()
 	pinch.position = outside
 	pinch.factor = 2.0
-	Input.parse_input_event(pinch)
+	_parse_test_input(pinch)
 	await get_tree().process_frame
 	expected_distance = clampf(before_distance / 2.0, 0.08, max_orbit_distance)
 	_record_input_check("pinch_zoom", absf(_distance_goal - expected_distance) < 0.00001, _distance_goal, expected_distance)
@@ -551,7 +586,7 @@ func _input_smoke() -> void:
 	var pan := InputEventPanGesture.new()
 	pan.position = outside
 	pan.delta = Vector2(0.3, 0)
-	Input.parse_input_event(pan)
+	_parse_test_input(pan)
 	await get_tree().process_frame
 	actual_turn = rad_to_deg(_yaw_goal - before_yaw)
 	_record_input_check("two_finger_pan", absf(actual_turn - 10.0 * _orbit_speed) < 0.001, actual_turn, 10.0 * _orbit_speed)
@@ -561,7 +596,7 @@ func _input_smoke() -> void:
 		var repeated_pan := InputEventPanGesture.new()
 		repeated_pan.position = outside
 		repeated_pan.delta = Vector2(0.3, 0)
-		Input.parse_input_event(repeated_pan)
+		_parse_test_input(repeated_pan)
 		await get_tree().process_frame
 	actual_turn = rad_to_deg(_yaw_goal - before_yaw)
 	_record_input_check("distinct_identical_pan_events", absf(actual_turn - 20.0 * _orbit_speed) < 0.001, actual_turn, 20.0 * _orbit_speed)
@@ -569,7 +604,7 @@ func _input_smoke() -> void:
 	var panel_pan := InputEventPanGesture.new()
 	panel_pan.position = get_viewport().get_final_transform() * _panel.get_global_rect().get_center()
 	panel_pan.delta = Vector2(0.3, 0)
-	Input.parse_input_event(panel_pan)
+	_parse_test_input(panel_pan)
 	await get_tree().process_frame
 	_record_input_check("pan_over_panel_ignored", is_equal_approx(_yaw_goal, before_yaw), _yaw_goal - before_yaw, 0.0)
 
@@ -584,4 +619,5 @@ func _input_smoke() -> void:
 	await _inject_key(KEY_1)
 	_record_input_check("idle_key", _state_index == 0, _state_index, 0)
 	_set_view("overview")
+	_end_input_smoke()
 	print("OBSERVATION_INPUT_CHECK " + JSON.stringify(_input_checks))

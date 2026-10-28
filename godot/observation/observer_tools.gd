@@ -179,6 +179,7 @@ func _open_photos() -> void:
 
 
 func _input(event: InputEvent) -> void:
+	if _consume_external_smoke_input(event): return
 	if event is InputEventKey and event.pressed and not event.echo:
 		match event.keycode:
 			KEY_H: _toggle_ui()

@@ -84,7 +84,10 @@
     "real_model_motion_checks": 10,
     "soak_seconds_previous_stage": 180.034,
     "source_hash_unchanged": true,
-    "errors": []
+    "errors": [],
+    "input_isolation_drag_trials": 30,
+    "normal_input_and_accumulation_restored": true,
+    "display_test_screen": "MacBook内蔵（screen 1）"
   },
   "main_integrated": false,
   "canonical_launcher_verified": false,

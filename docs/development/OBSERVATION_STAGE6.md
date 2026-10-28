@@ -66,7 +66,7 @@ v006の太陽だけ、Shadow Biasを0.05、Normal Biasを1.0へ調整した。�
 ```sh
 /Applications/Godot.app/Contents/MacOS/Godot --headless --editor --path godot --import
 /Applications/Godot.app/Contents/MacOS/Godot --path godot \
-  res://observation/light_compare.tscn -- \
+  --screen 1 res://observation/light_compare.tscn -- \
   --session-settings=/tmp/semifinal-light-check.cfg \
   --light-captures=/絶対パス/保存先
 ```
@@ -82,3 +82,15 @@ v006の太陽だけ、Shadow Biasを0.05、Normal Biasを1.0へ調整した。�
 次は、草束の種類を増やして配置で選べるようにする、木の部位ごとの負荷を測る、短い本編の遊び方を比較して選ぶ、といった候補がある。音源の条件整理や本編案は別担当で進める場合も、[担当表](WORK_ALLOCATION.md)で編集範囲を分ける。
 
 元ビューアと観察v001〜v005は残っている。カメラ衝突の例外、6脚の個別接地、物理的な自由落下、音の接続など、前段階で記録した制限も続く。
+
+## 自動入力の混入対策と表示画面
+
+このMacの表示テストはMacBook本体へ出す。現在はLGがscreen 0、本体がscreen 1。`--screen 1` で起動し、[MacBookでの描画レポート](checks/stage6_godot/macbook_report.json)でも、13入力・63光の検査、画面番号1と位置[6414, 212]を確認した。通常起動ファイルの既定表示先を変える仕様ではなく、表示テストの実行条件としてAGENTS.mdに残している。
+
+最終確認でドラッグの自動試験が不安定になったため、同じフレームに届く実入力を記録した。[Godot 4.6の公式実装](https://github.com/godotengine/godot/blob/4.6-stable/core/input/input_event.cpp)ではマウス移動の合成時にdeltaが加算される。タグ付き試験入力へタグなしの移動が混ざり、期待10度が11.5度になる再現試験を作った。
+
+自動入力の判定区間だけ合成を止め、試験用入力のタグを確認する。開始・終了時にbufferを配送し、終わったら元の合成設定へ戻す。通常の観察では実入力を従来どおり受け付ける。期待値や感度を調整して試験を通したものではない。
+
+[修正前](checks/stage6_godot/input_isolation_before.log)は30回すべて失敗。[修正後](checks/stage6_godot/input_isolation_checks.log)は30回成功し、通常入力の受付と合成設定の復帰も確認。実ViewportへInput.parse_input_eventを配送する試験で、描画可能な起動を使う。
+
+`Godot --screen 1 --path godot --script res://observation/tests/input_isolation_checks.gd`

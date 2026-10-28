@@ -8,6 +8,7 @@ Codex・Claude Code のどちらがこのリポジトリで作業するときも
 3. 持ち主に作業内容を確認してから始める
 
 ## ルール
+- このMacのGodot表示テストはMacBook本体へ出す。現在はLGがscreen 0、本体がscreen 1なので、描画テストの起動に `--screen 1` を付ける。接続構成が変わったら画面の対応を確認する。
 - 返事と文書は日本語
 - .blend は**版ごとに新しいファイル名**で保存する（`blender/Aburazemi_LowPoly_vN.blend`）。過去の版は上書きしない
 - **同じ .blend を Codex と Claude が同時に変えない**。.blend はマージできないので、版単位で交代する
