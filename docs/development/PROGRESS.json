@@ -1,6 +1,6 @@
 {
   "date": "2026-10-28",
-  "milestone": "観察 v004（撮影・一時停止・折りたたみUI・リセット）",
+  "milestone": "観察 v005（視点のしおり・設定保存・異常値復帰）",
   "status": "verified",
   "completed": [
     "003",
@@ -25,6 +25,7 @@
     "033",
     "034",
     "037",
+    "038",
     "039",
     "042",
     "044",
@@ -36,8 +37,10 @@
     "077",
     "080",
     "081",
+    "090",
     "091",
-    "093"
+    "093",
+    "097"
   ],
   "partial": [
     "001",
@@ -61,32 +64,29 @@
     "050",
     "062",
     "073",
+    "078",
     "083",
     "092",
     "094",
     "096"
   ],
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
-  "details": "OBSERVATION_STAGE4.md",
-  "next": "視点のしおり・設定保存と異常値復帰の整備",
+  "details": "OBSERVATION_STAGE5.md",
+  "next": "昼と夕方の照明比較。音声素材・遊び方は別担当で検討可能",
   "verification": {
     "input_checks": 13,
-    "input_passed": 13,
-    "observer_tool_checks": 25,
-    "observer_tool_passed": 25,
+    "session_checks": 11,
+    "separate_process_reopen_checks": 4,
+    "preferences_fixture_checks": 41,
+    "orbit_settings_fixture_checks": 42,
     "real_model_motion_checks": 10,
-    "grass_clock_checks": 23,
-    "photo_pixels": [
-      2880,
-      1800
-    ],
-    "small_window_logical": [
-      720,
-      540
-    ],
+    "previous_tools_checks": 25,
+    "soak_seconds": 180.034,
+    "soak_node_count_stable": true,
+    "soak_orphans": 0,
     "source_hash_unchanged": true,
     "errors": []
   },
-  "main_integrated": true,
-  "canonical_launcher_verified": true
+  "main_integrated": false,
+  "canonical_launcher_verified": false
 }

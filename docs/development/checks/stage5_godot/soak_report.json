@@ -1,0 +1,163 @@
+{
+	"checks": {
+		"ends_idle_on_stump": true,
+		"no_scene_errors": true,
+		"node_count_stable": true,
+		"orphan_count_stable": true
+	},
+	"display": "macOS",
+	"duration_s": 180.034,
+	"note": "同一場面で30秒ごとに飛行・落下・リセットを反復。VSyncありの実測値。静的メモリはGodotのmonitor値で、GPU・OS全体の使用量や無期限の漏れを保証しない。",
+	"renderer": "mobile",
+	"samples": [
+		{
+			"elapsed_s": 30.007,
+			"errors": [],
+			"frame_count": 1784,
+			"frame_ms_mean": 16.8250328849032,
+			"frame_ms_p95": 17.847,
+			"motion": {
+				"action": "Idle",
+				"active": false,
+				"duration": 0.0,
+				"elapsed": 0.0,
+				"mode": "idle",
+				"perch": "stump",
+				"position": [
+					-0.850000023841858,
+					0.33201390504837,
+					0.319999992847443
+				]
+			},
+			"node_count": 477,
+			"orphan_nodes": 0,
+			"resources": 703,
+			"static_memory_bytes": 87237628
+		},
+		{
+			"elapsed_s": 59.999,
+			"errors": [],
+			"frame_count": 1791,
+			"frame_ms_mean": 16.747881258143,
+			"frame_ms_p95": 16.6666666666667,
+			"motion": {
+				"action": "Idle",
+				"active": false,
+				"duration": 0.0,
+				"elapsed": 0.0,
+				"mode": "idle",
+				"perch": "stump",
+				"position": [
+					-0.850000023841858,
+					0.33201390504837,
+					0.319999992847443
+				]
+			},
+			"node_count": 477,
+			"orphan_nodes": 0,
+			"resources": 703,
+			"static_memory_bytes": 87242980
+		},
+		{
+			"elapsed_s": 90.0,
+			"errors": [],
+			"frame_count": 1794,
+			"frame_ms_mean": 16.7124908955783,
+			"frame_ms_p95": 16.6666666666667,
+			"motion": {
+				"action": "Idle",
+				"active": false,
+				"duration": 0.0,
+				"elapsed": 0.0,
+				"mode": "idle",
+				"perch": "stump",
+				"position": [
+					-0.850000023841858,
+					0.33201390504837,
+					0.319999992847443
+				]
+			},
+			"node_count": 477,
+			"orphan_nodes": 0,
+			"resources": 703,
+			"static_memory_bytes": 87245136
+		},
+		{
+			"elapsed_s": 120.001,
+			"errors": [],
+			"frame_count": 1797,
+			"frame_ms_mean": 16.7033374142093,
+			"frame_ms_p95": 16.6666666666667,
+			"motion": {
+				"action": "Idle",
+				"active": false,
+				"duration": 0.0,
+				"elapsed": 0.0,
+				"mode": "idle",
+				"perch": "stump",
+				"position": [
+					-0.850000023841858,
+					0.33201390504837,
+					0.319999992847443
+				]
+			},
+			"node_count": 477,
+			"orphan_nodes": 0,
+			"resources": 703,
+			"static_memory_bytes": 87248364
+		},
+		{
+			"elapsed_s": 150.016,
+			"errors": [],
+			"frame_count": 1786,
+			"frame_ms_mean": 16.7977398282945,
+			"frame_ms_p95": 16.6666666666667,
+			"motion": {
+				"action": "Idle",
+				"active": false,
+				"duration": 0.0,
+				"elapsed": 0.0,
+				"mode": "idle",
+				"perch": "stump",
+				"position": [
+					-0.850000023841858,
+					0.33201390504837,
+					0.319999992847443
+				]
+			},
+			"node_count": 477,
+			"orphan_nodes": 0,
+			"resources": 703,
+			"static_memory_bytes": 87250544
+		},
+		{
+			"elapsed_s": 180.033,
+			"errors": [],
+			"frame_count": 1793,
+			"frame_ms_mean": 16.7403666108946,
+			"frame_ms_p95": 16.6666666666667,
+			"motion": {
+				"action": "Idle",
+				"active": false,
+				"duration": 0.0,
+				"elapsed": 0.0,
+				"mode": "idle",
+				"perch": "stump",
+				"position": [
+					-0.850000023841858,
+					0.33201390504837,
+					0.319999992847443
+				]
+			},
+			"node_count": 477,
+			"orphan_nodes": 0,
+			"resources": 703,
+			"static_memory_bytes": 87252664
+		}
+	],
+	"vsync": 1,
+	"window_pixels": [
+		2880,
+		1800
+	]
+}

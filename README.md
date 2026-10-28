@@ -43,3 +43,9 @@ Macでは `godot/observation/観察試作を開く.command` をダブルクリ�
 `godot/observation/蝉Final観察を開く.command` をダブルクリック。草原・大木・蝉に加え、撮影P、一時停止Space、UI非表示H、リセットRが使えます。詳細欄を開くと7動作と足場・環境設定を確認できます。
 
 [第4段階の操作・写真の保存先・検証](docs/development/OBSERVATION_STAGE4.md)。撮影時はUIを隠し、同じ名前の写真を上書きしません。
+
+## 観察 v005：視点のしおりと設定保存
+
+`godot/observation/しおり付き観察を開く.command` をダブルクリック。詳細欄で構図を3つ保存し、再起動後も呼び戻せます。木・草・風などの表示設定も保存します。
+
+[第5段階の操作・設定の場所・3分間の確認](docs/development/OBSERVATION_STAGE5.md)。撮影・停止・リセットは引き続き使えます。

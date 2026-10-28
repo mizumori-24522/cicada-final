@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://observation/observer_tools.tscn" id="1_scene"]
+[ext_resource type="Script" path="res://observation/observation_session.gd" id="2_script"]
+
+[node name="Observation" instance=ExtResource("1_scene")]
+script = ExtResource("2_script")
+title_text = "蝉Final 観察 v005"

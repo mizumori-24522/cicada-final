@@ -82,9 +82,21 @@ func _ready() -> void:
 
 
 func _load_settings() -> void:
+	_load_settings_from(SETTINGS_PATH)
+
+
+func _load_settings_from(path: String) -> void:
+	# 不正な設定を数値へ暗黙変換せず、読み直すたびに既定値から始める。
+	_orbit_speed = 0.5
 	var cfg := ConfigFile.new()
-	if cfg.load(SETTINGS_PATH) == OK:
-		_orbit_speed = clampf(float(cfg.get_value("camera", "orbit_deg_per_point", 0.5)), 0.1, 1.5)
+	if cfg.load(path) != OK:
+		return
+	var value: Variant = cfg.get_value("camera", "orbit_deg_per_point", 0.5)
+	if typeof(value) != TYPE_INT and typeof(value) != TYPE_FLOAT:
+		return
+	var numeric_value := float(value)
+	if is_finite(numeric_value):
+		_orbit_speed = clampf(numeric_value, 0.1, 1.5)
 
 
 func _load_manifest() -> void:
