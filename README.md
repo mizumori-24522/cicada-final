@@ -1,5 +1,10 @@
 # 蝉Final（cicada-final）
 
+**最新は観察 v006です。** Finderで `godot/observation/光を比べる観察を開く.command` をダブルクリック。
+[初めて開くときの案内](docs/development/START_HERE.md)に操作と保存先をまとめています。
+[昼・夕方の比較画像と検証](docs/development/OBSERVATION_STAGE6.md)、[引き継ぎ](HANDOFF.md)も参照できます。以下には各段階の記録を残しています。
+
+
 蝉（アブラゼミ）の最期を描く PC ゲームの制作リポジトリ。タイトルは「セミファイナル」＝仰向けで死んだふりをして、近づくと暴れる蝉との掛け言葉。
 
 - `blender/`：ローポリの3Dモデル（v1〜v7）、骨組みとアクションを作るスクリプト、Godot 用の .glb
@@ -38,7 +43,7 @@ Macでは `godot/observation/観察試作を開く.command` をダブルクリ�
 
 [第3段階の操作・検証・残り](docs/development/OBSERVATION_STAGE3.md)。接写は移動する蝉を追い、元の7動作と既存ビューアも残しています。
 
-## 観察 v004（いま使う起動口）
+## 観察 v004：撮影と一時停止
 
 `godot/observation/蝉Final観察を開く.command` をダブルクリック。草原・大木・蝉に加え、撮影P、一時停止Space、UI非表示H、リセットRが使えます。詳細欄を開くと7動作と足場・環境設定を確認できます。
 
