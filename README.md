@@ -37,3 +37,9 @@ Macでは `godot/observation/観察試作を開く.command` をダブルクリ�
 切り株・幹・地面へ蝉を置き、足場の間を飛ぶ／地面へ落下する流れを追加。`godot/observation/動作観察を開く.command` をダブルクリックで起動。
 
 [第3段階の操作・検証・残り](docs/development/OBSERVATION_STAGE3.md)。接写は移動する蝉を追い、元の7動作と既存ビューアも残しています。
+
+## 観察 v004（いま使う起動口）
+
+`godot/observation/蝉Final観察を開く.command` をダブルクリック。草原・大木・蝉に加え、撮影P、一時停止Space、UI非表示H、リセットRが使えます。詳細欄を開くと7動作と足場・環境設定を確認できます。
+
+[第4段階の操作・写真の保存先・検証](docs/development/OBSERVATION_STAGE4.md)。撮影時はUIを隠し、同じ名前の写真を上書きしません。

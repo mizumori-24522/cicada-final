@@ -9,6 +9,7 @@ var _perches: Dictionary = {}
 var _reference_validation := false
 var _motion_checks: Dictionary = {}
 var _skip_camera_sweep := true
+var _perch_buttons: Array[Button] = []
 
 
 func _ready() -> void:
@@ -53,6 +54,7 @@ func _build_ui() -> void:
 		button.text = info[1]
 		button.pressed.connect(_place.bind(info[0]))
 		perches.add_child(button)
+		_perch_buttons.append(button)
 	_ui_box.add_child(perches)
 	_ui_box.move_child(perches, 3)
 	var caption := Label.new()

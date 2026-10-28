@@ -268,7 +268,7 @@ func _window_gesture_input(event: InputEvent) -> void:
 	if _recent_gesture_ids.size() > 64:
 		_recent_gesture_ids.pop_front()
 	var logical_position: Vector2 = get_viewport().get_final_transform().affine_inverse() * event.position
-	if _panel and _panel.get_global_rect().has_point(logical_position):
+	if _panel and _panel.is_visible_in_tree() and _panel.get_global_rect().has_point(logical_position):
 		return
 	if event is InputEventMagnifyGesture:
 		_distance_goal = clampf(_distance_goal / maxf(event.factor, 0.01), 0.08, max_orbit_distance)

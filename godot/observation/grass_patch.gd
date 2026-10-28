@@ -20,16 +20,26 @@ var _built_key := ""
 var _instances := 0
 var _position_checksum := 0.0
 var _enabled := true
+var _wind_time := 0.0
+var _paused := false
 
 
 func _ready() -> void:
 	build()
 
 
+func _process(delta: float) -> void:
+	if _paused or not is_finite(delta) or delta < 0.0:
+		return
+	_wind_time += delta
+	_apply_clock()
+
+
 func build() -> void:
 	var key := "%d/%.4f" % [seed_value, density]
 	if key == _built_key:
 		set_wind_strength(wind_strength)
+		_apply_clock()
 		return
 	for chunk in _chunks:
 		remove_child(chunk)
@@ -41,6 +51,7 @@ func build() -> void:
 	_material = ShaderMaterial.new()
 	_material.shader = WIND_SHADER
 	set_wind_strength(wind_strength)
+	_apply_clock()
 	_mesh = _make_tuft()
 	var rng := RandomNumberGenerator.new()
 	rng.seed = seed_value
@@ -152,8 +163,24 @@ func set_grass_enabled(enabled: bool) -> void:
 		chunk.visible = enabled
 
 
+func set_paused(paused: bool) -> void:
+	# 時計を止めるだけにし、再開時に停止中の時間を加えない。
+	_paused = paused
+
+
+func reset_clock() -> void:
+	_wind_time = 0.0
+	_apply_clock()
+
+
+func _apply_clock() -> void:
+	if _material:
+		_material.set_shader_parameter("wind_time", _wind_time)
+
+
 func get_stats() -> Dictionary:
 	return {"chunks": _chunks.size(), "instances": _instances, "triangles": _instances * TRIANGLES_PER_TUFT,
 		"seed": seed_value, "density": density, "wind_strength": wind_strength, "enabled": _enabled,
+		"wind_time": _wind_time, "paused": _paused,
 		"position_checksum": _position_checksum, "chunk_size_m": CHUNK_SIZE,
 		"source_range_x": [SOURCE_X.x, SOURCE_X.y], "source_range_y": [SOURCE_Y.x, SOURCE_Y.y]}

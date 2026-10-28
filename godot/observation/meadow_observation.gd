@@ -11,6 +11,7 @@ var _benchmark_results: Array[Dictionary] = []
 var _tree_choice: OptionButton
 var _grass_toggle: CheckButton
 var _tree_toggle: CheckButton
+var _wind_slider: HSlider
 
 
 func _ready() -> void:
@@ -60,6 +61,7 @@ func _build_ui() -> void:
 	wind_label.text = "草の風の強さ"
 	_ui_box.add_child(wind_label)
 	var wind := HSlider.new()
+	_wind_slider = wind
 	wind.min_value = 0.0
 	wind.max_value = 1.0
 	wind.step = 0.05

@@ -1,6 +1,6 @@
 {
   "date": "2026-10-28",
-  "milestone": "動作観察 v003（3足場・飛行・落下・接写追従）",
+  "milestone": "観察 v004（撮影・一時停止・折りたたみUI・リセット）",
   "status": "verified",
   "completed": [
     "003",
@@ -19,16 +19,22 @@
     "025",
     "026",
     "028",
+    "029",
     "030",
     "031",
     "033",
     "034",
     "037",
+    "039",
     "042",
     "044",
     "045",
     "046",
     "063",
+    "071",
+    "076",
+    "077",
+    "080",
     "081",
     "091",
     "093"
@@ -47,28 +53,40 @@
     "020",
     "027",
     "035",
+    "040",
     "041",
     "043",
     "047",
     "049",
     "050",
     "062",
+    "073",
     "083",
     "092",
+    "094",
     "096"
   ],
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
-  "details": "OBSERVATION_STAGE3.md",
-  "next": "第4段階：UIの折りたたみ・撮影・一時停止・リセット",
+  "details": "OBSERVATION_STAGE4.md",
+  "next": "視点のしおり・設定保存と異常値復帰の整備",
   "verification": {
     "input_checks": 13,
-    "passed": 13,
+    "input_passed": 13,
+    "observer_tool_checks": 25,
+    "observer_tool_passed": 25,
     "real_model_motion_checks": 10,
-    "mock_motion_checks": 208,
-    "camera_and_perch_fixture": "passed",
+    "grass_clock_checks": 23,
+    "photo_pixels": [
+      2880,
+      1800
+    ],
+    "small_window_logical": [
+      720,
+      540
+    ],
     "source_hash_unchanged": true,
     "errors": []
   },
-  "main_integrated": true,
-  "canonical_launcher_verified": true
+  "main_integrated": false,
+  "canonical_launcher_verified": false
 }
