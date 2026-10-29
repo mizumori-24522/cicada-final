@@ -1,6 +1,8 @@
 # 作業担当と引き継ぎ
 
-2026-10-29：Codexは第1〜7段階を実装・検証して保存。mainへ統合した区切りを次の担当へ渡す。音源と本編ルールは未導入。
+2026-10-29：Codexは第8段階を作業中。ブランチ `codex/observation-stage8`、作業先 `/Users/mizumori/cicada-final-worktrees/observation-stage8`。木の部位別計測、幹の接写材質、切り株断面、新しい観察v008を担当する。`blender/environment/`・環境書き出しスクリプト・`godot/models/environment/`・`godot/observation/`・段階の進捗文書はこの作業で使用中。
+
+第1〜7段階はmainへ統合済み。Claudeなど別担当は `docs/audio/` で音源候補と利用条件、または `docs/gameplay/` で本編候補の整理を並行できる。環境と観察コードは同時編集しない。
 
 ## 正とする場所
 
