@@ -1,5 +1,7 @@
 # 作業担当と引き継ぎ
 
+2026-10-29：Codexが第10段階「距離に応じた葉の表示」を作業中。`codex/observation-stage10`／`/Users/mizumori/cicada-final-worktrees/observation-stage10`。音素材は引き続き相談待ち。今日は第9段階と第10段階の計2パートの想定（追加数は持ち主の返答で調整）。実装は交代制を維持する。
+
 2026-10-29：第9段階は音の導入から「地面と小道の見た目」へ変更し、実装・検証済み。音声素材は持ち主がClaudeと相談して決めるまで保留。ブランチ `codex/observation-stage9` からmainへ統合。同PCでのAIの実装は交代制とし、Claudeへ実作業を送信していない。
 
 2026-10-29：Codexは第8段階を実装・検証して保存。ブランチ `codex/observation-stage8` からmainへ統合。木の部位別計測、幹の接写材質、切り株断面、新しい観察v008を追加した。
