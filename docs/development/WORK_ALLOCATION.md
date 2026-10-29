@@ -1,5 +1,7 @@
 # 作業担当と引き継ぎ
 
+2026-10-29：第15段階／観察v015の風のゆらぎをCodexが実装・検証。専用ブランチ `codex/observation-stage15`。共通風のヘルパー、木の風アダプタ、新規継承シーン・検証と文書を追加。第16段階の木の部品化・複数配置は持ち主とClaudeの相談待ちで未着手。別チャットへの送信・同時実装はしていない。
+
 2026-10-29：落ち葉の依頼はこのチャットのCodexが第14段階／観察v014として実装・検証。専用ブランチ `codex/observation-stage14`。新規の落ち葉ヘルパー・継承シーン・検証と文書のみを追加。既存の風・樹皮・影・蝉・Blender素材は保持。別チャットへ実装を送信していない。
 
 2026-10-29：依頼された第12・第13段階をCodexが専用ブランチ `codex/observation-stage12` で実装。接写樹皮と近景の影、旧新38画像を1回のMacBook表示へ集約して検証。音・本編ルールは保留。別チャットへ実装を送っていない。
@@ -10,13 +12,13 @@
 
 2026-10-29：Codexは第8段階を実装・検証して保存。ブランチ `codex/observation-stage8` からmainへ統合。木の部位別計測、幹の接写材質、切り株断面、新しい観察v008を追加した。
 
-第1〜14段階はmainへ統合した区切りを次の担当へ渡す。音源と本編の案は相談し、同PCでの実装は担当を交代する。環境と観察コードを同時編集しない。
+第1〜15段階はmainへ統合した区切りを次の担当へ渡す。音源と本編の案は相談し、同PCでの実装は担当を交代する。環境と観察コードを同時編集しない。
 
 ## 正とする場所
 
 - リポジトリ：`/Users/mizumori/cicada-final`、GitHubの `mizumori-24522/cicada-final` のmain。
-- 最新の起動口：`godot/observation/落ち葉を観察する.command`。
-- [最初の案内](START_HERE.md)／[現在の進捗](PROGRESS.json)／[第14段階のGIF](OBSERVATION_STAGE14.md)。
+- 最新の起動口：`godot/observation/風のゆらぎを観察する.command`。
+- [最初の案内](START_HERE.md)／[現在の進捗](PROGRESS.json)／[第15段階のGIF](OBSERVATION_STAGE15.md)。
 - 別フォルダの `cicada-final-worktrees/observation-stageN` は制作ブランチの作業用コピー。次の作業は最新mainから始める。
 
 ## 今回Codexが変更した範囲
@@ -29,6 +31,8 @@
 蝉v7の形・リグ・元GLB、既存のmain.gd／main.tscn／project.godot、元の草原v003は変更していない。`docs/試作/` は持ち主側の既存作業として保持し、今回のcommitに含めていない。
 
 ## 次に進める候補
+
+第16段階の木の部品化・複数配置（020等）は、持ち主とClaudeで木の種類・数・見た目を相談してから着手する。今回Codexは進めていない。
 
 1. 音源候補と利用条件の整理、鳴き声の使い分け（051以降）。持ち主とClaudeの相談待ち。
 2. 木の接写範囲の立体樹皮片015・影066はv012/v013で完了。広い範囲の反復や枝に沿った木目は今後の候補。
@@ -50,6 +54,6 @@
 
 ## 保存済みの段階
 
-[1：最小観察](OBSERVATION_STAGE1.md) → [2：大木と草](OBSERVATION_STAGE2.md) → [3：足場と移動](OBSERVATION_STAGE3.md) → [4：撮影と停止](OBSERVATION_STAGE4.md) → [5：しおりと設定](OBSERVATION_STAGE5.md) → [6：昼と夕方](OBSERVATION_STAGE6.md) → [7：草と足元](OBSERVATION_STAGE7.md) → [8：木と切り株](OBSERVATION_STAGE8.md) → [9：地面と小道](OBSERVATION_STAGE9.md) → [10：葉の距離表示](OBSERVATION_STAGE10.md) → [11：葉と細枝の風](OBSERVATION_STAGE11.md) → [12：樹皮の接写](OBSERVATION_STAGE12.md) → [13：近景の影](OBSERVATION_STAGE13.md) → [14：時折落ちる葉](OBSERVATION_STAGE14.md)。
+[1：最小観察](OBSERVATION_STAGE1.md) → [2：大木と草](OBSERVATION_STAGE2.md) → [3：足場と移動](OBSERVATION_STAGE3.md) → [4：撮影と停止](OBSERVATION_STAGE4.md) → [5：しおりと設定](OBSERVATION_STAGE5.md) → [6：昼と夕方](OBSERVATION_STAGE6.md) → [7：草と足元](OBSERVATION_STAGE7.md) → [8：木と切り株](OBSERVATION_STAGE8.md) → [9：地面と小道](OBSERVATION_STAGE9.md) → [10：葉の距離表示](OBSERVATION_STAGE10.md) → [11：葉と細枝の風](OBSERVATION_STAGE11.md) → [12：樹皮の接写](OBSERVATION_STAGE12.md) → [13：近景の影](OBSERVATION_STAGE13.md) → [14：時折落ちる葉](OBSERVATION_STAGE14.md) → [15：風のゆらぎ](OBSERVATION_STAGE15.md)。
 
 草原原本：`/Users/mizumori/SemiFinal/assets/meadow/SemiFinal_Meadow_Kusunoki_v003.blend`。SHA256は `3cafe1cc02f0480cb69298031f5122394e17f80975fe15e913e7edb232d24b68` を維持。

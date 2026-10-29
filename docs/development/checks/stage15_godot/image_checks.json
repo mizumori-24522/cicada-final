@@ -1,0 +1,29 @@
+{
+  "checks": {
+    "40_rendered_frames": true,
+    "raw_stills_2880x1800": true,
+    "native_no_errors": true,
+    "native_all_checks": true,
+    "grass_difference_visible": true,
+    "leaves_difference_visible": true
+  },
+  "metrics": {
+    "grass": {
+      "mean_abs_rgb_255": 0.9816230066872428,
+      "pixels_max_diff_over_4": 215414,
+      "note": "同位相の描画の差。画質の点数ではない。"
+    },
+    "leaves": {
+      "mean_abs_rgb_255": 4.006732574588478,
+      "pixels_max_diff_over_4": 344142,
+      "note": "同位相の描画の差。画質の点数ではない。"
+    }
+  },
+  "gif_size": [
+    1280,
+    800
+  ],
+  "gif_frame_ms": 200,
+  "gif_time_seconds": 8,
+  "note": "手動のひと吹きを0.2秒ごとに実描画した40枚。画像の縮小・減色のみ。"
+}
