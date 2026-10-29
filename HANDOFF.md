@@ -1,4 +1,10 @@
-> **最新：第7段階／観察 v007（2026-10-29）**
+> **最新：第8段階／観察 v008（2026-10-29）**
+> 幹の接写向け樹皮と薄い年輪を追加。幹・太枝／細枝／葉／原型の樹皮片を切り替え、12条件の描画負荷と昼夕の接写を比較した。
+> **いま開くもの：** `godot/observation/木と切り株を観察する.command`。Tで幹、Bで切り株。詳細欄で旧新と部位を比較し、Rで新版へ戻す。
+> [第8段階の画像・検証](docs/development/OBSERVATION_STAGE8.md)／[最初の案内](docs/development/START_HERE.md)／[進捗](docs/development/PROGRESS.json)。Blenderは `blender/environment/Meadow_Observation_v003.blend`。
+> 部位81・統合101項目、33骨7動作と移動10項目、Metalの最終確認で入力13・描画12項目成功（樹皮の色境界修正で表示計2回）。平均約16.7msで速度改善は未確認。旧版・蝉・原草原は保持。011・069完了、015は部分完了。次は音源条件整理が候補。
+
+> **第7段階／観察 v007（2026-10-29）**
 > 草を短草・長草・小さな茂みの3形状にし、道・切り株・幹と区画端の密度をなだらかにした。従来の草も同構図で比較できる。
 > **いま開くもの：** `godot/observation/草原の足元を観察する.command`。Gで足元、詳細欄で草の種類を選ぶ。起動時・Rは混合。
 > [第7段階の画像・負荷・検証](docs/development/OBSERVATION_STAGE7.md)／[最初の案内](docs/development/START_HERE.md)／[進捗](docs/development/PROGRESS.json)。

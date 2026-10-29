@@ -1,0 +1,14 @@
+{
+  "confirmed_by": "NSScreen.screens / CoreGraphics CGDisplayIsBuiltin",
+  "active_displays": [
+    {"screen_index": 0, "display_id": 1, "built_in": true, "name": "Built-in Retina Display", "frame": [0, 0, 1710, 1112], "scale": 2},
+    {"screen_index": 1, "display_id": 2, "built_in": false, "name": "LG HDR 4K", "frame": [-3008, -580, 3008, 1692], "scale": 2}
+  ],
+  "requested_godot_screen": 0,
+  "confirmed_window_cg_bounds_points": {"X": 135, "Y": 74, "Width": 1440, "Height": 932},
+  "confirmed_window_owner": "Godot",
+  "godot_window_screen": 0,
+  "godot_window_position_pixels": [6286, 212],
+  "image_size_pixels": [2880, 1800],
+  "note": "第8段階の確認直前。内蔵を主画面、LGを左側へ接続。Godot起動にも--screen 0を指定。"
+}

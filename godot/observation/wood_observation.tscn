@@ -1,0 +1,16 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://observation/grass_observation.tscn" id="1_scene"]
+[ext_resource type="Script" path="res://observation/wood_observation.gd" id="2_script"]
+[ext_resource type="PackedScene" path="res://models/environment/tree_game_v003.glb" id="3_tree"]
+[ext_resource type="PackedScene" path="res://models/environment/meadow_base_v003.glb" id="4_base"]
+
+[node name="Observation" instance=ExtResource("1_scene")]
+script = ExtResource("2_script")
+title_text = "蝉Final 観察 v008"
+manifest_path = "res://models/environment/meadow_manifest_v003.json"
+environment_path = "res://models/environment/meadow_base_v003.glb"
+
+[node name="NewTree" parent="." instance=ExtResource("3_tree")]
+
+[node name="NewEnvironment" parent="." instance=ExtResource("4_base")]

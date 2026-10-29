@@ -1,0 +1,67 @@
+{
+  "source": "/Users/mizumori/cicada-final-worktrees/observation-stage8/blender/environment/Meadow_Observation_v002.blend",
+  "source_sha256": "d7206556d632d72d46b6082f6977dc0231e2728f941db8e5e76652bb7ea85a96",
+  "blend": "/Users/mizumori/cicada-final-worktrees/observation-stage8/blender/environment/Meadow_Observation_v003.blend",
+  "files": {
+    "tree_game_v003.glb": 18489596,
+    "meadow_base_v003.glb": 3367968,
+    "bark_closeup_color_v003.png": 1811384,
+    "bark_closeup_normal_v003.png": 3585995
+  },
+  "tree": {
+    "objects": 3,
+    "vertices": 291677,
+    "triangles": 250899,
+    "faces": 219951
+  },
+  "base": {
+    "objects": 315,
+    "vertices": 15411,
+    "triangles": 27908,
+    "faces": 17104
+  },
+  "tree_groups": {
+    "TreeWoodGame": {
+      "objects": 1,
+      "vertices": 27941,
+      "triangles": 55851,
+      "faces": 40347
+    },
+    "TreeBranchesGame": {
+      "objects": 1,
+      "vertices": 14904,
+      "triangles": 29160,
+      "faces": 13716
+    },
+    "TreeLeavesGame": {
+      "objects": 1,
+      "vertices": 248832,
+      "triangles": 165888,
+      "faces": 165888
+    }
+  },
+  "geometry_hashes_unchanged": {
+    "TreeWoodGame": "7ee04dfec68ce986c80a4c147d10493eb60cd40afa5c957eae822ad64f5afdc6",
+    "TreeBranchesGame": "593e26446b6fbb5b69e70c6efd6ed9f4b686e252fca6c16b7bf5fdc3ce17abba",
+    "TreeLeavesGame": "155af7a9557448252dce461781209de7763f6a85792581ee40d74dbade5c565d",
+    "Cicada perch / small old stump_mesh": "38b1f8d04e11789d2b5d8803957a511b1e1e5e91c2e8aafdb863497bc66c12b9"
+  },
+  "old_ring_triangles": 3072,
+  "new_ring_triangles": 512,
+  "known_limitations": [
+    "主幹5m以下は円筒UV、上部主枝は面の主軸へ平面投影。上部の投影軸が変わる面では細かな柄の継ぎ目が残る。",
+    "繰返し画像へ広い頂点色を重ねる方法なので、広い接写では周期を認識できる場合がある。",
+    "円筒UVを根張りへ投影するため、広がった根では柄が伸びる。",
+    "法線の細かな陰影は追加したが、木の輪郭や接地を変える樹皮片geometryは追加していない。",
+    "葉は従来の両面不透明材質。透過とSSSは未導入。"
+  ],
+  "material_notes": [
+    "接写樹皮は作者生成の40×80cm周期画像。幹の実周長約6.60mに対し16回の整数反復で縦の継ぎ目を合わせる。",
+    "幹と融合主枝全体を1つの新材質に統一し、高さによる色の境目を作らない。",
+    "樹皮の凹凸は法線画像。独立した樹皮片のgeometryは追加しない。",
+    "上部主枝の太枝はTreeWoodGameと融合したまま。独立した枝はTreeBranchesGame。",
+    "細かな画像は繰返し素材で、マクロの頂点色を重ねて反復を弱める。"
+  ],
+  "closeup_faces": 40347,
+  "ring_z": 0.3129048585224152
+}
