@@ -1,0 +1,22 @@
+[
+  {
+    "screen_index" : 0,
+    "frame" : [
+      0,
+      0,
+      1710,
+      1112
+    ],
+    "built_in" : true
+  },
+  {
+    "built_in" : false,
+    "frame" : [
+      -3008,
+      -580,
+      3008,
+      1692
+    ],
+    "screen_index" : 1
+  }
+]

@@ -1,6 +1,6 @@
 # 蝉Final — 継続開発のための120案
 
-> **進行状況**：第1〜9段階を実装。v009で地面の模様を抑え、草と土の境界067を完了。音素材は持ち主とClaudeの相談待ち。[最初の案内](START_HERE.md)、[第9段階](OBSERVATION_STAGE9.md)、[進捗表](PROGRESS.json)、[担当表](WORK_ALLOCATION.md)を参照。015・066は部分完了。以下の現状欄は計画作成時の出発点。
+> **進行状況**：第1〜11段階を実装。追加2パートで葉の距離表示014・細枝と葉の風064を完了。[第10段階](OBSERVATION_STAGE10.md)、[第11段階](OBSERVATION_STAGE11.md)、[案内](START_HERE.md)、[進捗](PROGRESS.json)、[担当表](WORK_ALLOCATION.md)。音素材は持ち主とClaudeの相談待ち。015・062・066は部分完了。以下の現状欄は計画作成時の出発点。
 
 作成日：2026-10-28。開発メモ・制作コード・Godotコード・Blenderで開いた実シーンを確認して作成。
 

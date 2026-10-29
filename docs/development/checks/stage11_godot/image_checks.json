@@ -1,0 +1,13 @@
+{
+  "zero_wind_mean_absolute_rgb_255": 0.13255446244855967,
+  "zero_wind_pixels_delta_over_4": 77688,
+  "animated_pixels_delta_over_4": 565886,
+  "frames": 16,
+  "frame_seconds": 0.2,
+  "preview_size": [
+    1280,
+    800
+  ],
+  "zero_wind_appearance_agrees": true,
+  "motion_visible": true
+}

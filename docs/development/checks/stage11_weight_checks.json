@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "all_root_tip_weights": true,
+    "root_weight_agrees": true,
+    "tip_weight_agrees": true,
+    "branch_anchors": true,
+    "all_finite_weights": true
+  },
+  "failed": [],
+  "leaf_count": 41472,
+  "max_root_weight_error": 0,
+  "max_tip_weight_error": 0
+}

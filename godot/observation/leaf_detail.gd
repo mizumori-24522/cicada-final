@@ -25,6 +25,13 @@ func set_mode(mode: String) -> bool:
 	update_distance(_distance)
 	return true
 
+func replace_meshes(near: Mesh, simplified: Mesh) -> bool:
+	if near == null or simplified == null or not is_instance_valid(_target): return false
+	_near = near
+	_simple = simplified
+	_target.mesh = _near if _level == "near" else _simple
+	return true
+
 func update_distance(distance: float) -> void:
 	if not is_finite(distance) or distance < 0.0 or not is_instance_valid(_target): return
 	_distance = distance

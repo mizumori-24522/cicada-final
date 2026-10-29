@@ -1,0 +1,47 @@
+{
+  "source": "/Users/mizumori/cicada-final-worktrees/observation-stage11/blender/environment/Meadow_Observation_v004.blend",
+  "source_sha256": "86f57b30fc5880bd0e77ec6fbcabe705b869df35b58ca8e9fb55e678b38cad03",
+  "blend": "/Users/mizumori/cicada-final-worktrees/observation-stage11/blender/environment/Tree_Wind_v001.blend",
+  "glb": "/Users/mizumori/cicada-final-worktrees/observation-stage11/godot/models/environment/tree_wind_v001.glb",
+  "geometry_hashes": {
+    "TreeBranchesGame": "0e60f4faabc62a6394c4a6aa1cc5f78f9858cf7bba5e7c0a0f6dde18963634d5",
+    "TreeLeavesGame": "566876f2fe9fdd11151d24edc70a87fdc2b6eafe31ba99b792a09aaa264d3808",
+    "TreeLeavesSimple": "65ba9bc838fed37df121c787b680bc54ba5dba79f4c90b1aa2689d9c3b46f7b0"
+  },
+  "geometry_unchanged": true,
+  "items": {
+    "TreeBranchesGame": {
+      "vertices": 14904,
+      "weight_min": 0,
+      "weight_max": 1,
+      "anchored_vertices": 141,
+      "tip_min": 0.0,
+      "tip_max": 0.0
+    },
+    "TreeLeavesGame": {
+      "vertices": 248832,
+      "weight_min": 0.0,
+      "weight_max": 1.0,
+      "anchored_vertices": 32,
+      "tip_min": 0,
+      "tip_max": 1
+    },
+    "TreeLeavesSimple": {
+      "vertices": 165888,
+      "weight_min": 0.0,
+      "weight_max": 1.0,
+      "anchored_vertices": 30,
+      "tip_min": 0,
+      "tip_max": 1
+    }
+  },
+  "anchor_weight_distance_m": [
+    0.01,
+    0.66
+  ],
+  "notes": [
+    "UV.xは太い幹からの距離で決めた枝揺れの重み。UV.yは葉の根元0/先端1。",
+    "GodotのglTF取込UVではYが反転するため、flutterに1-UV.yを使う。",
+    "元の形、材質、配置、葉の数を保持。太い幹のメッシュには風を加えない。"
+  ]
+}
