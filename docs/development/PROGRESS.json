@@ -1,6 +1,6 @@
 {
   "date": "2026-10-29",
-  "milestone": "観察 v008（木の部位別計測・幹と切り株の接写比較）",
+  "milestone": "観察 v009（地面と小道の色境界・新旧比較）",
   "status": "verified",
   "completed": [
     "003",
@@ -33,6 +33,7 @@
     "046",
     "061",
     "063",
+    "067",
     "069",
     "071",
     "076",
@@ -66,7 +67,6 @@
     "050",
     "062",
     "066",
-    "067",
     "070",
     "073",
     "078",
@@ -76,22 +76,21 @@
     "096"
   ],
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
-  "details": "OBSERVATION_STAGE8.md",
-  "next": "音源候補と利用条件、鳴き声の使い分け。木の距離別表示・立体樹皮片・地面の色は残る",
+  "details": "OBSERVATION_STAGE9.md",
+  "next": "木の距離別表示・葉と細枝の揺れなど。音素材と鳴き声は持ち主とClaudeの相談待ち。",
   "verification": {
-    "wood_parts_headless_checks": 81,
-    "wood_scene_headless_checks": 101,
+    "texture_checks": 29,
+    "ground_scene_headless_checks": 50,
     "real_model_motion_checks": 10,
-    "real_model_wood_structure_checks": 5,
+    "real_model_wood_checks": 5,
+    "real_model_ground_checks": 3,
     "input_checks": 13,
-    "wood_render_checks": 12,
+    "ground_render_checks": 14,
     "comparison_cases": 12,
-    "fixed_pose_light_photos": 8,
     "source_hash_unchanged": true,
     "errors": [],
-    "display_test_screen": "MacBook内蔵screen 0。LGも左へ接続、NSScreen/CGWindowで内蔵領域を確認",
-    "visible_test_launches": 2,
-    "additional_display_reason": "初回全景で見つかった樹皮の水平色境界を修正し再描画。最終出力は修正後の一括確認。"
+    "visible_test_launches": 1,
+    "display_test_screen": "MacBook内蔵screen 0、LGも左側へ接続"
   },
   "main_integrated": true,
   "canonical_launcher_verified": true,
@@ -100,8 +99,9 @@
     "016": "v007で短草・長草・広葉の草株の3形状を実装。",
     "017": "v007で種類指定・混合、密度とseed、除外範囲、境界の密度減衰を実装。",
     "076": "導入済みの蝉移動・骨・草を停止。音は未導入。",
-    "067": "草の境界密度・種類・風量をなだらかにした。土と草の色境界・地面模様の調整は残る。",
-    "015": "新版の低い幹へ自作色と法線画像。接写範囲だけ立体的な樹皮片を残す比較は未実装。",
+    "067": "v007の密度・形状・風の減衰に加え、v009で土から草への色の遷移と地面の渦模様を修正。",
+    "015": "v008の幹・太枝へ自作色と法線画像。接写範囲だけ立体的な樹皮片を残す比較は未実装。",
     "069": "v008で太い立体年輪を薄い平面帯へ変更し、蝉の同姿勢・同構図で昼夕の旧新比較を確認。"
-  }
+  },
+  "audio_status": "持ち主がClaudeと素材・方針を相談して決めるまで選定と実装を保留。"
 }

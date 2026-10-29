@@ -1,4 +1,10 @@
-> **最新：第8段階／観察 v008（2026-10-29）**
+> **最新：第9段階／観察 v009（2026-10-29）**
+> 音素材は持ち主がClaudeと相談して決めるため保留。代わりに地面の渦模様を抑え、土と草の色をなだらかにつなぐ観察版を追加した。
+> **いま開くもの：** `godot/observation/地面と小道を観察する.command`。Gで足元、詳細欄で地面の旧新を切替。木と切り株の比較も独立して使える。
+> [第9段階の画像・検証](docs/development/OBSERVATION_STAGE9.md)／[最初の案内](docs/development/START_HERE.md)／[進捗](docs/development/PROGRESS.json)。Blenderは `blender/environment/Meadow_Observation_v004.blend`。
+> 画像29・シーン50項目と移動・骨・動作を確認。MacBookで1回起動し入力13・描画14項目、昼夕12条件を記録。原寸比較5760×1890px。067完了。地形・UV・草配置・足場・旧版は維持。次は木の距離別表示などが候補。実装担当は交代制。
+
+> **第8段階／観察 v008（2026-10-29）**
 > 幹の接写向け樹皮と薄い年輪を追加。幹・太枝／細枝／葉／原型の樹皮片を切り替え、12条件の描画負荷と昼夕の接写を比較した。
 > **いま開くもの：** `godot/observation/木と切り株を観察する.command`。Tで幹、Bで切り株。詳細欄で旧新と部位を比較し、Rで新版へ戻す。
 > [第8段階の画像・検証](docs/development/OBSERVATION_STAGE8.md)／[最初の案内](docs/development/START_HERE.md)／[進捗](docs/development/PROGRESS.json)。Blenderは `blender/environment/Meadow_Observation_v003.blend`。

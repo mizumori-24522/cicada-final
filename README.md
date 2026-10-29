@@ -1,8 +1,8 @@
 # 蝉Final（cicada-final）
 
-**最新は観察 v008です。** Finderで `godot/observation/木と切り株を観察する.command` をダブルクリック。
-Tで幹、Bで切り株へ寄り、詳細欄で新旧の樹皮・年輪と木の各部位を比べられます。
-[初めて開くときの案内](docs/development/START_HERE.md)、[第8段階の画像・実測・検証](docs/development/OBSERVATION_STAGE8.md)、[引き継ぎ](HANDOFF.md)を参照できます。以下には各段階の記録を残しています。
+**最新は観察 v009です。** Finderで `godot/observation/地面と小道を観察する.command` をダブルクリック。
+Gで足元へ寄り、詳細欄で地面の新旧を比較できます。渦模様を抑え、土と草の境界をなじませました。
+[初めて開くときの案内](docs/development/START_HERE.md)、[第9段階の画像・実測・検証](docs/development/OBSERVATION_STAGE9.md)、[引き継ぎ](HANDOFF.md)を参照できます。音素材は持ち主とClaudeの相談待ちです。以下には各段階の記録を残しています。
 
 
 蝉（アブラゼミ）の最期を描く PC ゲームの制作リポジトリ。タイトルは「セミファイナル」＝仰向けで死んだふりをして、近づくと暴れる蝉との掛け言葉。

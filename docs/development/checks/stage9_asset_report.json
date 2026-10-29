@@ -1,0 +1,57 @@
+{
+  "source": "/Users/mizumori/cicada-final-worktrees/observation-stage9/blender/environment/Meadow_Observation_v003.blend",
+  "source_sha256": "49c63a8590f003f49b876d80f2805b63fa775096c89979748de5fcb2d7f5a132",
+  "blend": "/Users/mizumori/cicada-final-worktrees/observation-stage9/blender/environment/Meadow_Observation_v004.blend",
+  "texture": "/Users/mizumori/cicada-final-worktrees/observation-stage9/godot/models/environment/meadow_ground_color_v004.png",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "geometry_and_uv_unchanged": true,
+  "verified_meshes": 338,
+  "ground_geometry_hash": "7e7a8e86fa40305fb6c621aaf60c4781c98ff5112e11b2931e0da54c672c4a86",
+  "ground_triangles": 20000,
+  "uv_max_error": 2.9802322387695312e-08,
+  "path_center": "x=0.55*sin(0.4*y)+0.13*y (Blender x/y)",
+  "path_transition_m": [
+    0.42,
+    1.02
+  ],
+  "grass_root_clearance_m": 0.7,
+  "stump_ellipse_m": [
+    0.63,
+    0.6
+  ],
+  "tree_bare_radius_m": [
+    0.95,
+    2.05
+  ],
+  "linear_colors": {
+    "grass": [
+      0.16500000655651093,
+      0.24500000476837158,
+      0.05999999865889549
+    ],
+    "soil": [
+      0.24500000476837158,
+      0.17000000178813934,
+      0.09200000017881393
+    ]
+  },
+  "linear_rgb_min": [
+    0.14990417803485928,
+    0.1646418464013717,
+    0.05775392223458897
+  ],
+  "linear_rgb_max": [
+    0.2521429807926422,
+    0.26072568205809776,
+    0.0946822605164472
+  ],
+  "notes": [
+    "既存v003 GLBの地面メッシュにGodot側で専用材質を上書きする。GLBの再出力はしない。",
+    "遠景の丘・草の形/配置・蝉・木・切り株・接触判定は維持。",
+    "草は11×12m試験区画のままで地面全体へ増やさない。",
+    "自作の色画像のみ。写真/外部素材なし。"
+  ]
+}
