@@ -117,5 +117,6 @@
       "implementation_commit": "96ed6e0e521483d2aee370558823a1a5ac9c78d0"
     }
   ],
-  "stage16_status": "持ち主とClaudeの相談待ち・未着手"
+  "stage16_status": "持ち主とClaudeの相談待ち・未着手",
+  "milestone_implementation_commit": "ba278e27f6d32251495722bba9370e8c6976daf8"
 }
