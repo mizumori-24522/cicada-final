@@ -1,5 +1,7 @@
 # 作業担当と引き継ぎ
 
+2026-10-29：第9段階は音の導入から「地面と小道の見た目」へ変更。音声素材は持ち主がClaudeと相談して決めるまで保留。Codexが `codex/observation-stage9`、`/Users/mizumori/cicada-final-worktrees/observation-stage9` で地面材質・比較用観察v009・進捗文書を担当する。同PCでのAIの実装は交代制とし、Claudeへ実作業を送信していない。
+
 2026-10-29：Codexは第8段階を実装・検証して保存。ブランチ `codex/observation-stage8` からmainへ統合。木の部位別計測、幹の接写材質、切り株断面、新しい観察v008を追加した。
 
 第1〜8段階はmainへ統合した区切りを次の担当へ渡す。Claudeなど別担当は `docs/audio/` で音源候補と利用条件、または `docs/gameplay/` で本編候補の整理を並行できる。環境と観察コードは同時編集しない。
