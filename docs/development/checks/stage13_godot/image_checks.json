@@ -1,0 +1,71 @@
+{
+  "checks": {
+    "all_38_photos_saved": true,
+    "all_raw_2880x1800": true,
+    "overview_noon_unchanged": true,
+    "overview_evening_unchanged": true,
+    "closeup_shadow_difference_visible": true
+  },
+  "metrics": {
+    "trunk_noon": {
+      "mean_abs_rgb_255": 0.4397388117283951,
+      "pixels_max_diff_over_4": 61539,
+      "note": "描画の差の量。画質の点数ではない。"
+    },
+    "trunk_evening": {
+      "mean_abs_rgb_255": 0.9262078189300411,
+      "pixels_max_diff_over_4": 606681,
+      "note": "描画の差の量。画質の点数ではない。"
+    },
+    "root_noon": {
+      "mean_abs_rgb_255": 0.19349922839506173,
+      "pixels_max_diff_over_4": 101277,
+      "note": "描画の差の量。画質の点数ではない。"
+    },
+    "root_evening": {
+      "mean_abs_rgb_255": 0.037989390432098764,
+      "pixels_max_diff_over_4": 28454,
+      "note": "描画の差の量。画質の点数ではない。"
+    },
+    "branch_noon": {
+      "mean_abs_rgb_255": 1.3922341820987654,
+      "pixels_max_diff_over_4": 573105,
+      "note": "描画の差の量。画質の点数ではない。"
+    },
+    "branch_evening": {
+      "mean_abs_rgb_255": 0.011903935185185186,
+      "pixels_max_diff_over_4": 8748,
+      "note": "描画の差の量。画質の点数ではない。"
+    },
+    "ground_noon": {
+      "mean_abs_rgb_255": 0.6050795396090535,
+      "pixels_max_diff_over_4": 72808,
+      "note": "描画の差の量。画質の点数ではない。"
+    },
+    "ground_evening": {
+      "mean_abs_rgb_255": 0.49567193930041153,
+      "pixels_max_diff_over_4": 250031,
+      "note": "描画の差の量。画質の点数ではない。"
+    },
+    "stump_noon": {
+      "mean_abs_rgb_255": 0.5787279449588477,
+      "pixels_max_diff_over_4": 70996,
+      "note": "描画の差の量。画質の点数ではない。"
+    },
+    "stump_evening": {
+      "mean_abs_rgb_255": 0.4633468364197531,
+      "pixels_max_diff_over_4": 234250,
+      "note": "描画の差の量。画質の点数ではない。"
+    },
+    "overview_noon": {
+      "mean_abs_rgb_255": 0.0,
+      "pixels_max_diff_over_4": 0,
+      "note": "描画の差の量。画質の点数ではない。"
+    },
+    "overview_evening": {
+      "mean_abs_rgb_255": 0.0,
+      "pixels_max_diff_over_4": 0,
+      "note": "描画の差の量。画質の点数ではない。"
+    }
+  }
+}

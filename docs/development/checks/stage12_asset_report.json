@@ -1,0 +1,26 @@
+{
+  "source_sha256": "86f57b30fc5880bd0e77ec6fbcabe705b869df35b58ca8e9fb55e678b38cad03",
+  "wood_geometry_hash": "7ee04dfec68ce986c80a4c147d10493eb60cd40afa5c957eae822ad64f5afdc6",
+  "wood_geometry_unchanged": true,
+  "flakes": 1877,
+  "triangles": 11262,
+  "height_m": [
+    0.0004508869218189525,
+    0.001299266320171656
+  ],
+  "max_surface_offset_m": 0.001379266320171656,
+  "anchor_exclusion_m": 0.055,
+  "region_local_z_m": [
+    0.58,
+    1.96
+  ],
+  "region_angle_radians": [
+    -2.0658,
+    -1.0758
+  ],
+  "notes": [
+    "足場の周囲55mmは細片を避ける。衝突と蝉の足場は元の幹のまま。",
+    "細片は幹の近くの小領域だけ。カメラ距離による表示はGodotで制御。",
+    "Blenderはbox投影、Godotは法線も含む三方向混合。完全に同じレンダーではない。"
+  ]
+}

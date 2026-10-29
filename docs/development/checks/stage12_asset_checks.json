@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "wood_geometry_unchanged": true,
+    "finite_vertices": true,
+    "surface_offset_below_1_5mm": true,
+    "footprint_clearance_above_3cm": true,
+    "no_degenerate_faces": true,
+    "one_flakes_object": true
+  },
+  "surface_offset_m": [
+    7.024512888165191e-05,
+    0.0013792290119454265
+  ],
+  "nearest_flake_vertex_to_anchor_m": 0.04096186078732371
+}

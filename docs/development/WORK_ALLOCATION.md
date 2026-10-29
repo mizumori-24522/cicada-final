@@ -1,18 +1,20 @@
 # 作業担当と引き継ぎ
 
+2026-10-29：依頼された第12・第13段階をCodexが専用ブランチ `codex/observation-stage12` で実装。接写樹皮と近景の影、旧新38画像を1回のMacBook表示へ集約して検証。音・本編ルールは保留。別チャットへ実装を送っていない。
+
 2026-10-29：追加2パート（第10・第11段階）は実装・検証してmainへ保存。第10段階は葉の距離表示、第11段階は草と共通の時計で細枝・葉を揺らす観察v011。音素材は相談待ち。実装は交代制で、別チャットへ実装を送信していない。
 
 2026-10-29：第9段階は音の導入から「地面と小道の見た目」へ変更し、実装・検証済み。音声素材は持ち主がClaudeと相談して決めるまで保留。ブランチ `codex/observation-stage9` からmainへ統合。同PCでのAIの実装は交代制とし、Claudeへ実作業を送信していない。
 
 2026-10-29：Codexは第8段階を実装・検証して保存。ブランチ `codex/observation-stage8` からmainへ統合。木の部位別計測、幹の接写材質、切り株断面、新しい観察v008を追加した。
 
-第1〜11段階はmainへ統合した区切りを次の担当へ渡す。音源と本編の案は相談し、同PCでの実装は担当を交代する。環境と観察コードを同時編集しない。
+第1〜13段階はmainへ統合した区切りを次の担当へ渡す。音源と本編の案は相談し、同PCでの実装は担当を交代する。環境と観察コードを同時編集しない。
 
 ## 正とする場所
 
 - リポジトリ：`/Users/mizumori/cicada-final`、GitHubの `mizumori-24522/cicada-final` のmain。
-- 最新の起動口：`godot/observation/木の風を観察する.command`。
-- [最初の案内](START_HERE.md)／[現在の進捗](PROGRESS.json)／[第11段階の画像](OBSERVATION_STAGE11.md)。
+- 最新の起動口：`godot/observation/光と影を観察する.command`。
+- [最初の案内](START_HERE.md)／[現在の進捗](PROGRESS.json)／[第13段階の画像](OBSERVATION_STAGE13.md)。
 - 別フォルダの `cicada-final-worktrees/observation-stageN` は制作ブランチの作業用コピー。次の作業は最新mainから始める。
 
 ## 今回Codexが変更した範囲
@@ -27,9 +29,9 @@
 ## 次に進める候補
 
 1. 音源候補と利用条件の整理、鳴き声の使い分け（051以降）。持ち主とClaudeの相談待ち。
-2. 木の接写範囲だけの立体樹皮片・影を詰める（015・066）。距離表示014はv010、葉・細枝の風064はv011で完了。
+2. 木の接写範囲の立体樹皮片015・影066はv012/v013で完了。広い範囲の反復や枝に沿った木目は今後の候補。
 3. 土と草の色境界067はv009で完了。草の広さ・地面の接写の細かな質感は今後の対象。
-4. v008樹皮の枝のUV投影、根張りのUV伸びと反復を調整する。
+4. 根・枝の伸びはv012の三方向投影で軽減。さらに美術を詰める場合は、専用UVと木目方向・反復を調整する。
 5. 観察・間接操作など、本編の短い試験案を選ぶ。遊び方を未相談のまま確定しない。
 
 ## 担当を交代するときの候補
@@ -46,6 +48,6 @@
 
 ## 保存済みの段階
 
-[1：最小観察](OBSERVATION_STAGE1.md) → [2：大木と草](OBSERVATION_STAGE2.md) → [3：足場と移動](OBSERVATION_STAGE3.md) → [4：撮影と停止](OBSERVATION_STAGE4.md) → [5：しおりと設定](OBSERVATION_STAGE5.md) → [6：昼と夕方](OBSERVATION_STAGE6.md) → [7：草と足元](OBSERVATION_STAGE7.md) → [8：木と切り株](OBSERVATION_STAGE8.md) → [9：地面と小道](OBSERVATION_STAGE9.md) → [10：葉の距離表示](OBSERVATION_STAGE10.md) → [11：葉と細枝の風](OBSERVATION_STAGE11.md)。
+[1：最小観察](OBSERVATION_STAGE1.md) → [2：大木と草](OBSERVATION_STAGE2.md) → [3：足場と移動](OBSERVATION_STAGE3.md) → [4：撮影と停止](OBSERVATION_STAGE4.md) → [5：しおりと設定](OBSERVATION_STAGE5.md) → [6：昼と夕方](OBSERVATION_STAGE6.md) → [7：草と足元](OBSERVATION_STAGE7.md) → [8：木と切り株](OBSERVATION_STAGE8.md) → [9：地面と小道](OBSERVATION_STAGE9.md) → [10：葉の距離表示](OBSERVATION_STAGE10.md) → [11：葉と細枝の風](OBSERVATION_STAGE11.md) → [12：樹皮の接写](OBSERVATION_STAGE12.md) → [13：近景の影](OBSERVATION_STAGE13.md)。
 
 草原原本：`/Users/mizumori/SemiFinal/assets/meadow/SemiFinal_Meadow_Kusunoki_v003.blend`。SHA256は `3cafe1cc02f0480cb69298031f5122394e17f80975fe15e913e7edb232d24b68` を維持。

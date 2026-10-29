@@ -1,0 +1,2007 @@
+{
+  "animations_seconds": {
+    "Dead": 1.0,
+    "Fall": 1.0,
+    "Final": 2.0,
+    "Fly": 0.400000005960464,
+    "Idle": 4.0,
+    "OnBack": 4.0,
+    "Sing": 3.0
+  },
+  "bark_checks": {},
+  "bark_detail": {
+    "collision_changed": false,
+    "distance_threshold_m": [
+      3.5,
+      4.5
+    ],
+    "flakes_triangles": 11262,
+    "flakes_visible": false,
+    "mode": "new",
+    "near_patch": false,
+    "persisted": false,
+    "projection": "world_triplanar_0.4x0.8m",
+    "relief": true
+  },
+  "bark_note": "元の幹と衝突判定は固定。根・枝のUV伸びを三方向投影で置換。足場周辺の薄い細片は3.5mで表示・4.5mで省略。",
+  "benchmark_cases": [],
+  "benchmark_note": "今回は同条件の画質比較のみ。速度計測は行っていない。",
+  "bone_count": 33,
+  "bookmark_count": 0,
+  "cameras": {
+    "branch": {
+      "fov_deg": 45.0,
+      "position": [
+        -2.5,
+        5.5,
+        -1.1
+      ],
+      "target": [
+        -3.0,
+        5.3,
+        -3.0
+      ]
+    },
+    "closeup": {
+      "fov_deg": 35.0,
+      "position": [
+        -0.64,
+        0.5020139,
+        0.58
+      ],
+      "target": [
+        -0.85,
+        0.3370139,
+        0.32
+      ]
+    },
+    "detail_far": {
+      "fov_deg": 40.0,
+      "position": [
+        28.6227798461914,
+        25.3396339416504,
+        40.2718887329102
+      ],
+      "target": [
+        -2,
+        7.5,
+        -3
+      ]
+    },
+    "detail_near": {
+      "fov_deg": 60.0,
+      "position": [
+        7.54092597961426,
+        8.47415256500244,
+        10.7572956085205
+      ],
+      "target": [
+        -2,
+        7.5,
+        -3
+      ]
+    },
+    "grass": {
+      "fov_deg": 52.0,
+      "position": [
+        1.6,
+        0.85,
+        2.6
+      ],
+      "target": [
+        -0.1,
+        0.12,
+        0.3
+      ]
+    },
+    "leaves": {
+      "fov_deg": 45.0,
+      "position": [
+        -6.0,
+        9.2,
+        -1.5
+      ],
+      "target": [
+        -5.4,
+        9.4,
+        -5.5
+      ]
+    },
+    "overview": {
+      "fov_deg": 40.0,
+      "position": [
+        17.0,
+        16.0,
+        24.0
+      ],
+      "target": [
+        -2.0,
+        7.5,
+        -3.0
+      ]
+    },
+    "root": {
+      "fov_deg": 45.0,
+      "position": [
+        -2.55,
+        0.53,
+        -2.04
+      ],
+      "target": [
+        -2.75,
+        0.3,
+        -2.86
+      ]
+    },
+    "upward": {
+      "fov_deg": 75.0,
+      "position": [
+        -2.9,
+        0.691,
+        -1.55
+      ],
+      "target": [
+        -3.0,
+        6.3,
+        -4.1
+      ]
+    }
+  },
+  "cicada_bounds": {
+    "position": [
+      -0.889284789562225,
+      0.315724909305573,
+      0.291516095399857
+    ],
+    "size": [
+      0.0634185671806335,
+      0.02569380402565,
+      0.0861905217170715
+    ]
+  },
+  "comparison_note": "影の到達範囲65mと昼夕の光・環境光は維持し、カメラ距離0.75〜8mで分割とbiasを連続補間。接写では最初の影範囲が1m、全景は従来6.5m。写真は同じカメラ・姿勢・風の時計で旧新を比較。画質や速度の改善は全環境を保証しない。",
+  "display": "macOS",
+  "environment_bounds": {
+    "position": [
+      -28.0,
+      -5.5,
+      -37.0
+    ],
+    "size": [
+      62.0,
+      7.59999990463257,
+      53.0
+    ]
+  },
+  "environment_path": "res://models/environment/meadow_base_v003.glb",
+  "environment_variant": "new",
+  "errors": [],
+  "frame_ms_mean": 0.0,
+  "frame_ms_p95": 0.0,
+  "grass_checks": {},
+  "grass_comparisons": [],
+  "grass_enabled": true,
+  "grass_mode": "mixed",
+  "grass_stats": {
+    "boundary_instances": 238,
+    "boundary_short_instances": 168,
+    "chunk_size_m": 2.0,
+    "chunks": 95,
+    "density": 32.0,
+    "enabled": true,
+    "instances": 2055,
+    "layout_chunks": 35,
+    "paused": false,
+    "placement_notes": "道の土幅.47mに根の余裕.70m、切株ellipse(.63,.60)、幹radius1.70mを除外。境界と区画端の密度を滑らかに下げ、境界は短草を優先。",
+    "position_checksum": 253.435992663317,
+    "seed": 28,
+    "source_range_x": [
+      -6.0,
+      5.0
+    ],
+    "source_range_y": [
+      -5.0,
+      7.0
+    ],
+    "species_mode": "mixed",
+    "triangles": 24495,
+    "type_counts": {
+      "clump": 111,
+      "short": 1055,
+      "tall": 889
+    },
+    "type_heights": {
+      "clump": [
+        0.12,
+        0.2
+      ],
+      "short": [
+        0.07,
+        0.13
+      ],
+      "tall": [
+        0.22,
+        0.32
+      ]
+    },
+    "type_triangle_totals": {
+      "clump": 1665,
+      "short": 9495,
+      "tall": 13335
+    },
+    "type_triangles": {
+      "clump": 15,
+      "short": 9,
+      "tall": 15
+    },
+    "version": "v007",
+    "wind_strength": 0.5,
+    "wind_time": 0.117189666666666
+  },
+  "grass_v006": {
+    "chunk_size_m": 2.0,
+    "chunks": 35,
+    "density": 22.0,
+    "enabled": false,
+    "instances": 2410,
+    "paused": false,
+    "position_checksum": 417.497961694128,
+    "seed": 28,
+    "source_range_x": [
+      -6.0,
+      5.0
+    ],
+    "source_range_y": [
+      -5.0,
+      7.0
+    ],
+    "triangles": 36150,
+    "wind_strength": 0.5,
+    "wind_time": 0.117189666666666
+  },
+  "grass_v007": {
+    "boundary_instances": 238,
+    "boundary_short_instances": 168,
+    "chunk_size_m": 2.0,
+    "chunks": 95,
+    "density": 32.0,
+    "enabled": true,
+    "instances": 2055,
+    "layout_chunks": 35,
+    "paused": false,
+    "placement_notes": "道の土幅.47mに根の余裕.70m、切株ellipse(.63,.60)、幹radius1.70mを除外。境界と区画端の密度を滑らかに下げ、境界は短草を優先。",
+    "position_checksum": 253.435992663317,
+    "seed": 28,
+    "source_range_x": [
+      -6.0,
+      5.0
+    ],
+    "source_range_y": [
+      -5.0,
+      7.0
+    ],
+    "species_mode": "mixed",
+    "triangles": 24495,
+    "type_counts": {
+      "clump": 111,
+      "short": 1055,
+      "tall": 889
+    },
+    "type_heights": {
+      "clump": [
+        0.12,
+        0.2
+      ],
+      "short": [
+        0.07,
+        0.13
+      ],
+      "tall": [
+        0.22,
+        0.32
+      ]
+    },
+    "type_triangle_totals": {
+      "clump": 1665,
+      "short": 9495,
+      "tall": 13335
+    },
+    "type_triangles": {
+      "clump": 15,
+      "short": 9,
+      "tall": 15
+    },
+    "version": "v007",
+    "wind_strength": 0.5,
+    "wind_time": 0.117189666666666
+  },
+  "ground": {
+    "geometry_changed": false,
+    "grass_root_clearance_m": 0.7,
+    "mode": "new",
+    "path_transition_m": [
+      0.42,
+      1.02
+    ],
+    "persisted": false,
+    "private_material": true,
+    "targets": 2,
+    "texture_path": "res://models/environment/meadow_ground_color_v004.png",
+    "texture_pixels": [
+      2048,
+      2048
+    ]
+  },
+  "ground_checks": {},
+  "ground_comparisons": [],
+  "input_checks": {
+    "closeup_key": {
+      "actual": "closeup",
+      "expected": "closeup",
+      "passed": true
+    },
+    "dead_does_not_loop": {
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    "dead_key": {
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    "distinct_identical_pan_events": {
+      "actual": 10.0000009536743,
+      "expected": 10.0,
+      "passed": true
+    },
+    "drag_20_points_across_panel": {
+      "actual": 10.0,
+      "expected": 10.0,
+      "passed": true
+    },
+    "drag_released_over_panel": {
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    "drag_started_outside_panel": {
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    "idle_key": {
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    "overview_key": {
+      "actual": "overview",
+      "expected": "overview",
+      "passed": true
+    },
+    "pan_over_panel_ignored": {
+      "actual": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    "pinch_zoom": {
+      "actual": 0.171454176306725,
+      "expected": 0.171454176306725,
+      "passed": true
+    },
+    "two_finger_pan": {
+      "actual": 5.00000047683716,
+      "expected": 5.0,
+      "passed": true
+    },
+    "wheel_zoom": {
+      "actual": 0.342908352613449,
+      "expected": 0.342908352613449,
+      "passed": true
+    }
+  },
+  "leaf_checks": {
+    "leaf_detail_configured": true,
+    "leaf_transform_matches": true
+  },
+  "leaf_comparisons": [],
+  "leaf_detail": {
+    "distance_m": 37.9298934936523,
+    "enter_simple_m": 35.0,
+    "leaf_triangles": 82944,
+    "level": "simple",
+    "mode": "auto",
+    "near_triangles": 165888,
+    "return_near_m": 30.0,
+    "simple_triangles": 82944,
+    "switches": 9
+  },
+  "light_checks": {
+    "environment_is_private": true
+  },
+  "lighting": {
+    "ambient_color": [
+      0.850000023841858,
+      0.910000026226044,
+      1.0,
+      1.0
+    ],
+    "ambient_energy": 0.649999976158142,
+    "background_color": [
+      0.689999997615814,
+      0.800000011920929,
+      0.879999995231628,
+      1.0
+    ],
+    "persisted": false,
+    "photos": {},
+    "preset": "noon",
+    "shadow_bias": 0.0500000007450581,
+    "shadow_normal_bias": 1.0,
+    "sun_color": [
+      1.0,
+      0.910000026226044,
+      0.759999990463257,
+      1.0
+    ],
+    "sun_energy": 1.70000004768372,
+    "sun_rotation_degrees": [
+      -48.0,
+      -30.0,
+      0.0
+    ]
+  },
+  "manifest_path": "res://models/environment/meadow_manifest_v003.json",
+  "measurement_note": "同一実行内の経過時間。シェーダー準備後に採取。目標fpsの合否判定ではない。",
+  "model_path": "res://models/aburazemi.glb",
+  "motion": {
+    "action": "Idle",
+    "active": false,
+    "duration": 0.0,
+    "elapsed": 0.0,
+    "mode": "idle",
+    "perch": "stump",
+    "position": [
+      -0.850000023841858,
+      0.33201390504837,
+      0.319999992847443
+    ]
+  },
+  "motion_checks": {},
+  "node_count": 986,
+  "paused": false,
+  "perch_setup": {
+    "camera_constraint": "地面関数の高さ制限と、直前の視点から半径2cm球をsweep。注視点からは射線を出さない。初期の表面重なりを検出した場合は脱出を妨げないためsweepを省く",
+    "camera_initial_overlap_skips": 0,
+    "camera_radius_m": 0.02,
+    "collision_count": 3,
+    "collision_meshes": [
+      "/root/Observation/EnvironmentInstance/MeadowGround",
+      "/root/Observation/EnvironmentInstance/Cicada perch _ small old stump_mesh",
+      "/root/Observation/TreeGame/TreeWoodGame"
+    ],
+    "errors": [],
+    "foot_distance_m": 0.0162890031933784,
+    "hits": {
+      "ground": {
+        "mesh": "MeadowGround",
+        "normal": [
+          -0.0615249350667,
+          0.997147262096405,
+          0.0437272451817989
+        ],
+        "point": [
+          0.0,
+          -0.00828218460083008,
+          0.800000011920929
+        ]
+      },
+      "trunk": {
+        "mesh": "TreeWoodGame",
+        "normal": [
+          -0.327138453722,
+          0.0593972690403461,
+          0.943107843399048
+        ],
+        "point": [
+          -3.0,
+          1.29999995231628,
+          -2.89606261253357
+        ]
+      }
+    },
+    "perch_names": [
+      "stump",
+      "ground",
+      "trunk"
+    ]
+  },
+  "photo_directory": "/Users/mizumori/Library/Application Support/Godot/app_userdata/蝉Final ビューア/screenshots",
+  "preferences_path": "/tmp/semifinal-stage13-render.cfg",
+  "renderer": "mobile",
+  "sample_count": 0,
+  "scene": "res://observation/shadow_observation.tscn",
+  "session_checks": {},
+  "settings": {
+    "details_open": true,
+    "grass_enabled": true,
+    "tree_enabled": true,
+    "tree_mode": "game",
+    "wind_strength": 0.5
+  },
+  "shadow_checks": {
+    "all_comparison_photos": true,
+    "bark_branch_evening_fixed": true,
+    "bark_branch_noon_fixed": true,
+    "bark_root_evening_fixed": true,
+    "bark_root_noon_fixed": true,
+    "bark_trunk_evening_fixed": true,
+    "bark_trunk_noon_fixed": true,
+    "branch_evening_previous_fixed": true,
+    "branch_evening_tuned_fixed": true,
+    "branch_noon_previous_fixed": true,
+    "branch_noon_tuned_fixed": true,
+    "colliders_and_perches_unchanged": true,
+    "ground_evening_previous_fixed": true,
+    "ground_evening_tuned_fixed": true,
+    "ground_noon_previous_fixed": true,
+    "ground_noon_tuned_fixed": true,
+    "overview_evening_previous_fixed": true,
+    "overview_evening_tuned_fixed": true,
+    "overview_noon_previous_fixed": true,
+    "overview_noon_tuned_fixed": true,
+    "reset_tuned_noon": true,
+    "root_evening_previous_fixed": true,
+    "root_evening_tuned_fixed": true,
+    "root_noon_previous_fixed": true,
+    "root_noon_tuned_fixed": true,
+    "shadow_configured": true,
+    "stump_evening_previous_fixed": true,
+    "stump_evening_tuned_fixed": true,
+    "stump_noon_previous_fixed": true,
+    "stump_noon_tuned_fixed": true,
+    "trunk_evening_previous_fixed": true,
+    "trunk_evening_tuned_fixed": true,
+    "trunk_noon_previous_fixed": true,
+    "trunk_noon_tuned_fixed": true
+  },
+  "shadow_detail": {
+    "directional_shadow_max_distance": 65.0,
+    "directional_shadow_mode": 2,
+    "directional_shadow_split_1": 0.100000001490116,
+    "directional_shadow_split_2": 0.200000002980232,
+    "directional_shadow_split_3": 0.5,
+    "distance_m": 34.0917930603027,
+    "first_split_m": 6.50000009685755,
+    "mode": "tuned",
+    "persisted": false,
+    "shadow_bias": 0.0500000007450581,
+    "shadow_normal_bias": 1.0
+  },
+  "shadow_photos": {
+    "bark_branch_evening_new": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "new",
+        "near_patch": false,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 15,
+      "lighting": "evening",
+      "rendered_primitives": 1106636,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0218138564378023,
+        "directional_shadow_split_2": 0.107598192989826,
+        "directional_shadow_split_3": 0.361397296190262,
+        "distance_m": 1.97484171390533,
+        "first_split_m": 1.41790066845715,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0222794581204653,
+        "shadow_normal_bias": 0.815196394920349
+      }
+    },
+    "bark_branch_evening_previous": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "previous",
+        "near_patch": false,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 15,
+      "lighting": "evening",
+      "rendered_primitives": 1106636,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0218138564378023,
+        "directional_shadow_split_2": 0.107598192989826,
+        "directional_shadow_split_3": 0.361397296190262,
+        "distance_m": 1.97484171390533,
+        "first_split_m": 1.41790066845715,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0222794581204653,
+        "shadow_normal_bias": 0.815196394920349
+      }
+    },
+    "bark_branch_noon_new": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "new",
+        "near_patch": false,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 18,
+      "lighting": "noon",
+      "rendered_primitives": 1358175,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0218138564378023,
+        "directional_shadow_split_2": 0.107598192989826,
+        "directional_shadow_split_3": 0.361397296190262,
+        "distance_m": 1.97484171390533,
+        "first_split_m": 1.41790066845715,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0222794581204653,
+        "shadow_normal_bias": 0.815196394920349
+      }
+    },
+    "bark_branch_noon_previous": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "previous",
+        "near_patch": false,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 18,
+      "lighting": "noon",
+      "rendered_primitives": 1358175,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0218138564378023,
+        "directional_shadow_split_2": 0.107598192989826,
+        "directional_shadow_split_3": 0.361397296190262,
+        "distance_m": 1.97484171390533,
+        "first_split_m": 1.41790066845715,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0222794581204653,
+        "shadow_normal_bias": 0.815196394920349
+      }
+    },
+    "bark_root_evening_new": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": true,
+        "mode": "new",
+        "near_patch": true,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 120,
+      "lighting": "evening",
+      "rendered_primitives": 371012,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0154589870944619,
+        "directional_shadow_split_2": 0.100087895989418,
+        "directional_shadow_split_3": 0.350131839513779,
+        "distance_m": 0.874814212322235,
+        "first_split_m": 1.00483416114002,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0200263690203428,
+        "shadow_normal_bias": 0.800175786018372
+      }
+    },
+    "bark_root_evening_previous": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "previous",
+        "near_patch": true,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 119,
+      "lighting": "evening",
+      "rendered_primitives": 337226,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0154589870944619,
+        "directional_shadow_split_2": 0.100087895989418,
+        "directional_shadow_split_3": 0.350131839513779,
+        "distance_m": 0.874814212322235,
+        "first_split_m": 1.00483416114002,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0200263690203428,
+        "shadow_normal_bias": 0.800175786018372
+      }
+    },
+    "bark_root_noon_new": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": true,
+        "mode": "new",
+        "near_patch": true,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 203,
+      "lighting": "noon",
+      "rendered_primitives": 1233401,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0154589870944619,
+        "directional_shadow_split_2": 0.100087895989418,
+        "directional_shadow_split_3": 0.350131839513779,
+        "distance_m": 0.874814212322235,
+        "first_split_m": 1.00483416114002,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0200263690203428,
+        "shadow_normal_bias": 0.800175786018372
+      }
+    },
+    "bark_root_noon_previous": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "previous",
+        "near_patch": true,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 202,
+      "lighting": "noon",
+      "rendered_primitives": 1188353,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0154589870944619,
+        "directional_shadow_split_2": 0.100087895989418,
+        "directional_shadow_split_3": 0.350131839513779,
+        "distance_m": 0.874814212322235,
+        "first_split_m": 1.00483416114002,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0200263690203428,
+        "shadow_normal_bias": 0.800175786018372
+      }
+    },
+    "bark_trunk_evening_new": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": true,
+        "mode": "new",
+        "near_patch": true,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 97,
+      "lighting": "evening",
+      "rendered_primitives": 375795,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0153846153989434,
+        "directional_shadow_split_2": 0.100000001490116,
+        "directional_shadow_split_3": 0.349999994039536,
+        "distance_m": 0.372726500034332,
+        "first_split_m": 1.00000000093132,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0199999995529652,
+        "shadow_normal_bias": 0.800000011920929
+      }
+    },
+    "bark_trunk_evening_previous": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "previous",
+        "near_patch": true,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 96,
+      "lighting": "evening",
+      "rendered_primitives": 342009,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0153846153989434,
+        "directional_shadow_split_2": 0.100000001490116,
+        "directional_shadow_split_3": 0.349999994039536,
+        "distance_m": 0.372726500034332,
+        "first_split_m": 1.00000000093132,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0199999995529652,
+        "shadow_normal_bias": 0.800000011920929
+      }
+    },
+    "bark_trunk_noon_new": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": true,
+        "mode": "new",
+        "near_patch": true,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 99,
+      "lighting": "noon",
+      "rendered_primitives": 1154591,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0153846153989434,
+        "directional_shadow_split_2": 0.100000001490116,
+        "directional_shadow_split_3": 0.349999994039536,
+        "distance_m": 0.372726500034332,
+        "first_split_m": 1.00000000093132,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0199999995529652,
+        "shadow_normal_bias": 0.800000011920929
+      }
+    },
+    "bark_trunk_noon_previous": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "previous",
+        "near_patch": true,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 98,
+      "lighting": "noon",
+      "rendered_primitives": 1120805,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0153846153989434,
+        "directional_shadow_split_2": 0.100000001490116,
+        "directional_shadow_split_3": 0.349999994039536,
+        "distance_m": 0.372726500034332,
+        "first_split_m": 1.00000000093132,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0199999995529652,
+        "shadow_normal_bias": 0.800000011920929
+      }
+    },
+    "branch_evening_previous": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "new",
+        "near_patch": false,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 14,
+      "lighting": "evening",
+      "rendered_primitives": 1087356,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.100000001490116,
+        "directional_shadow_split_2": 0.200000002980232,
+        "directional_shadow_split_3": 0.5,
+        "distance_m": 1.97484171390533,
+        "first_split_m": 6.50000009685755,
+        "mode": "previous",
+        "persisted": false,
+        "shadow_bias": 0.0500000007450581,
+        "shadow_normal_bias": 1.0
+      }
+    },
+    "branch_evening_tuned": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "new",
+        "near_patch": false,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 15,
+      "lighting": "evening",
+      "rendered_primitives": 1106636,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0218138564378023,
+        "directional_shadow_split_2": 0.107598192989826,
+        "directional_shadow_split_3": 0.361397296190262,
+        "distance_m": 1.97484171390533,
+        "first_split_m": 1.41790066845715,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0222794581204653,
+        "shadow_normal_bias": 0.815196394920349
+      }
+    },
+    "branch_noon_previous": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "new",
+        "near_patch": false,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 18,
+      "lighting": "noon",
+      "rendered_primitives": 1358875,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.100000001490116,
+        "directional_shadow_split_2": 0.200000002980232,
+        "directional_shadow_split_3": 0.5,
+        "distance_m": 1.97484171390533,
+        "first_split_m": 6.50000009685755,
+        "mode": "previous",
+        "persisted": false,
+        "shadow_bias": 0.0500000007450581,
+        "shadow_normal_bias": 1.0
+      }
+    },
+    "branch_noon_tuned": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "new",
+        "near_patch": false,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 18,
+      "lighting": "noon",
+      "rendered_primitives": 1358175,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0218138564378023,
+        "directional_shadow_split_2": 0.107598192989826,
+        "directional_shadow_split_3": 0.361397296190262,
+        "distance_m": 1.97484171390533,
+        "first_split_m": 1.41790066845715,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0222794581204653,
+        "shadow_normal_bias": 0.815196394920349
+      }
+    },
+    "ground_evening_previous": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "new",
+        "near_patch": false,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 45,
+      "lighting": "evening",
+      "rendered_primitives": 324062,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.100000001490116,
+        "directional_shadow_split_2": 0.200000002980232,
+        "directional_shadow_split_3": 0.5,
+        "distance_m": 0.372726410627365,
+        "first_split_m": 6.50000009685755,
+        "mode": "previous",
+        "persisted": false,
+        "shadow_bias": 0.0500000007450581,
+        "shadow_normal_bias": 1.0
+      }
+    },
+    "ground_evening_tuned": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "new",
+        "near_patch": false,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 46,
+      "lighting": "evening",
+      "rendered_primitives": 344310,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0153846153989434,
+        "directional_shadow_split_2": 0.100000001490116,
+        "directional_shadow_split_3": 0.349999994039536,
+        "distance_m": 0.372726410627365,
+        "first_split_m": 1.00000000093132,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0199999995529652,
+        "shadow_normal_bias": 0.800000011920929
+      }
+    },
+    "ground_noon_previous": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "new",
+        "near_patch": false,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 48,
+      "lighting": "noon",
+      "rendered_primitives": 1128638,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.100000001490116,
+        "directional_shadow_split_2": 0.200000002980232,
+        "directional_shadow_split_3": 0.5,
+        "distance_m": 0.372726410627365,
+        "first_split_m": 6.50000009685755,
+        "mode": "previous",
+        "persisted": false,
+        "shadow_bias": 0.0500000007450581,
+        "shadow_normal_bias": 1.0
+      }
+    },
+    "ground_noon_tuned": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "new",
+        "near_patch": false,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 49,
+      "lighting": "noon",
+      "rendered_primitives": 1183245,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0153846153989434,
+        "directional_shadow_split_2": 0.100000001490116,
+        "directional_shadow_split_3": 0.349999994039536,
+        "distance_m": 0.372726410627365,
+        "first_split_m": 1.00000000093132,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0199999995529652,
+        "shadow_normal_bias": 0.800000011920929
+      }
+    },
+    "overview_evening_previous": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "new",
+        "near_patch": false,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 759,
+      "lighting": "evening",
+      "rendered_primitives": 572466,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.100000001490116,
+        "directional_shadow_split_2": 0.200000002980232,
+        "directional_shadow_split_3": 0.5,
+        "distance_m": 34.0917930603027,
+        "first_split_m": 6.50000009685755,
+        "mode": "previous",
+        "persisted": false,
+        "shadow_bias": 0.0500000007450581,
+        "shadow_normal_bias": 1.0
+      }
+    },
+    "overview_evening_tuned": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "new",
+        "near_patch": false,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 759,
+      "lighting": "evening",
+      "rendered_primitives": 572466,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.100000001490116,
+        "directional_shadow_split_2": 0.200000002980232,
+        "directional_shadow_split_3": 0.5,
+        "distance_m": 34.0917930603027,
+        "first_split_m": 6.50000009685755,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0500000007450581,
+        "shadow_normal_bias": 1.0
+      }
+    },
+    "overview_noon_previous": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "new",
+        "near_patch": false,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 759,
+      "lighting": "noon",
+      "rendered_primitives": 582466,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.100000001490116,
+        "directional_shadow_split_2": 0.200000002980232,
+        "directional_shadow_split_3": 0.5,
+        "distance_m": 34.0917930603027,
+        "first_split_m": 6.50000009685755,
+        "mode": "previous",
+        "persisted": false,
+        "shadow_bias": 0.0500000007450581,
+        "shadow_normal_bias": 1.0
+      }
+    },
+    "overview_noon_tuned": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "new",
+        "near_patch": false,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 759,
+      "lighting": "noon",
+      "rendered_primitives": 582466,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.100000001490116,
+        "directional_shadow_split_2": 0.200000002980232,
+        "directional_shadow_split_3": 0.5,
+        "distance_m": 34.0917930603027,
+        "first_split_m": 6.50000009685755,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0500000007450581,
+        "shadow_normal_bias": 1.0
+      }
+    },
+    "root_evening_previous": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": true,
+        "mode": "new",
+        "near_patch": true,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 120,
+      "lighting": "evening",
+      "rendered_primitives": 360666,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.100000001490116,
+        "directional_shadow_split_2": 0.200000002980232,
+        "directional_shadow_split_3": 0.5,
+        "distance_m": 0.874814212322235,
+        "first_split_m": 6.50000009685755,
+        "mode": "previous",
+        "persisted": false,
+        "shadow_bias": 0.0500000007450581,
+        "shadow_normal_bias": 1.0
+      }
+    },
+    "root_evening_tuned": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": true,
+        "mode": "new",
+        "near_patch": true,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 120,
+      "lighting": "evening",
+      "rendered_primitives": 371012,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0154589870944619,
+        "directional_shadow_split_2": 0.100087895989418,
+        "directional_shadow_split_3": 0.350131839513779,
+        "distance_m": 0.874814212322235,
+        "first_split_m": 1.00483416114002,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0200263690203428,
+        "shadow_normal_bias": 0.800175786018372
+      }
+    },
+    "root_noon_previous": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": true,
+        "mode": "new",
+        "near_patch": true,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 172,
+      "lighting": "noon",
+      "rendered_primitives": 1220415,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.100000001490116,
+        "directional_shadow_split_2": 0.200000002980232,
+        "directional_shadow_split_3": 0.5,
+        "distance_m": 0.874814212322235,
+        "first_split_m": 6.50000009685755,
+        "mode": "previous",
+        "persisted": false,
+        "shadow_bias": 0.0500000007450581,
+        "shadow_normal_bias": 1.0
+      }
+    },
+    "root_noon_tuned": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": true,
+        "mode": "new",
+        "near_patch": true,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 203,
+      "lighting": "noon",
+      "rendered_primitives": 1233401,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0154589870944619,
+        "directional_shadow_split_2": 0.100087895989418,
+        "directional_shadow_split_3": 0.350131839513779,
+        "distance_m": 0.874814212322235,
+        "first_split_m": 1.00483416114002,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0200263690203428,
+        "shadow_normal_bias": 0.800175786018372
+      }
+    },
+    "stump_evening_previous": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "new",
+        "near_patch": false,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 60,
+      "lighting": "evening",
+      "rendered_primitives": 325198,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.100000001490116,
+        "directional_shadow_split_2": 0.200000002980232,
+        "directional_shadow_split_3": 0.5,
+        "distance_m": 0.37272647023201,
+        "first_split_m": 6.50000009685755,
+        "mode": "previous",
+        "persisted": false,
+        "shadow_bias": 0.0500000007450581,
+        "shadow_normal_bias": 1.0
+      }
+    },
+    "stump_evening_tuned": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "new",
+        "near_patch": false,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 61,
+      "lighting": "evening",
+      "rendered_primitives": 345578,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0153846153989434,
+        "directional_shadow_split_2": 0.100000001490116,
+        "directional_shadow_split_3": 0.349999994039536,
+        "distance_m": 0.37272647023201,
+        "first_split_m": 1.00000000093132,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0199999995529652,
+        "shadow_normal_bias": 0.800000011920929
+      }
+    },
+    "stump_noon_previous": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "new",
+        "near_patch": false,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 62,
+      "lighting": "noon",
+      "rendered_primitives": 1099734,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.100000001490116,
+        "directional_shadow_split_2": 0.200000002980232,
+        "directional_shadow_split_3": 0.5,
+        "distance_m": 0.37272647023201,
+        "first_split_m": 6.50000009685755,
+        "mode": "previous",
+        "persisted": false,
+        "shadow_bias": 0.0500000007450581,
+        "shadow_normal_bias": 1.0
+      }
+    },
+    "stump_noon_tuned": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "new",
+        "near_patch": false,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 64,
+      "lighting": "noon",
+      "rendered_primitives": 1183809,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0153846153989434,
+        "directional_shadow_split_2": 0.100000001490116,
+        "directional_shadow_split_3": 0.349999994039536,
+        "distance_m": 0.37272647023201,
+        "first_split_m": 1.00000000093132,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0199999995529652,
+        "shadow_normal_bias": 0.800000011920929
+      }
+    },
+    "trunk_evening_previous": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": true,
+        "mode": "new",
+        "near_patch": true,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 96,
+      "lighting": "evening",
+      "rendered_primitives": 343065,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.100000001490116,
+        "directional_shadow_split_2": 0.200000002980232,
+        "directional_shadow_split_3": 0.5,
+        "distance_m": 0.372726500034332,
+        "first_split_m": 6.50000009685755,
+        "mode": "previous",
+        "persisted": false,
+        "shadow_bias": 0.0500000007450581,
+        "shadow_normal_bias": 1.0
+      }
+    },
+    "trunk_evening_tuned": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": true,
+        "mode": "new",
+        "near_patch": true,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 97,
+      "lighting": "evening",
+      "rendered_primitives": 375795,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0153846153989434,
+        "directional_shadow_split_2": 0.100000001490116,
+        "directional_shadow_split_3": 0.349999994039536,
+        "distance_m": 0.372726500034332,
+        "first_split_m": 1.00000000093132,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0199999995529652,
+        "shadow_normal_bias": 0.800000011920929
+      }
+    },
+    "trunk_no_flakes": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": false,
+        "mode": "new",
+        "near_patch": true,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 98,
+      "lighting": "noon",
+      "rendered_primitives": 1120805,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0153846153989434,
+        "directional_shadow_split_2": 0.100000001490116,
+        "directional_shadow_split_3": 0.349999994039536,
+        "distance_m": 0.372726500034332,
+        "first_split_m": 1.00000000093132,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0199999995529652,
+        "shadow_normal_bias": 0.800000011920929
+      }
+    },
+    "trunk_no_normal": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": true,
+        "mode": "new",
+        "near_patch": true,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": false
+      },
+      "draw_calls": 99,
+      "lighting": "noon",
+      "rendered_primitives": 1154591,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0153846153989434,
+        "directional_shadow_split_2": 0.100000001490116,
+        "directional_shadow_split_3": 0.349999994039536,
+        "distance_m": 0.372726500034332,
+        "first_split_m": 1.00000000093132,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0199999995529652,
+        "shadow_normal_bias": 0.800000011920929
+      }
+    },
+    "trunk_noon_previous": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": true,
+        "mode": "new",
+        "near_patch": true,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 97,
+      "lighting": "noon",
+      "rendered_primitives": 948921,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.100000001490116,
+        "directional_shadow_split_2": 0.200000002980232,
+        "directional_shadow_split_3": 0.5,
+        "distance_m": 0.372726500034332,
+        "first_split_m": 6.50000009685755,
+        "mode": "previous",
+        "persisted": false,
+        "shadow_bias": 0.0500000007450581,
+        "shadow_normal_bias": 1.0
+      }
+    },
+    "trunk_noon_tuned": {
+      "bark": {
+        "collision_changed": false,
+        "distance_threshold_m": [
+          3.5,
+          4.5
+        ],
+        "flakes_triangles": 11262,
+        "flakes_visible": true,
+        "mode": "new",
+        "near_patch": true,
+        "persisted": false,
+        "projection": "world_triplanar_0.4x0.8m",
+        "relief": true
+      },
+      "draw_calls": 99,
+      "lighting": "noon",
+      "rendered_primitives": 1154591,
+      "shadow": {
+        "directional_shadow_max_distance": 65.0,
+        "directional_shadow_mode": 2,
+        "directional_shadow_split_1": 0.0153846153989434,
+        "directional_shadow_split_2": 0.100000001490116,
+        "directional_shadow_split_3": 0.349999994039536,
+        "distance_m": 0.372726500034332,
+        "first_split_m": 1.00000000093132,
+        "mode": "tuned",
+        "persisted": false,
+        "shadow_bias": 0.0199999995529652,
+        "shadow_normal_bias": 0.800000011920929
+      }
+    }
+  },
+  "stage": "shadow_observation_v013",
+  "tools_checks": {},
+  "tree_enabled": true,
+  "tree_game_bounds": {
+    "position": [
+      -12.7058172225952,
+      -0.415147125720978,
+      -12.9838609695435
+    ],
+    "size": [
+      19.7319965362549,
+      17.4872608184814,
+      18.1145877838135
+    ]
+  },
+  "tree_mode": "game",
+  "tree_reference_bounds": {
+    "position": [
+      -12.7432813644409,
+      -0.415147125720978,
+      -12.9838609695435
+    ],
+    "size": [
+      19.7982521057129,
+      17.5036754608154,
+      18.1145877838135
+    ]
+  },
+  "tree_wind": {
+    "clock_source": "active_grass",
+    "enabled": true,
+    "max_displacement_m": 0.0145,
+    "targets": 2,
+    "wind_direction": [
+      0.920000016689301,
+      0.389999985694885
+    ],
+    "wind_strength": 0.5,
+    "wind_time": 0.117189666666666
+  },
+  "viewport_pixels": [
+    1440.0,
+    900.0
+  ],
+  "vsync_mode": 1,
+  "warnings": [],
+  "wind_benchmarks": [],
+  "wind_checks": {
+    "wind_configured": true,
+    "wind_transforms_match": true
+  },
+  "window_position_pixels": [
+    6286,
+    212
+  ],
+  "window_screen": 0,
+  "wood_checks": {},
+  "wood_comparisons": [],
+  "wood_parts": {
+    "legacy": {
+      "bark_material_count": 0,
+      "bark_relief_available": false,
+      "bark_relief_enabled": true,
+      "enabled_mesh_count": 3,
+      "enabled_triangles": 250899,
+      "groups": {
+        "branches": {
+          "enabled": true,
+          "meshes": 1,
+          "name": "細枝・葉柄",
+          "nodes": [
+            "TreeBranchesGame"
+          ],
+          "triangles": 29160
+        },
+        "flakes": {
+          "enabled": true,
+          "meshes": 0,
+          "name": "樹皮片（原型のみ）",
+          "nodes": [],
+          "triangles": 0
+        },
+        "leaves": {
+          "enabled": true,
+          "meshes": 1,
+          "name": "葉",
+          "nodes": [
+            "TreeLeavesGame"
+          ],
+          "triangles": 165888
+        },
+        "trunk": {
+          "enabled": true,
+          "meshes": 1,
+          "name": "幹・太枝",
+          "nodes": [
+            "TreeWoodGame"
+          ],
+          "triangles": 55851
+        }
+      },
+      "mesh_count": 3,
+      "triangles": 250899,
+      "ungrouped_nodes": [],
+      "visibility_note": "部位のローカル表示状態。親の木全体の表示や、カメラによる描画範囲は含まない"
+    },
+    "new": {
+      "bark_material_count": 1,
+      "bark_relief_available": true,
+      "bark_relief_enabled": true,
+      "enabled_mesh_count": 3,
+      "enabled_triangles": 167955,
+      "groups": {
+        "branches": {
+          "enabled": true,
+          "meshes": 1,
+          "name": "細枝・葉柄",
+          "nodes": [
+            "TreeBranchesGame"
+          ],
+          "triangles": 29160
+        },
+        "flakes": {
+          "enabled": false,
+          "meshes": 1,
+          "name": "接写の樹皮片",
+          "nodes": [
+            "BarkFlakesCloseup"
+          ],
+          "triangles": 11262
+        },
+        "leaves": {
+          "enabled": true,
+          "meshes": 1,
+          "name": "葉",
+          "nodes": [
+            "TreeLeavesGame"
+          ],
+          "triangles": 82944
+        },
+        "trunk": {
+          "enabled": true,
+          "meshes": 1,
+          "name": "幹・太枝",
+          "nodes": [
+            "TreeWoodGame"
+          ],
+          "triangles": 55851
+        }
+      },
+      "mesh_count": 4,
+      "triangles": 179217,
+      "ungrouped_nodes": [],
+      "visibility_note": "基本3部位の選択状態と、距離により表示される接写の樹皮片を含む。親の木の非表示は別管理。"
+    },
+    "reference": {
+      "bark_material_count": 0,
+      "bark_relief_available": false,
+      "bark_relief_enabled": true,
+      "enabled_mesh_count": 5,
+      "enabled_triangles": 838152,
+      "groups": {
+        "branches": {
+          "enabled": true,
+          "meshes": 2,
+          "name": "細枝・葉柄",
+          "nodes": [
+            "Kusunoki _ secondary branches and twigs",
+            "Kusunoki _ fine connected leaf sprays"
+          ],
+          "triangles": 200232
+        },
+        "flakes": {
+          "enabled": true,
+          "meshes": 1,
+          "name": "樹皮片（原型のみ）",
+          "nodes": [
+            "Kusunoki _ shallow physical bark flakes"
+          ],
+          "triangles": 38700
+        },
+        "leaves": {
+          "enabled": true,
+          "meshes": 1,
+          "name": "葉",
+          "nodes": [
+            "Kusunoki _ individual folded leaves"
+          ],
+          "triangles": 497664
+        },
+        "trunk": {
+          "enabled": true,
+          "meshes": 1,
+          "name": "幹・太枝",
+          "nodes": [
+            "Kusunoki _ fused trunk, buttresses and main limbs"
+          ],
+          "triangles": 101556
+        }
+      },
+      "mesh_count": 5,
+      "triangles": 838152,
+      "ungrouped_nodes": [],
+      "visibility_note": "部位のローカル表示状態。親の木全体の表示や、カメラによる描画範囲は含まない"
+    }
+  },
+  "wood_photos": {}
+}

@@ -1,8 +1,8 @@
 # 蝉Final（cicada-final）
 
-**最新は観察 v011です。** Finderで `godot/observation/木の風を観察する.command` をダブルクリック。
-Lで葉へ寄り、詳細欄で木の風揺れと共通の風の強さを比べられます。葉の距離表示・地面・木と切り株の比較も継続。
-[最初の案内](docs/development/START_HERE.md)、[第11段階の風プレビューと検証](docs/development/OBSERVATION_STAGE11.md)、[第10段階の距離表示](docs/development/OBSERVATION_STAGE10.md)、[引き継ぎ](HANDOFF.md)。音素材は持ち主とClaudeの相談待ちです。
+**最新は観察 v013です。** Finderで `godot/observation/光と影を観察する.command` をダブルクリック。
+T/Bで幹・切り株の蝉へ寄り、詳細欄で「接写に合わせた影」と樹皮の旧新を比較。根元・太枝の視点、葉と細枝の風、距離表示も使えます。
+[最初の案内](docs/development/START_HERE.md)、[第12段階の樹皮接写](docs/development/OBSERVATION_STAGE12.md)、[第13段階の影と検証](docs/development/OBSERVATION_STAGE13.md)、[引き継ぎ](HANDOFF.md)。音素材は持ち主とClaudeの相談待ちです。
 
 
 蝉（アブラゼミ）の最期を描く PC ゲームの制作リポジトリ。タイトルは「セミファイナル」＝仰向けで死んだふりをして、近づくと暴れる蝉との掛け言葉。
