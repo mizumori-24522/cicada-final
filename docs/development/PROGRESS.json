@@ -118,5 +118,5 @@
     }
   ],
   "stage16_status": "実装・検証済み。codex/observation-stage16でClaudeレビュー待ち。",
-  "milestone_implementation_commit": "後続のHANDOFF記録コミットを参照"
+  "milestone_implementation_commit": "a32f2adb33cfd2b9e6f86cf4deb4fff824e6439a"
 }
