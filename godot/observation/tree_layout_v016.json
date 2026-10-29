@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "note": "同じクスノキを使った配置の見本。新しい樹種の造形ではありません。positionは幹基部、追加木のYは地面へのレイで合わせます。",
+  "trees": [
+    {"id": "main", "label": "主木・元の大木", "definition": "res://observation/trees/kusunoki.tres", "adopt_existing": true},
+    {"id": "west", "label": "西の木・小さめ", "definition": "res://observation/trees/kusunoki.tres", "position": [-12, 0, -12], "yaw_degrees": -32, "scale": 0.62},
+    {"id": "east", "label": "東の木・中くらい", "definition": "res://observation/trees/kusunoki.tres", "position": [9, 0, -9], "yaw_degrees": 37, "scale": 0.78}
+  ]
+}

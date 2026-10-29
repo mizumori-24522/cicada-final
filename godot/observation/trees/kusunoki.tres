@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="" load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://observation/trees/tree_definition.gd" id="1_definition"]
+[ext_resource type="PackedScene" path="res://models/environment/tree_game_v003.glb" id="2_visual"]
+[ext_resource type="PackedScene" path="res://models/environment/tree_wind_v001.glb" id="3_wind"]
+[ext_resource type="PackedScene" path="res://models/environment/tree_bark_closeup_v001.glb" id="4_bark"]
+[ext_resource type="Texture2D" path="res://models/environment/bark_closeup_color_v003.png" id="5_color"]
+[ext_resource type="Texture2D" path="res://models/environment/bark_closeup_normal_v003.png" id="6_normal"]
+
+[resource]
+script = ExtResource("1_definition")
+definition_id = "kusunoki_v001"
+display_name = "クスノキ"
+visual_scene = ExtResource("2_visual")
+wind_scene = ExtResource("3_wind")
+bark_scene = ExtResource("4_bark")
+asset_origin = Vector3(-3, 0.0414125063, -4)
+bark_color = ExtResource("5_color")
+bark_normal = ExtResource("6_normal")
+bark_patch_local = Vector3(0, 1.2585874937, 1.103937)
+leaf_preview_local = Vector3(0, 7.4585874937, 3.5)
+perch_ray_from = Vector3(0, 1.2585874937, 5)
+perch_ray_to = Vector3(0, 1.2585874937, -2)

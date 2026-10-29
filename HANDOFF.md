@@ -1,4 +1,10 @@
-> 別チャットへ渡す相談：[第16段階の木と保留中の鳴き声](docs/requests/NEXT_CHAT_TREES_AND_AUDIO.md)。どちらも相談待ち。
+> **最新：第16段階／観察 v016（2026-10-30）**
+> 木の種類定義・配置表・1本分の状態を分離し、既存クスノキを3本配置。木別の風・葉LOD・樹皮・落葉・幹足場、木の選択と蝉の配置／飛行、1本／3本切替を追加。
+> 起動：`godot/observation/木々の配置を観察する.command`。[変更点・追加手順・検証・レビュー事項](docs/development/OBSERVATION_STAGE16.md)。
+> headless105項目・統合検証、MacBook内蔵screen 1で表示1回、入力13・木8項目、11画像を確認。旧版・モデルは変更なし。新樹種の造形と音は未着手。
+> 保存先：`codex/observation-stage16`。Claudeレビュー用の区切りとしてpushし、mainへは未統合。持ち主からClaudeへ渡す予定で、自動送信していない。
+
+> 別チャットへ渡す案内：[第16段階のレビューと保留中の鳴き声](docs/requests/NEXT_CHAT_TREES_AND_AUDIO.md)。木の土台は実装済み、音は相談待ち。
 
 > **最新：第15段階／観察 v015（2026-10-29）**
 > 実装保存コミット：`ba278e2`。

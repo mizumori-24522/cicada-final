@@ -1,5 +1,7 @@
 # 蝉Final（cicada-final）
 
+**レビュー用の最新：観察v016**（`codex/observation-stage16`、main未統合）。`godot/observation/木々の配置を観察する.command` で木を選び、幹・枝葉・落葉を確認できます。[第16段階の変更点と追加手順](docs/development/OBSERVATION_STAGE16.md)。以下のv015はmain側の保存済み版です。
+
 **最新は観察 v015です。** Finderで `godot/observation/風のゆらぎを観察する.command` をダブルクリック。
 Gで草・Lで枝葉へ寄り、詳細欄の「ひと吹き試す」で風の強まりを確認。落ち葉にも同じ風が届き、Spaceで一緒に停止・再開します。
 [最初の案内](docs/development/START_HERE.md)、[第15段階のGIFと検証](docs/development/OBSERVATION_STAGE15.md)、[引き継ぎ](HANDOFF.md)。音素材と第16段階の木の複数配置は相談待ちです。

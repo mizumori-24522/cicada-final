@@ -1,7 +1,7 @@
 {
-  "date": "2026-10-29",
-  "milestone": "観察 v015（草・枝葉・落ち葉に共通の風のゆらぎ）",
-  "status": "verified",
+  "date": "2026-10-30",
+  "milestone": "観察 v016（木の部品化・複数配置の土台）",
+  "status": "verified_review_ready",
   "completed": [
     "003",
     "004",
@@ -78,19 +78,18 @@
     "096"
   ],
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
-  "details": "OBSERVATION_STAGE15.md",
-  "next": "第15段階の風のゆらぎを完了。第16段階の木の部品化・複数配置は持ち主とClaudeの相談待ち。音素材も相談待ち。",
+  "details": "OBSERVATION_STAGE16.md",
+  "next": "Claudeレビュー後、樹種・配置の美術方針を相談。音素材は保留。",
   "verification": {
-    "wind_gust_checks": 40,
+    "tree_instances_checks": 105,
     "input_checks": 13,
-    "native_gust_checks": 9,
-    "image_checks": 6,
+    "native_tree_checks": 8,
     "visible_test_launches": 1,
-    "gif_frames": 40,
+    "screenshots": 11,
     "errors": [],
     "source_files_unchanged": true
   },
-  "main_integrated": true,
+  "main_integrated": false,
   "canonical_launcher_verified": true,
   "scope_notes": {
     "011": "v008で幹・太枝/細枝・葉柄/葉/原型の樹皮片を切替、12条件を同一全景で計測。",
@@ -104,7 +103,8 @@
     "064": "太い幹を固定し、細枝・葉に近さと葉先の重みを付け、草と共通の風で描画。近/簡略の根元・先端重みが全枚数で一致。",
     "062": "草・枝・葉が同じ風の強さ・向き・時計を参照し、無風と停止を確認。環境音は相談待ちで未導入。",
     "066": "v013で65mの影範囲を維持し、実カメラ距離に応じて接写の影分割/biasを連続調整。昼夕・6視点の比較。全景は昼夕とも従来と画素一致。",
-    "065": "v015で共通時計の7秒の波を24秒ごとに加え、草・枝葉・落ち葉の風量を共通化。手動・停止再開・無風・基準値保存を確認。音の反応は未導入のため部分完了。"
+    "065": "v015で共通時計の7秒の波を24秒ごとに加え、草・枝葉・落ち葉の風量を共通化。手動・停止再開・無風・基準値保存を確認。音の反応は未導入のため部分完了。",
+    "020": "v016で木の定義・配置・個別効果・幹足場を部品化。クスノキ3本と別名パーツ定義で検証。切り株等の小物は未部品化のため部分完了。"
   },
   "audio_status": "持ち主がClaudeと素材・方針を相談して決めるまで選定と実装を保留。",
   "additional_features": [
@@ -117,6 +117,6 @@
       "implementation_commit": "96ed6e0e521483d2aee370558823a1a5ac9c78d0"
     }
   ],
-  "stage16_status": "持ち主とClaudeの相談待ち・未着手",
-  "milestone_implementation_commit": "ba278e27f6d32251495722bba9370e8c6976daf8"
+  "stage16_status": "実装・検証済み。codex/observation-stage16でClaudeレビュー待ち。",
+  "milestone_implementation_commit": "後続のHANDOFF記録コミットを参照"
 }
