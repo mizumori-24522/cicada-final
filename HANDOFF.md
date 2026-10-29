@@ -3,6 +3,9 @@
 > 起動：`godot/observation/光と影を観察する.command`。T/Bで幹・切り株、詳細→接写に合わせた影／樹皮／根元・太枝。[第12段階](docs/development/OBSERVATION_STAGE12.md)／[第13段階と大きい比較画像](docs/development/OBSERVATION_STAGE13.md)。
 > 樹皮33・資産6条件・影54、旧風34・葉37項目成功。2段階をまとめたMacBook表示1回で入力13・比較34項目、38枚を保存。33骨・7動作・3足場を維持。旧全体blendはv004、新しいTree_Bark_Closeup_v001.blendは幹と細片の部品用。原本・蝉v7は変更なし。音素材は引き続きClaudeとの相談待ち。次の本編試作は遊び方を相談してから選ぶ。
 
+> **2026-10-29：落ち葉演出の相談原稿**
+> [別担当へ渡す依頼原稿](docs/requests/FALLING_LEAVES_BRIEF.md)を追加。HANDOFFとの2ファイルで相談を始められる。実装は未着手で、担当への送信もしていない。実装する担当へ、完了・途中の状態と試し方をHANDOFF／進捗へ記録するお願いを添えた。
+
 > **最新：第11段階／観察 v011（2026-10-29）**
 > 追加の第10・第11段階が完了。葉の距離表示に加え、草と同じ風で細枝と葉を控えめに揺らす。太い幹と3足場は固定し、停止・無風・Rに連動。
 > 起動：`godot/observation/木の風を観察する.command`。Lで葉、詳細→木の風揺れ／風の強さ（草・木）。[第11段階のGIF・検証](docs/development/OBSERVATION_STAGE11.md)／[第10段階の距離比較](docs/development/OBSERVATION_STAGE10.md)。
