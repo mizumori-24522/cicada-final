@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "40_rendered_frames": true,
+    "raw_stills_2880x1800": true,
+    "native_no_errors": true,
+    "native_falling_checks": true,
+    "native_input_checks": true
+  },
+  "gif_size": [
+    1280,
+    800
+  ],
+  "gif_frame_ms": 400,
+  "gif_time_seconds": 16.0,
+  "note": "0.4秒ごとの実描画40枚。GIFは縮小と減色のみ。途中でループする抜粋。元の代表5枚は2880×1800。"
+}

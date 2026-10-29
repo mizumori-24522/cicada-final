@@ -1,8 +1,8 @@
 # 蝉Final（cicada-final）
 
-**最新は観察 v013です。** Finderで `godot/observation/光と影を観察する.command` をダブルクリック。
-T/Bで幹・切り株の蝉へ寄り、詳細欄で「接写に合わせた影」と樹皮の旧新を比較。根元・太枝の視点、葉と細枝の風、距離表示も使えます。
-[最初の案内](docs/development/START_HERE.md)、[第12段階の樹皮接写](docs/development/OBSERVATION_STAGE12.md)、[第13段階の影と検証](docs/development/OBSERVATION_STAGE13.md)、[引き継ぎ](HANDOFF.md)。音素材は持ち主とClaudeの相談待ちです。
+**最新は観察 v014です。** Finderで `godot/observation/落ち葉を観察する.command` をダブルクリック。
+詳細欄の「一枚落として見る」で風に流される葉を追えます。Spaceで停止・再開、Oで全景へ。蝉の接写・樹皮・影・草と木の風も継続。
+[最初の案内](docs/development/START_HERE.md)、[第14段階の落ち葉GIFと検証](docs/development/OBSERVATION_STAGE14.md)、[引き継ぎ](HANDOFF.md)。音素材は持ち主とClaudeの相談待ちです。
 
 
 蝉（アブラゼミ）の最期を描く PC ゲームの制作リポジトリ。タイトルは「セミファイナル」＝仰向けで死んだふりをして、近づくと暴れる蝉との掛け言葉。
