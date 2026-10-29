@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "leaf_count": true,
+    "transform": true,
+    "all_leaf_topology_endpoints_material_area_normals": true,
+    "small_centroid_change": true,
+    "six_materials": true,
+    "same_material_resources": true
+  },
+  "failed": [],
+  "leaf_count": 41472,
+  "bad_leaf_indices": [],
+  "max_area_error": 1.9237905984367225e-05,
+  "max_centroid_delta_m": 5.516904947054194e-05
+}

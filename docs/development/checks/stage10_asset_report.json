@@ -1,0 +1,49 @@
+{
+  "source": "/Users/mizumori/cicada-final-worktrees/observation-stage10/blender/environment/Meadow_Observation_v004.blend",
+  "source_sha256": "86f57b30fc5880bd0e77ec6fbcabe705b869df35b58ca8e9fb55e678b38cad03",
+  "blend": "/Users/mizumori/cicada-final-worktrees/observation-stage10/blender/environment/Tree_Leaves_LOD_v001.blend",
+  "glb": "/Users/mizumori/cicada-final-worktrees/observation-stage10/godot/models/environment/tree_leaves_simple_v001.glb",
+  "leaf_count": 41472,
+  "near_triangles": 165888,
+  "simple_triangles": 82944,
+  "near_vertices": 248832,
+  "simple_vertices": 165888,
+  "near_bounds_blender": {
+    "min": [
+      -12.69731330871582,
+      -5.1307268142700195,
+      7.637360572814941
+    ],
+    "max": [
+      7.024567604064941,
+      12.983860969543457,
+      17.072113037109375
+    ]
+  },
+  "simple_bounds_blender": {
+    "min": [
+      -12.705817222595215,
+      -5.1307268142700195,
+      7.637360572814941
+    ],
+    "max": [
+      7.026179313659668,
+      12.983860969543457,
+      17.072113037109375
+    ]
+  },
+  "relative_leaf_area_max_error": 1.928865369759737e-05,
+  "max_width_scale": 1.3818639465023217,
+  "total_leaf_area_m2": 293.8746731527764,
+  "file_bytes": 5812836,
+  "notes": [
+    "葉の枚数・根元・先端・面積・色を保持。間引かず輪郭を簡略化。",
+    "幹と枝はv003を再利用し、葉メッシュだけをGodot側で交換。",
+    "両面不透明の元の使用材質を保持。Blenderは6材質枠、元GLBで使用中は1色。透過画像や外部写真なし。",
+    "葉1枚の輪郭と細かな影は変わる。距離と画像比較で採用範囲を判断する。"
+  ],
+  "material_slots": 6,
+  "used_material_indices": [
+    0
+  ]
+}

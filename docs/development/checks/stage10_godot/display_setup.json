@@ -1,0 +1,24 @@
+[
+  {
+    "frame" : [
+      0,
+      0,
+      1710,
+      1112
+    ],
+    "name" : "Built-in Retina Display",
+    "built_in" : true,
+    "screen_index" : 0
+  },
+  {
+    "built_in" : false,
+    "frame" : [
+      -3008,
+      -580,
+      3008,
+      1692
+    ],
+    "screen_index" : 1,
+    "name" : "LG HDR 4K"
+  }
+]

@@ -1,6 +1,6 @@
 {
   "date": "2026-10-29",
-  "milestone": "観察 v009（地面と小道の色境界・新旧比較）",
+  "milestone": "観察 v010（葉の距離表示）",
   "status": "verified",
   "completed": [
     "003",
@@ -8,6 +8,7 @@
     "006",
     "011",
     "012",
+    "014",
     "016",
     "017",
     "018",
@@ -54,7 +55,6 @@
     "009",
     "010",
     "013",
-    "014",
     "015",
     "020",
     "027",
@@ -76,21 +76,16 @@
     "096"
   ],
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
-  "details": "OBSERVATION_STAGE9.md",
-  "next": "木の距離別表示・葉と細枝の揺れなど。音素材と鳴き声は持ち主とClaudeの相談待ち。",
+  "details": "OBSERVATION_STAGE10.md",
+  "next": "第11段階の葉・細枝の風揺れ。音素材は相談待ち。",
   "verification": {
-    "texture_checks": 29,
-    "ground_scene_headless_checks": 50,
-    "real_model_motion_checks": 10,
-    "real_model_wood_checks": 5,
-    "real_model_ground_checks": 3,
+    "leaf_scene_checks": 37,
+    "leaf_asset_checks": 6,
     "input_checks": 13,
-    "ground_render_checks": 14,
-    "comparison_cases": 12,
-    "source_hash_unchanged": true,
-    "errors": [],
+    "leaf_render_checks": 11,
+    "comparison_cases": 8,
     "visible_test_launches": 1,
-    "display_test_screen": "MacBook内蔵screen 0、LGも左側へ接続"
+    "errors": []
   },
   "main_integrated": true,
   "canonical_launcher_verified": true,
@@ -101,7 +96,8 @@
     "076": "導入済みの蝉移動・骨・草を停止。音は未導入。",
     "067": "v007の密度・形状・風の減衰に加え、v009で土から草への色の遷移と地面の渦模様を修正。",
     "015": "v008の幹・太枝へ自作色と法線画像。接写範囲だけ立体的な樹皮片を残す比較は未実装。",
-    "069": "v008で太い立体年輪を薄い平面帯へ変更し、蝉の同姿勢・同構図で昼夕の旧新比較を確認。"
+    "069": "v008で太い立体年輪を薄い平面帯へ変更し、蝉の同姿勢・同構図で昼夕の旧新比較を確認。",
+    "014": "35mで簡略形、30mで従来形へ復帰する2段階。全景・遠景・近景・下から比較して2段階を採用。"
   },
   "audio_status": "持ち主がClaudeと素材・方針を相談して決めるまで選定と実装を保留。"
 }

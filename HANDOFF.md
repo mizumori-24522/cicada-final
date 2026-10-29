@@ -1,4 +1,9 @@
-> **最新：第9段階／観察 v009（2026-10-29）**
+> **最新：第10段階／観察 v010（2026-10-29）**
+> 木の葉を自動／従来固定／簡略固定で比較。35mで簡略・30mで復帰。葉は50％、木全体は約33％の三角形を削減。限定2視点の外周bbox差0px。速度改善は未確認。
+> 起動：`godot/observation/木の距離表示を比べる.command`。[第10段階の画像・検証](docs/development/OBSERVATION_STAGE10.md)。37項目、表示1回で入力13・葉11項目成功。
+> 追加2パートの1つ目が完了。続けて第11段階の葉・細枝の風揺れをCodexが担当。音は持ち主とClaudeの相談待ち。実装は交代制。
+
+> **第9段階／観察 v009（2026-10-29）**
 > 音素材は持ち主がClaudeと相談して決めるため保留。代わりに地面の渦模様を抑え、土と草の色をなだらかにつなぐ観察版を追加した。
 > **いま開くもの：** `godot/observation/地面と小道を観察する.command`。Gで足元、詳細欄で地面の旧新を切替。木と切り株の比較も独立して使える。
 > [第9段階の画像・検証](docs/development/OBSERVATION_STAGE9.md)／[最初の案内](docs/development/START_HERE.md)／[進捗](docs/development/PROGRESS.json)。Blenderは `blender/environment/Meadow_Observation_v004.blend`。

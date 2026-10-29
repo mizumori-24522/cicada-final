@@ -1,0 +1,860 @@
+{
+	"animations_seconds": {
+		"Dead": 1.0,
+		"Fall": 1.0,
+		"Final": 2.0,
+		"Fly": 0.400000005960464,
+		"Idle": 4.0,
+		"OnBack": 4.0,
+		"Sing": 3.0
+	},
+	"benchmark_cases": [],
+	"benchmark_note": "描画比較時だけVSyncを無効化。同じ1440×900論理画面、Retina実画像2880×1800。各ケース1.5秒待機後3秒採取。一度の短時間計測であり性能保証ではない。",
+	"bone_count": 33,
+	"bookmark_count": 0,
+	"cameras": {
+		"closeup": {
+			"fov_deg": 35.0,
+			"position": [
+				-0.64,
+				0.5020139,
+				0.58
+			],
+			"target": [
+				-0.85,
+				0.3370139,
+				0.32
+			]
+		},
+		"detail_far": {
+			"fov_deg": 40.0,
+			"position": [
+				28.6227798461914,
+				25.3396339416504,
+				40.2718887329102
+			],
+			"target": [
+				-2,
+				7.5,
+				-3
+			]
+		},
+		"detail_near": {
+			"fov_deg": 60.0,
+			"position": [
+				7.54092597961426,
+				8.47415256500244,
+				10.7572956085205
+			],
+			"target": [
+				-2,
+				7.5,
+				-3
+			]
+		},
+		"grass": {
+			"fov_deg": 52.0,
+			"position": [
+				1.6,
+				0.85,
+				2.6
+			],
+			"target": [
+				-0.1,
+				0.12,
+				0.3
+			]
+		},
+		"overview": {
+			"fov_deg": 40.0,
+			"position": [
+				17.0,
+				16.0,
+				24.0
+			],
+			"target": [
+				-2.0,
+				7.5,
+				-3.0
+			]
+		},
+		"upward": {
+			"fov_deg": 75.0,
+			"position": [
+				-2.9,
+				0.691,
+				-1.55
+			],
+			"target": [
+				-3.0,
+				6.3,
+				-4.1
+			]
+		}
+	},
+	"cicada_bounds": {
+		"position": [
+			-0.889284789562225,
+			0.315724909305573,
+			0.291516095399857
+		],
+		"size": [
+			0.0634185671806335,
+			0.02569380402565,
+			0.0861905217170715
+		]
+	},
+	"comparison_note": "葉の枚数・色・面積を保ち輪郭を4triから2triへ簡略化。近・全景・遠・下から同構図で比較。各1秒準備後2秒採取。時間差は短い試行の記録で性能保証ではない。",
+	"display": "macOS",
+	"environment_bounds": {
+		"position": [
+			-28.0,
+			-5.5,
+			-37.0
+		],
+		"size": [
+			62.0,
+			7.59999990463257,
+			53.0
+		]
+	},
+	"environment_path": "res://models/environment/meadow_base_v003.glb",
+	"environment_variant": "new",
+	"errors": [],
+	"frame_ms_mean": 16.7337777777778,
+	"frame_ms_p95": 16.6666666666667,
+	"grass_checks": {
+
+	},
+	"grass_comparisons": [],
+	"grass_enabled": true,
+	"grass_mode": "mixed",
+	"grass_stats": {
+		"boundary_instances": 238,
+		"boundary_short_instances": 168,
+		"chunk_size_m": 2.0,
+		"chunks": 95,
+		"density": 32.0,
+		"enabled": true,
+		"instances": 2055,
+		"layout_chunks": 35,
+		"paused": false,
+		"placement_notes": "道の土幅.47mに根の余裕.70m、切株ellipse(.63,.60)、幹radius1.70mを除外。境界と区画端の密度を滑らかに下げ、境界は短草を優先。",
+		"position_checksum": 253.435992663317,
+		"seed": 28,
+		"source_range_x": [
+			-6.0,
+			5.0
+		],
+		"source_range_y": [
+			-5.0,
+			7.0
+		],
+		"species_mode": "mixed",
+		"triangles": 24495,
+		"type_counts": {
+			"clump": 111,
+			"short": 1055,
+			"tall": 889
+		},
+		"type_heights": {
+			"clump": [
+				0.12,
+				0.2
+			],
+			"short": [
+				0.07,
+				0.13
+			],
+			"tall": [
+				0.22,
+				0.32
+			]
+		},
+		"type_triangle_totals": {
+			"clump": 1665,
+			"short": 9495,
+			"tall": 13335
+		},
+		"type_triangles": {
+			"clump": 15,
+			"short": 9,
+			"tall": 15
+		},
+		"version": "v007",
+		"wind_strength": 0.5,
+		"wind_time": 0.124561
+	},
+	"grass_v006": {
+		"chunk_size_m": 2.0,
+		"chunks": 35,
+		"density": 22.0,
+		"enabled": false,
+		"instances": 2410,
+		"paused": false,
+		"position_checksum": 417.497961694128,
+		"seed": 28,
+		"source_range_x": [
+			-6.0,
+			5.0
+		],
+		"source_range_y": [
+			-5.0,
+			7.0
+		],
+		"triangles": 36150,
+		"wind_strength": 0.5,
+		"wind_time": 0.124561
+	},
+	"grass_v007": {
+		"boundary_instances": 238,
+		"boundary_short_instances": 168,
+		"chunk_size_m": 2.0,
+		"chunks": 95,
+		"density": 32.0,
+		"enabled": true,
+		"instances": 2055,
+		"layout_chunks": 35,
+		"paused": false,
+		"placement_notes": "道の土幅.47mに根の余裕.70m、切株ellipse(.63,.60)、幹radius1.70mを除外。境界と区画端の密度を滑らかに下げ、境界は短草を優先。",
+		"position_checksum": 253.435992663317,
+		"seed": 28,
+		"source_range_x": [
+			-6.0,
+			5.0
+		],
+		"source_range_y": [
+			-5.0,
+			7.0
+		],
+		"species_mode": "mixed",
+		"triangles": 24495,
+		"type_counts": {
+			"clump": 111,
+			"short": 1055,
+			"tall": 889
+		},
+		"type_heights": {
+			"clump": [
+				0.12,
+				0.2
+			],
+			"short": [
+				0.07,
+				0.13
+			],
+			"tall": [
+				0.22,
+				0.32
+			]
+		},
+		"type_triangle_totals": {
+			"clump": 1665,
+			"short": 9495,
+			"tall": 13335
+		},
+		"type_triangles": {
+			"clump": 15,
+			"short": 9,
+			"tall": 15
+		},
+		"version": "v007",
+		"wind_strength": 0.5,
+		"wind_time": 0.124561
+	},
+	"ground": {
+		"geometry_changed": false,
+		"grass_root_clearance_m": 0.7,
+		"mode": "new",
+		"path_transition_m": [
+			0.42,
+			1.02
+		],
+		"persisted": false,
+		"private_material": true,
+		"targets": 2,
+		"texture_path": "res://models/environment/meadow_ground_color_v004.png",
+		"texture_pixels": [
+			2048,
+			2048
+		]
+	},
+	"ground_checks": {
+
+	},
+	"ground_comparisons": [],
+	"input_checks": {
+		"closeup_key": {
+			"actual": "closeup",
+			"expected": "closeup",
+			"passed": true
+		},
+		"dead_does_not_loop": {
+			"actual": 0,
+			"expected": 0,
+			"passed": true
+		},
+		"dead_key": {
+			"actual": 6,
+			"expected": 6,
+			"passed": true
+		},
+		"distinct_identical_pan_events": {
+			"actual": 10.0000009536743,
+			"expected": 10.0,
+			"passed": true
+		},
+		"drag_20_points_across_panel": {
+			"actual": 10.0,
+			"expected": 10.0,
+			"passed": true
+		},
+		"drag_released_over_panel": {
+			"actual": false,
+			"expected": false,
+			"passed": true
+		},
+		"drag_started_outside_panel": {
+			"actual": true,
+			"expected": true,
+			"passed": true
+		},
+		"idle_key": {
+			"actual": 0,
+			"expected": 0,
+			"passed": true
+		},
+		"overview_key": {
+			"actual": "overview",
+			"expected": "overview",
+			"passed": true
+		},
+		"pan_over_panel_ignored": {
+			"actual": 0.0,
+			"expected": 0.0,
+			"passed": true
+		},
+		"pinch_zoom": {
+			"actual": 0.171454176306725,
+			"expected": 0.171454176306725,
+			"passed": true
+		},
+		"two_finger_pan": {
+			"actual": 5.00000047683716,
+			"expected": 5.0,
+			"passed": true
+		},
+		"wheel_zoom": {
+			"actual": 0.342908352613449,
+			"expected": 0.342908352613449,
+			"passed": true
+		}
+	},
+	"leaf_checks": {
+		"detail_far_near_camera_fixed": true,
+		"detail_far_simple_camera_fixed": true,
+		"detail_near_near_camera_fixed": true,
+		"detail_near_simple_camera_fixed": true,
+		"leaf_detail_configured": true,
+		"leaf_transform_matches": true,
+		"overview_near_camera_fixed": true,
+		"overview_simple_camera_fixed": true,
+		"reset_auto": true,
+		"upward_near_camera_fixed": true,
+		"upward_simple_camera_fixed": true
+	},
+	"leaf_comparisons": [
+		{
+			"case": "detail_near_near",
+			"detail": {
+				"distance_m": 20.0,
+				"enter_simple_m": 35.0,
+				"leaf_triangles": 165888,
+				"level": "near",
+				"mode": "near",
+				"near_triangles": 165888,
+				"return_near_m": 30.0,
+				"simple_triangles": 82944,
+				"switches": 6
+			},
+			"draw_calls": 500,
+			"frame_ms_mean": 16.7364240740741,
+			"frame_ms_p95": 16.6666666666667,
+			"mode": "near",
+			"rendered_primitives": 1352274,
+			"sample_count": 120,
+			"view": "detail_near"
+		},
+		{
+			"case": "detail_near_simple",
+			"detail": {
+				"distance_m": 20.0,
+				"enter_simple_m": 35.0,
+				"leaf_triangles": 82944,
+				"level": "simple",
+				"mode": "simple",
+				"near_triangles": 165888,
+				"return_near_m": 30.0,
+				"simple_triangles": 82944,
+				"switches": 7
+			},
+			"draw_calls": 500,
+			"frame_ms_mean": 16.6595454545455,
+			"frame_ms_p95": 16.6666666666667,
+			"mode": "simple",
+			"rendered_primitives": 937554,
+			"sample_count": 121,
+			"view": "detail_near"
+		},
+		{
+			"case": "overview_near",
+			"detail": {
+				"distance_m": 37.9298934936523,
+				"enter_simple_m": 35.0,
+				"leaf_triangles": 165888,
+				"level": "near",
+				"mode": "near",
+				"near_triangles": 165888,
+				"return_near_m": 30.0,
+				"simple_triangles": 82944,
+				"switches": 8
+			},
+			"draw_calls": 759,
+			"frame_ms_mean": 16.6966944444445,
+			"frame_ms_p95": 16.6666666666667,
+			"mode": "near",
+			"rendered_primitives": 831298,
+			"sample_count": 120,
+			"view": "overview"
+		},
+		{
+			"case": "overview_simple",
+			"detail": {
+				"distance_m": 37.9298934936523,
+				"enter_simple_m": 35.0,
+				"leaf_triangles": 82944,
+				"level": "simple",
+				"mode": "simple",
+				"near_triangles": 165888,
+				"return_near_m": 30.0,
+				"simple_triangles": 82944,
+				"switches": 9
+			},
+			"draw_calls": 759,
+			"frame_ms_mean": 16.7496953703704,
+			"frame_ms_p95": 16.6666666666667,
+			"mode": "simple",
+			"rendered_primitives": 582466,
+			"sample_count": 120,
+			"view": "overview"
+		},
+		{
+			"case": "detail_far_near",
+			"detail": {
+				"distance_m": 60.0000038146973,
+				"enter_simple_m": 35.0,
+				"leaf_triangles": 165888,
+				"level": "near",
+				"mode": "near",
+				"near_triangles": 165888,
+				"return_near_m": 30.0,
+				"simple_triangles": 82944,
+				"switches": 10
+			},
+			"draw_calls": 761,
+			"frame_ms_mean": 16.6679574074074,
+			"frame_ms_p95": 16.6666666666667,
+			"mode": "near",
+			"rendered_primitives": 748285,
+			"sample_count": 120,
+			"view": "detail_far"
+		},
+		{
+			"case": "detail_far_simple",
+			"detail": {
+				"distance_m": 60.0000038146973,
+				"enter_simple_m": 35.0,
+				"leaf_triangles": 82944,
+				"level": "simple",
+				"mode": "simple",
+				"near_triangles": 165888,
+				"return_near_m": 30.0,
+				"simple_triangles": 82944,
+				"switches": 11
+			},
+			"draw_calls": 761,
+			"frame_ms_mean": 16.8740112044818,
+			"frame_ms_p95": 16.958,
+			"mode": "simple",
+			"rendered_primitives": 499453,
+			"sample_count": 119,
+			"view": "detail_far"
+		},
+		{
+			"case": "upward_near",
+			"detail": {
+				"distance_m": 2.53662490844727,
+				"enter_simple_m": 35.0,
+				"leaf_triangles": 165888,
+				"level": "near",
+				"mode": "near",
+				"near_triangles": 165888,
+				"return_near_m": 30.0,
+				"simple_triangles": 82944,
+				"switches": 12
+			},
+			"draw_calls": 14,
+			"frame_ms_mean": 16.6608539944904,
+			"frame_ms_p95": 16.6666666666667,
+			"mode": "near",
+			"rendered_primitives": 1357003,
+			"sample_count": 121,
+			"view": "upward"
+		},
+		{
+			"case": "upward_simple",
+			"detail": {
+				"distance_m": 2.53662490844727,
+				"enter_simple_m": 35.0,
+				"leaf_triangles": 82944,
+				"level": "simple",
+				"mode": "simple",
+				"near_triangles": 165888,
+				"return_near_m": 30.0,
+				"simple_triangles": 82944,
+				"switches": 13
+			},
+			"draw_calls": 14,
+			"frame_ms_mean": 16.7337777777778,
+			"frame_ms_p95": 16.6666666666667,
+			"mode": "simple",
+			"rendered_primitives": 942283,
+			"sample_count": 120,
+			"view": "upward"
+		}
+	],
+	"leaf_detail": {
+		"distance_m": 37.9298934936523,
+		"enter_simple_m": 35.0,
+		"leaf_triangles": 82944,
+		"level": "simple",
+		"mode": "auto",
+		"near_triangles": 165888,
+		"return_near_m": 30.0,
+		"simple_triangles": 82944,
+		"switches": 17
+	},
+	"light_checks": {
+		"environment_is_private": true
+	},
+	"lighting": {
+		"ambient_color": [
+			0.850000023841858,
+			0.910000026226044,
+			1.0,
+			1.0
+		],
+		"ambient_energy": 0.649999976158142,
+		"background_color": [
+			0.689999997615814,
+			0.800000011920929,
+			0.879999995231628,
+			1.0
+		],
+		"persisted": false,
+		"photos": {
+
+		},
+		"preset": "noon",
+		"shadow_bias": 0.0500000007450581,
+		"shadow_normal_bias": 1.0,
+		"sun_color": [
+			1.0,
+			0.910000026226044,
+			0.759999990463257,
+			1.0
+		],
+		"sun_energy": 1.70000004768372,
+		"sun_rotation_degrees": [
+			-48.0,
+			-30.0,
+			0.0
+		]
+	},
+	"manifest_path": "res://models/environment/meadow_manifest_v003.json",
+	"measurement_note": "同一実行内の経過時間。シェーダー準備後に採取。目標fpsの合否判定ではない。",
+	"model_path": "res://models/aburazemi.glb",
+	"motion": {
+		"action": "Idle",
+		"active": false,
+		"duration": 0.0,
+		"elapsed": 0.0,
+		"mode": "idle",
+		"perch": "stump",
+		"position": [
+			-0.850000023841858,
+			0.33201390504837,
+			0.319999992847443
+		]
+	},
+	"motion_checks": {
+
+	},
+	"node_count": 964,
+	"paused": false,
+	"perch_setup": {
+		"camera_constraint": "地面関数の高さ制限と、直前の視点から半径2cm球をsweep。注視点からは射線を出さない。初期の表面重なりを検出した場合は脱出を妨げないためsweepを省く",
+		"camera_initial_overlap_skips": 0,
+		"camera_radius_m": 0.02,
+		"collision_count": 3,
+		"collision_meshes": [
+			"/root/Observation/EnvironmentInstance/MeadowGround",
+			"/root/Observation/EnvironmentInstance/Cicada perch _ small old stump_mesh",
+			"/root/Observation/TreeGame/TreeWoodGame"
+		],
+		"errors": [],
+		"foot_distance_m": 0.0162890031933784,
+		"hits": {
+			"ground": {
+				"mesh": "MeadowGround",
+				"normal": [
+					-0.0615249350667,
+					0.997147262096405,
+					0.0437272451817989
+				],
+				"point": [
+					0.0,
+					-0.00828218460083008,
+					0.800000011920929
+				]
+			},
+			"trunk": {
+				"mesh": "TreeWoodGame",
+				"normal": [
+					-0.327138453722,
+					0.0593972690403461,
+					0.943107843399048
+				],
+				"point": [
+					-3.0,
+					1.29999995231628,
+					-2.89606261253357
+				]
+			}
+		},
+		"perch_names": [
+			"stump",
+			"ground",
+			"trunk"
+		]
+	},
+	"photo_directory": "/Users/mizumori/Library/Application Support/Godot/app_userdata/蝉Final ビューア/screenshots",
+	"preferences_path": "/tmp/semifinal-stage10-render.cfg",
+	"renderer": "mobile",
+	"sample_count": 120,
+	"scene": "res://observation/leaf_observation.tscn",
+	"session_checks": {
+
+	},
+	"settings": {
+		"details_open": true,
+		"grass_enabled": true,
+		"tree_enabled": true,
+		"tree_mode": "game",
+		"wind_strength": 0.5
+	},
+	"stage": "leaf_observation_v010",
+	"tools_checks": {
+
+	},
+	"tree_enabled": true,
+	"tree_game_bounds": {
+		"position": [
+			-12.7058172225952,
+			-0.415147125720978,
+			-12.9838609695435
+		],
+		"size": [
+			19.7319965362549,
+			17.4872608184814,
+			18.1145877838135
+		]
+	},
+	"tree_mode": "game",
+	"tree_reference_bounds": {
+		"position": [
+			-12.7432813644409,
+			-0.415147125720978,
+			-12.9838609695435
+		],
+		"size": [
+			19.7982521057129,
+			17.5036754608154,
+			18.1145877838135
+		]
+	},
+	"viewport_pixels": [
+		1440.0,
+		900.0
+	],
+	"vsync_mode": 1,
+	"warnings": [],
+	"window_position_pixels": [
+		6286,
+		212
+	],
+	"window_screen": 0,
+	"wood_checks": {
+
+	},
+	"wood_comparisons": [],
+	"wood_parts": {
+		"legacy": {
+			"bark_material_count": 0,
+			"bark_relief_available": false,
+			"bark_relief_enabled": true,
+			"enabled_mesh_count": 3,
+			"enabled_triangles": 250899,
+			"groups": {
+				"branches": {
+					"enabled": true,
+					"meshes": 1,
+					"name": "細枝・葉柄",
+					"nodes": [
+						"TreeBranchesGame"
+					],
+					"triangles": 29160
+				},
+				"flakes": {
+					"enabled": true,
+					"meshes": 0,
+					"name": "樹皮片（原型のみ）",
+					"nodes": [],
+					"triangles": 0
+				},
+				"leaves": {
+					"enabled": true,
+					"meshes": 1,
+					"name": "葉",
+					"nodes": [
+						"TreeLeavesGame"
+					],
+					"triangles": 165888
+				},
+				"trunk": {
+					"enabled": true,
+					"meshes": 1,
+					"name": "幹・太枝",
+					"nodes": [
+						"TreeWoodGame"
+					],
+					"triangles": 55851
+				}
+			},
+			"mesh_count": 3,
+			"triangles": 250899,
+			"ungrouped_nodes": [],
+			"visibility_note": "部位のローカル表示状態。親の木全体の表示や、カメラによる描画範囲は含まない"
+		},
+		"new": {
+			"bark_material_count": 1,
+			"bark_relief_available": true,
+			"bark_relief_enabled": true,
+			"enabled_mesh_count": 3,
+			"enabled_triangles": 167955,
+			"groups": {
+				"branches": {
+					"enabled": true,
+					"meshes": 1,
+					"name": "細枝・葉柄",
+					"nodes": [
+						"TreeBranchesGame"
+					],
+					"triangles": 29160
+				},
+				"flakes": {
+					"enabled": true,
+					"meshes": 0,
+					"name": "樹皮片（原型のみ）",
+					"nodes": [],
+					"triangles": 0
+				},
+				"leaves": {
+					"enabled": true,
+					"meshes": 1,
+					"name": "葉",
+					"nodes": [
+						"TreeLeavesGame"
+					],
+					"triangles": 82944
+				},
+				"trunk": {
+					"enabled": true,
+					"meshes": 1,
+					"name": "幹・太枝",
+					"nodes": [
+						"TreeWoodGame"
+					],
+					"triangles": 55851
+				}
+			},
+			"mesh_count": 3,
+			"triangles": 167955,
+			"ungrouped_nodes": [],
+			"visibility_note": "部位のローカル表示状態。親の木全体の表示や、カメラによる描画範囲は含まない"
+		},
+		"reference": {
+			"bark_material_count": 0,
+			"bark_relief_available": false,
+			"bark_relief_enabled": true,
+			"enabled_mesh_count": 5,
+			"enabled_triangles": 838152,
+			"groups": {
+				"branches": {
+					"enabled": true,
+					"meshes": 2,
+					"name": "細枝・葉柄",
+					"nodes": [
+						"Kusunoki _ secondary branches and twigs",
+						"Kusunoki _ fine connected leaf sprays"
+					],
+					"triangles": 200232
+				},
+				"flakes": {
+					"enabled": true,
+					"meshes": 1,
+					"name": "樹皮片（原型のみ）",
+					"nodes": [
+						"Kusunoki _ shallow physical bark flakes"
+					],
+					"triangles": 38700
+				},
+				"leaves": {
+					"enabled": true,
+					"meshes": 1,
+					"name": "葉",
+					"nodes": [
+						"Kusunoki _ individual folded leaves"
+					],
+					"triangles": 497664
+				},
+				"trunk": {
+					"enabled": true,
+					"meshes": 1,
+					"name": "幹・太枝",
+					"nodes": [
+						"Kusunoki _ fused trunk, buttresses and main limbs"
+					],
+					"triangles": 101556
+				}
+			},
+			"mesh_count": 5,
+			"triangles": 838152,
+			"ungrouped_nodes": [],
+			"visibility_note": "部位のローカル表示状態。親の木全体の表示や、カメラによる描画範囲は含まない"
+		}
+	},
+	"wood_photos": {
+
+	}
+}

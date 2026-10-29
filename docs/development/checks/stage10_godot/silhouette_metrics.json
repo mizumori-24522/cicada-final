@@ -1,0 +1,14 @@
+{
+  "overview": {
+    "raw_iou": 0.9599743643310117,
+    "dilated_2px_iou": 0.9925281555653986,
+    "coverage_ratio": 0.9997398872122051,
+    "bbox_max_delta_px": 0
+  },
+  "detail_far": {
+    "raw_iou": 0.9675957147125357,
+    "dilated_2px_iou": 0.995029609645244,
+    "coverage_ratio": 0.9998438259179565,
+    "bbox_max_delta_px": 0
+  }
+}
