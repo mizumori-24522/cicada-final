@@ -1,0 +1,426 @@
+WorkerThreadPool: 8 threads, 2 max low-priority.
+Godot Engine v4.6.2.stable.official.71f334935 - https://godotengine.org
+TextServer: Added interface "Dummy"
+TextServer: Added interface "ICU / HarfBuzz / Graphite (Built-in)"
+Unrecognized output string "misc2" in mapping:
+030000007e0500006920000001010000,Nintendo Switch 2 Pro Controller,a:b0,b:b1,back:b14,dpdown:b8,dpleft:b10,dpright:b9,dpup:b11,guide:b16,leftshoulder:b12,leftstick:b15,lefttrigger:b13,leftx:a0,lefty:a1~,misc1:b17,misc2:b20,paddle1:b18,paddle2:b19,rightshoulder:b4,rightstick:b7,righttrigger:b5,rightx:a2,righty:a3~,start:b6,x:b2,y:b3,platform:Mac OS X,
+SDL: Init OK!
+Accessibility: window 0 adapter created.
+Devices:
+  #0: Apple Apple M2 (Apple8) - Supported, Integrated
+- Metal multiview supported:
+  max view count: 16
+  max instances: 4294967295
+Metal 4.0 - Forward Mobile - Using Device #0: Apple - Apple M2 (Apple8)
+Using "default" pen tablet driver...
+Shader 'CanvasSdfShaderRD' (group 0) SHA256: 900d0f09be693ae3458cb4ea5ca3733f93a58e342a661879987fa33f019737ef
+Loading cache for shader CanvasSdfShaderRD, variant 0
+Loading cache for shader CanvasSdfShaderRD, variant 1
+Loading cache for shader CanvasSdfShaderRD, variant 2
+Loading cache for shader CanvasSdfShaderRD, variant 3
+Loading cache for shader CanvasSdfShaderRD, variant 4
+Loading cache for shader CanvasSdfShaderRD, variant 5
+Shader 'SkeletonShaderRD' (group 0) SHA256: f5464247670c8a6767c45f6d3608e1cde3ee7c170567663cf709cd4ed8b3a4c1
+Loading cache for shader SkeletonShaderRD, variant 0
+Loading cache for shader SkeletonShaderRD, variant 1
+Shader 'SortShaderRD' (group 0) SHA256: f9ec1d3b74a8fc2c04e3f2648f95f2f1bbdce58b6c290cf9c4851a0bac4771d4
+Loading cache for shader SortShaderRD, variant 0
+Loading cache for shader SortShaderRD, variant 1
+Loading cache for shader SortShaderRD, variant 2
+Shader 'ParticlesShaderRD' (group 0) SHA256: 06a8e27fb2eb40a42c7d1c26614ce38ae841d0048941bee0ae85d930f4cd7c10
+Loading cache for shader ParticlesShaderRD, variant 0
+Shader 'ParticlesCopyShaderRD' (group 0) SHA256: 07564cb3473afac407c6bcff5eeecd5e1775822696a97e9598ea6df01e255aa9
+Loading cache for shader ParticlesCopyShaderRD, variant 0
+Loading cache for shader ParticlesCopyShaderRD, variant 1
+Loading cache for shader ParticlesCopyShaderRD, variant 2
+Loading cache for shader ParticlesCopyShaderRD, variant 3
+Loading cache for shader ParticlesCopyShaderRD, variant 4
+Loading cache for shader ParticlesCopyShaderRD, variant 5
+Loading cache for shader ParticlesCopyShaderRD, variant 6
+Loading cache for shader ParticlesCopyShaderRD, variant 7
+Loading cache for shader ParticlesCopyShaderRD, variant 8
+Loading cache for shader ParticlesCopyShaderRD, variant 9
+Loading cache for shader ParticlesCopyShaderRD, variant 10
+Loading cache for shader ParticlesCopyShaderRD, variant 11
+Loading cache for shader ParticlesCopyShaderRD, variant 12
+Loading cache for shader ParticlesCopyShaderRD, variant 13
+Loading cache for shader ParticlesCopyShaderRD, variant 14
+Loading cache for shader ParticlesCopyShaderRD, variant 15
+Loading cache for shader ParticlesCopyShaderRD, variant 16
+Loading cache for shader ParticlesCopyShaderRD, variant 17
+Loading cache for shader ParticlesCopyShaderRD, variant 18
+Loading cache for shader ParticlesCopyShaderRD, variant 19
+Loading cache for shader ParticlesCopyShaderRD, variant 20
+Shader 'CanvasShaderRD' (group 0) SHA256: 44b626a71b331de17a1569c244e84cfc842a2c1ef1fe575d245ab80bccb9cb2d
+Loading cache for shader CanvasShaderRD, variant 0
+Loading cache for shader CanvasShaderRD, variant 1
+Loading cache for shader CanvasShaderRD, variant 2
+Loading cache for shader CanvasShaderRD, variant 3
+Loading cache for shader CanvasShaderRD, variant 4
+Loading cache for shader CanvasShaderRD, variant 5
+Shader 'CanvasOcclusionShaderRD' (group 0) SHA256: 6d0046303c5068df99b2c3945434a844674a052389ae79e4a466f8196188cd35
+Loading cache for shader CanvasOcclusionShaderRD, variant 0
+Loading cache for shader CanvasOcclusionShaderRD, variant 1
+Loading cache for shader CanvasOcclusionShaderRD, variant 2
+Loading cache for shader CanvasShaderRD, variant 0
+Loading cache for shader CanvasShaderRD, variant 1
+Loading cache for shader CanvasShaderRD, variant 2
+Loading cache for shader CanvasShaderRD, variant 3
+Loading cache for shader CanvasShaderRD, variant 4
+Loading cache for shader CanvasShaderRD, variant 5
+Loading cache for shader CanvasShaderRD, variant 0
+Loading cache for shader CanvasShaderRD, variant 1
+Loading cache for shader CanvasShaderRD, variant 2
+Loading cache for shader CanvasShaderRD, variant 3
+Loading cache for shader CanvasShaderRD, variant 4
+Loading cache for shader CanvasShaderRD, variant 5
+Shader 'SceneForwardMobileShaderRD' (group 0) SHA256: 44883f6a3dcd3f85f02f9e512bf1590ad7d675c0383b19078d1d09ab3fdfcd43
+Shader 'SceneForwardMobileShaderRD' (group 1) SHA256: b14f67fe420f4538f252b042b086bc3242f7d29e1d87a1939a0c04cdfa69d2c8
+Shader 'SceneForwardMobileShaderRD' (group 2) SHA256: bd415e92e035607cef11b5ab18187cd93bfe25c7191fa2c89a4032d71b2ce2c1
+Shader 'SceneForwardMobileShaderRD' (group 3) SHA256: 04311b42b2d033f125a4e7ba1d8ad9ffa3e0c8c38df54a00e261e2a09b58e64f
+Loading cache for shader SceneForwardMobileShaderRD, variant 0
+Loading cache for shader SceneForwardMobileShaderRD, variant 1
+Loading cache for shader SceneForwardMobileShaderRD, variant 2
+Loading cache for shader SceneForwardMobileShaderRD, variant 3
+Loading cache for shader SceneForwardMobileShaderRD, variant 4
+Loading cache for shader SceneForwardMobileShaderRD, variant 5
+Loading cache for shader SceneForwardMobileShaderRD, variant 6
+Loading cache for shader SceneForwardMobileShaderRD, variant 7
+Loading cache for shader SceneForwardMobileShaderRD, variant 8
+Loading cache for shader SceneForwardMobileShaderRD, variant 9
+Loading cache for shader SceneForwardMobileShaderRD, variant 0
+Loading cache for shader SceneForwardMobileShaderRD, variant 1
+Loading cache for shader SceneForwardMobileShaderRD, variant 2
+Loading cache for shader SceneForwardMobileShaderRD, variant 3
+Loading cache for shader SceneForwardMobileShaderRD, variant 4
+Loading cache for shader SceneForwardMobileShaderRD, variant 5
+Loading cache for shader SceneForwardMobileShaderRD, variant 6
+Loading cache for shader SceneForwardMobileShaderRD, variant 7
+Loading cache for shader SceneForwardMobileShaderRD, variant 8
+Loading cache for shader SceneForwardMobileShaderRD, variant 9
+Loading cache for shader SceneForwardMobileShaderRD, variant 0
+Loading cache for shader SceneForwardMobileShaderRD, variant 1
+Loading cache for shader SceneForwardMobileShaderRD, variant 2
+Loading cache for shader SceneForwardMobileShaderRD, variant 3
+Loading cache for shader SceneForwardMobileShaderRD, variant 4
+Loading cache for shader SceneForwardMobileShaderRD, variant 5
+Loading cache for shader SceneForwardMobileShaderRD, variant 6
+Loading cache for shader SceneForwardMobileShaderRD, variant 7
+Loading cache for shader SceneForwardMobileShaderRD, variant 8
+Loading cache for shader SceneForwardMobileShaderRD, variant 9
+Shader 'SkyShaderRD' (group 0) SHA256: 35d1b4b37bab144dc90408dd6cf6ddeee4a134e13f3efe56f0e3ae92e83a5124
+Loading cache for shader SkyShaderRD, variant 0
+Loading cache for shader SkyShaderRD, variant 1
+Loading cache for shader SkyShaderRD, variant 2
+Loading cache for shader SkyShaderRD, variant 3
+Loading cache for shader SkyShaderRD, variant 4
+Loading cache for shader SkyShaderRD, variant 5
+Loading cache for shader SkyShaderRD, variant 0
+Loading cache for shader SkyShaderRD, variant 1
+Loading cache for shader SkyShaderRD, variant 2
+Loading cache for shader SkyShaderRD, variant 3
+Loading cache for shader SkyShaderRD, variant 4
+Loading cache for shader SkyShaderRD, variant 5
+Shader 'BokehDofRasterShaderRD' (group 0) SHA256: 6e02a141703088b4e26140c7cabd63088a5619be4e0a67275233a0e90ffc75a5
+Loading cache for shader BokehDofRasterShaderRD, variant 0
+Loading cache for shader BokehDofRasterShaderRD, variant 1
+Loading cache for shader BokehDofRasterShaderRD, variant 2
+Loading cache for shader BokehDofRasterShaderRD, variant 3
+Loading cache for shader BokehDofRasterShaderRD, variant 4
+Loading cache for shader BokehDofRasterShaderRD, variant 5
+Loading cache for shader BokehDofRasterShaderRD, variant 6
+Shader 'BlurRasterShaderRD' (group 0) SHA256: 1731913c0f3965f3e5e82998142228bf82a0317ecf59e003b374d02656a26430
+Loading cache for shader BlurRasterShaderRD, variant 0
+Loading cache for shader BlurRasterShaderRD, variant 1
+Loading cache for shader BlurRasterShaderRD, variant 2
+Loading cache for shader BlurRasterShaderRD, variant 3
+Loading cache for shader BlurRasterShaderRD, variant 4
+Loading cache for shader BlurRasterShaderRD, variant 5
+Loading cache for shader BlurRasterShaderRD, variant 6
+Shader 'CopyShaderRD' (group 0) SHA256: 65291954e15cb018018fc5f4646a638087a0a102918f3e04c7f5bd7b36a520d7
+Loading cache for shader CopyShaderRD, variant 0
+Loading cache for shader CopyShaderRD, variant 1
+Loading cache for shader CopyShaderRD, variant 2
+Loading cache for shader CopyShaderRD, variant 3
+Loading cache for shader CopyShaderRD, variant 4
+Loading cache for shader CopyShaderRD, variant 5
+Loading cache for shader CopyShaderRD, variant 6
+Loading cache for shader CopyShaderRD, variant 7
+Loading cache for shader CopyShaderRD, variant 8
+Loading cache for shader CopyShaderRD, variant 9
+Loading cache for shader CopyShaderRD, variant 10
+Loading cache for shader CopyShaderRD, variant 11
+Loading cache for shader CopyShaderRD, variant 12
+Shader 'CopyToFbShaderRD' (group 0) SHA256: 75d836894e920d01a392936493cf5f515633f4101cdab35e41710593c8961a8b
+Loading cache for shader CopyToFbShaderRD, variant 0
+Loading cache for shader CopyToFbShaderRD, variant 1
+Loading cache for shader CopyToFbShaderRD, variant 2
+Loading cache for shader CopyToFbShaderRD, variant 3
+Shader 'CubeToDpShaderRD' (group 0) SHA256: d7b798ab7df6267a749663467475b673a9c91bd0a35bf9b538439cb9902d869e
+Loading cache for shader CubeToDpShaderRD, variant 0
+Shader 'CubeToOctmapShaderRD' (group 0) SHA256: 945003e6f9984a03124090615d87289ba22cea98da96752bf1b0cf69baef54d7
+Loading cache for shader CubeToOctmapShaderRD, variant 0
+Shader 'OctmapDownsamplerShaderRD' (group 0) SHA256: b5d716a2f281f18de3f8145675905257c71ed306b08187f196135b4d6b900d18
+Loading cache for shader OctmapDownsamplerShaderRD, variant 0
+Loading cache for shader OctmapDownsamplerShaderRD, variant 1
+Shader 'OctmapFilterShaderRD' (group 0) SHA256: 29563446a265b7dd42bb80d9d6e3dc4d423069662549f27f646ae4dc33dd669a
+Loading cache for shader OctmapFilterShaderRD, variant 0
+Loading cache for shader OctmapFilterShaderRD, variant 1
+Loading cache for shader OctmapFilterShaderRD, variant 2
+Loading cache for shader OctmapFilterShaderRD, variant 3
+Loading cache for shader OctmapFilterShaderRD, variant 4
+Loading cache for shader OctmapFilterShaderRD, variant 5
+Loading cache for shader OctmapFilterShaderRD, variant 6
+Loading cache for shader OctmapFilterShaderRD, variant 7
+Shader 'OctmapRoughnessShaderRD' (group 0) SHA256: 5e2dc8eaf1a38f928f118fb3b4ec9041422acb08ba3628df371772294faef0a4
+Loading cache for shader OctmapRoughnessShaderRD, variant 0
+Loading cache for shader OctmapRoughnessShaderRD, variant 1
+Shader 'SpecularMergeShaderRD' (group 0) SHA256: 2c24bae3cdd8885d57ab9d12d4cfc7fc3bc7462a287e93293f3533163e9e82a3
+Loading cache for shader SpecularMergeShaderRD, variant 0
+Loading cache for shader SpecularMergeShaderRD, variant 1
+Loading cache for shader SpecularMergeShaderRD, variant 2
+Loading cache for shader SpecularMergeShaderRD, variant 3
+Shader 'ShadowFrustumShaderRD' (group 0) SHA256: 3deae303d647faccb68971539f74a832fa8321fe8d642826a8c88bbd3658b679
+Loading cache for shader ShadowFrustumShaderRD, variant 0
+Shader 'MotionVectorsShaderRD' (group 0) SHA256: e33ee4540533d576bfe475cc499a9491db25293c3cc5ae811495d43f58649020
+Loading cache for shader MotionVectorsShaderRD, variant 0
+Shader 'LuminanceReduceRasterShaderRD' (group 0) SHA256: 30d347e941c11aa0c308b3f40d81e887eebc3a912d89a9f3f2a553c4f19ce1ce
+Loading cache for shader LuminanceReduceRasterShaderRD, variant 0
+Loading cache for shader LuminanceReduceRasterShaderRD, variant 1
+Loading cache for shader LuminanceReduceRasterShaderRD, variant 2
+Shader 'SmaaEdgeDetectionShaderRD' (group 0) SHA256: a6c5c7327054acd529d0181b07bf068fccf6773b47e3bc26742813607b59ba24
+Loading cache for shader SmaaEdgeDetectionShaderRD, variant 0
+Shader 'SmaaWeightCalculationShaderRD' (group 0) SHA256: 3893abaf810bdff4408209bba813141b7ed437601200519b8aee0a69f0349d05
+Loading cache for shader SmaaWeightCalculationShaderRD, variant 0
+Shader 'SmaaBlendingShaderRD' (group 0) SHA256: 6088fec0579720c9b0477de3d431bbc3b7de4b868060edc13f716d8818817556
+Loading cache for shader SmaaBlendingShaderRD, variant 0
+Shader 'TonemapMobileShaderRD' (group 0) SHA256: 744c0c71383854390351fd131a1e748cb41f8d6fea32115a57c8370bf1ec9cf9
+Loading cache for shader TonemapMobileShaderRD, variant 0
+Loading cache for shader TonemapMobileShaderRD, variant 1
+Loading cache for shader TonemapMobileShaderRD, variant 2
+Loading cache for shader TonemapMobileShaderRD, variant 3
+Shader 'ResolveRasterShaderRD' (group 0) SHA256: 3ebfbef8fe717a03ece6a1e7d6993d7e605c62d8d919043ecdd58c605b1f9db0
+Loading cache for shader ResolveRasterShaderRD, variant 0
+Shader 'BlitShaderRD' (group 0) SHA256: e5ff0c7f50cb8a6ee532997afb4a3408b6de2b9b03ebcb87e157b46ab8593e39
+Loading cache for shader BlitShaderRD, variant 0
+Loading cache for shader BlitShaderRD, variant 1
+Loading cache for shader BlitShaderRD, variant 2
+Loading cache for shader BlitShaderRD, variant 3
+CoreAudio: detected 2 channels
+CoreAudio: output sampling rate: 44100 Hz
+CoreAudio: output audio buffer frames: 512 calculated latency: 11ms
+
+TextServer: Primary interface set to: "ICU / HarfBuzz / Graphite (Built-in)".
+CORE API HASH: 0
+EDITOR API HASH: 0
+SceneTreeFTI: traversal method DEFAULT
+Loaded system CA certificates
+Loading resource: res://.godot/exported/133200997/export-23670a5bd2a16a1a7a632327516c3ccf-prototype_observation.scn
+Loading resource: res://.godot/exported/133200997/export-88af663140565f846febe0852ce11f28-keepsake_observation.scn
+Loading resource: res://.godot/exported/133200997/export-a4fc6292aced7a268894025caea520ca-distant_grass_observation.scn
+Loading resource: res://.godot/exported/133200997/export-61cca3e0be8254af407981f04591845d-patterned_observation.scn
+Loading resource: res://.godot/exported/133200997/export-55b5c685695394ee81b7426fbb7b695e-saved_observation.scn
+Loading resource: res://.godot/exported/133200997/export-732f128861e790844c77b02ebfeb76d7-watch_observation.scn
+Loading resource: res://.godot/exported/133200997/export-cf14b42759d3b19e3beb06ace2bb1784-journal_observation.scn
+Loading resource: res://.godot/exported/133200997/export-8310115a97e86bb7cc2d1a9582f9dba4-living_observation.scn
+Loading resource: res://.godot/exported/133200997/export-1e81d28e8f3d31324ff1fe501f722c45-quality_observation.scn
+Loading resource: res://.godot/exported/133200997/export-32ba858552f694844278f3c3f26c59d5-organized_observation.scn
+Loading resource: res://.godot/exported/133200997/export-1eeb928f5c8a1e411193cd0e31fb82e2-trees_observation.scn
+Loading resource: res://.godot/exported/133200997/export-057be42d37ac8d530d2cf3449dd94ffb-gust_observation.scn
+Loading resource: res://.godot/exported/133200997/export-3b676a2ff4e347719ef673c2f61abe77-falling_leaf_observation.scn
+Loading resource: res://.godot/exported/133200997/export-d364f019afefdba4c325394ae918a8af-shadow_observation.scn
+Loading resource: res://.godot/exported/133200997/export-ff549baa39056f4f93a08a2ad21fee66-bark_observation.scn
+Loading resource: res://.godot/exported/133200997/export-b8723103e9e99e7fd5f68fb48cfc89db-wind_observation.scn
+Loading resource: res://.godot/exported/133200997/export-90197fc03639417dc3fdd84f4120395c-leaf_observation.scn
+Loading resource: res://.godot/exported/133200997/export-f457860b696ac1a962eebcc938ad2a96-ground_observation.scn
+Loading resource: res://.godot/exported/133200997/export-cd89b3e84aedc6f8dbcb5f7c16c11852-wood_observation.scn
+Loading resource: res://.godot/exported/133200997/export-124795bda3da989fa8d5d6b88ccd7e97-grass_observation.scn
+Loading resource: res://.godot/exported/133200997/export-f4e9b1fcbbae88343b8ec97b710b74b1-light_compare.scn
+Loading resource: res://.godot/exported/133200997/export-9362e39e64fd1c12c8aa22794c8d8c9a-observation_session.scn
+Loading resource: res://.godot/exported/133200997/export-e9ceb7fe1ed07bb43cWARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2426)
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2426)
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2426)
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2426)
+7c25cb350934fb-observer_tools.scn
+Loading resource: res://observation/observer_tools.gdc
+Loading resource: res://models/environment/meadow_base_v002.glb
+Loading resource: res://.godot/imported/meadow_base_v002.glb-60896acadc21142f6aba1b554b42a0d9.scn
+Loading resource: res://models/environment/meadow_base_v002_meadow_ground_color_v002.png
+Loading resource: res://.godot/imported/meadow_base_v002_meadow_ground_color_v002.png-3e746ec39d761a6e7958c3bc454fbe99.ctex
+Loading cache for shader SceneForwardMobileShaderRD, variant 0
+Loading cache for shader SceneForwardMobileShaderRD, variant 1
+Loading cache for shader SceneForwardMobileShaderRD, variant 2
+Loading cache for shader SceneForwardMobileShaderRD, variant 3
+Loading cache for shader SceneForwardMobileShaderRD, variant 4
+Loading cache for shader SceneForwardMobileShaderRD, variant 5
+Loading cache for shader SceneForwardMobileShaderRD, variant 6
+Loading cache for shader SceneForwardMobileShaderRD, variant 7
+Loading cache for shader SceneForwardMobileShaderRD, variant 8
+Loading cache for shader SceneForwardMobileShaderRD, variant 9
+Loading resource: res://models/environment/tree_game_v002.glb
+Loading resource: res://.godot/imported/tree_game_v002.glb-4e4ddff6bdc055fe32b1339992d71391.scn
+Loading resource: res://models/environment/tree_game_v002_kusunoki_bark_color_v002.png
+Loading resource: res://.godot/imported/tree_game_v002_kusunoki_bark_color_v002.png-5f54e83573f2c97308fb1ca79ebb5cb3.ctex
+Loading resource: res://models/environment/tree_reference_v002.glb
+Loading resource: res://.godot/imported/tree_reference_v002.glb-fa64ee1f5fee66193a3af011b46393b9.scn
+Loading resource: res://models/environment/tree_reference_v002_kusunoki_bark_color_v002.png
+Loading resource: res://.godot/imported/tree_reference_v002_kusunoki_bark_color_v002.png-d801362fa80c67e77b9fc8fd98cae4c6.ctex
+Loading resource: res://observation/grass_patch.gdc
+Loading resource: res://observation/grass_wind.gdshader
+Loading resource: res://models/aburazemi.glb
+Loading resource: res://.godot/imported/aburazemi.glb-cf5d5ac1f1768f0947378f7a7ff9d03a.scn
+Loading resource: res://observation/observation_session.gdc
+Loading resource: res://observation/light_compare.gdc
+Loading resource: res://observation/grass_observation.gdc
+Loading resource: res://observation/grass_patch_v007.gdc
+Loading resource: res://observation/grass_wind_v007.gdshader
+Loading resource: res://observation/wood_observation.gdc
+Loading resource: res://models/environment/tree_game_v003.glb
+Loading resource: res://.godot/imported/tree_game_v003.glb-331709fa623322ef4f8d4680ec9b2f79.scn
+Loading resource: res://models/environment/tree_game_v003_bark_closeup_color_v003.png
+Loading resource: res://.godot/imported/tree_game_v003_bark_closeup_color_v003.png-3411fe1e7b76dcbbb8fc00a3bd2b46f0.ctex
+Loading resource: res://models/environment/tree_game_v003_bark_closeup_normal_v003.png
+Loading resource: res://.godot/imported/tree_game_v003_bark_closeup_normal_v003.png-c9e85cda38eb141a596c0bac95a9f15e.ctex
+Loading cache for shader SceneForwardMobileShaderRD, variant 0
+Loading cache for shader SceneForwardMobileShaderRD, variant 1
+Loading cache for shader SceneForwardMobileShaderRD, variant 2
+Loading cache for shader SceneForwardMobileShaderRD, variant 3
+Loading cache for shader SceneForwardMobileShaderRD, variant 4
+Loading cache for shader SceneForwardMobileShaderRD, variant 5
+Loading cache for shader SceneForwardMobileShaderRD, variant 6
+Loading cache for shader SceneForwardMobileShaderRD, variant 7
+Loading cache for shader SceneForwardMobileShaderRD, variant 8
+Loading cache for shader SceneForwardMobileShaderRD, variant 9
+Loading resource: res://models/environment/meadow_base_v003.glb
+Loading resource: res://.godot/imported/meadow_base_v003.glb-9a6321b1755c05488d50fcebc71fda91.scn
+Loading resource: res://models/environment/meadow_base_v003_meadow_ground_color_v002.png
+Loading resource: res://.godot/imported/meadow_base_v003_meadow_ground_color_v002.png-abbe946a12d0cdc1cf78153da513c925.ctex
+Loading resource: res://observation/ground_observation.gdc
+Loading resource: res://.godot/exported/133200997/export-4f83c04a73081069f8a7ea57f1f128ef-ground_v009.res
+Loading resource: res://models/environment/meadow_ground_color_v004.png
+Loading resource: res://.godot/imported/meadow_ground_color_v004.png-d648575edaca99471ea2cdb16493c837.ctex
+Loading resource: res://observation/leaf_observation.gdc
+Loading resource: res://models/environment/tree_leaves_simple_v001.glb
+Loading resource: res://.godot/imported/tree_leaves_simple_v001.glb-21ef723c7d3ce3d9180267bb19e713ef.scn
+Loading resource: res://observation/wind_observation.gdc
+Loading resource: res://models/environment/tree_wind_v001.glb
+Loading resource: res://.godot/imported/tree_wind_v001.glb-86510bb4baeabc12b11241721f84a9b7.scn
+Loading resource: res://observation/tree_wind.gdshader
+Loading resource: res://observation/bark_observation.gdc
+Loading resource: res://models/environment/tree_bark_closeup_v001.glb
+Loading resource: res://.godot/imported/tree_bark_closeup_v001.glb-cbfdac6871b30cc11d3fd1d03e8ff5bd.scn
+Loading resource: res://models/environment/tree_bark_closeup_v001_bark_closeup_color_v003.png
+Loading resource: res://.godot/imported/tree_bark_closeup_v001_bark_closeup_color_v003.png-c842629acbb752a190a3126346bf6b4e.ctex
+Loading resource: res://observation/bark_triplanar.gdshader
+Loading resource: res://models/environment/bark_closeup_color_v003.png
+Loading resource: res://.godot/imported/bark_closeup_color_v003.png-8746fe6689803cde01e45cebab1bc1a2.ctex
+Loading resource: res://models/environment/bark_closeup_normal_v003.png
+Loading resource: res://.godot/imported/bark_closeup_normal_v003.png-a13fe564e130c5cf88e19df4856e85fc.ctex
+Loading resource: res://observation/shadow_observation.gdc
+Loading resource: res://observation/falling_leaf_observation.gdc
+Loading resource: res://observation/gust_observation.gdc
+Loading resource: res://observation/trees_observation.gdc
+Loading resource: res://observation/trees/tree_bark.gdshader
+Loading resource: res://observation/organized_observation.gdc
+Loading resource: res://observation/quality_observation.gdc
+Loading resource: res://observation/living_observation.gdc
+Loading resource: res://observation/journal_observation.gdc
+Loading resource: res://observation/watch_observation.gdc
+Loading resource: res://observation/saved_observation.gdc
+Loading resource: res://observation/patterned_observation.gdc
+Loading resource: res://observation/wing_mottle.gdshader
+Loading resource: res://observation/distant_grass_observation.gdc
+Loading resource: res://observation/grass_patch_v024.gdc
+Loading resource: res://observation/grass_wind_v024.gdshader
+Loading resource: res://observation/keepsake_observation.gdc
+Loading cache for shader SceneForwardMobileShaderRD, variant 0
+Loading cache for shader SceneForwardMobileShaderRD, variant 1
+Loading cache for shader SceneForwardMobileShaderRD, variant 2
+Loading cache for shader SceneForwardMobileShaderRD, variant 3
+Loading cache for shader SceneForwardMobileShaderRD, variant 4
+Loading cache for shader SceneForwardMobileShaderRD, variant 5
+Loading cache for shader SceneForwardMobileShaderRD, variant 6
+Loading cache for shader SceneForwardMobileShaderRD, variant 7
+Loading cache for shader SceneForwardMobileShaderRD, variant 8
+Loading cache for shader SceneForwardMobileShaderRD, variant 9
+Loading resource: res://models/aburazemi.glb
+Loading resource: res://.godot/imported/aburazemi.glb-cf5d5ac1f1768f0947378f7a7ff9d03a.scn
+Loading cache for shader SceneForwardMobileShaderRD, variant 0
+Loading cache for shader SceneForwardMobileShaderRD, variant 1
+Loading cache for shader SceneForwardMobileShaderRD, variant 2
+Loading cache for shader SceneForwardMobileShaderRD, variant 3
+Loading cache for shader SceneForwardMobileShaderRD, variant 4
+Loading cache for shader SceneForwardMobileShaderRD, variant 5
+Loading cache for shader SceneForwardMobileShaderRD, variant 6
+Loading cache for shader SceneForwardMobileShaderRD, variant 7
+Loading cache for shader SceneForwardMobileShaderRD, variant 8
+Loading cache for shader SceneForwardMobileShaderRD, variant 9
+Loading cache for shader SceneForwardMobileShaderRD, variant 0
+Loading cache for shader SceneForwardMobileShaderRD, variant 1
+Loading cache for shader SceneForwardMobileShaderRD, variant 2
+Loading cache for shader SceneForwardMobileShaderRD, variant 3
+Loading cache for shader SceneForwardMobileShaderRD, variant 4
+Loading cache for shader SceneForwardMobileShaderRD, variant 5
+Loading cache for shader SceneForwardMobileShaderRD, variant 6
+Loading cache for shader SceneForwardMobileShaderRD, variant 7
+Loading cache for shader SceneForwardMobileShaderRD, variant 8
+Loading cache for shader SceneForwardMobileShaderRD, variant 9
+Loading cache for shader SceneForwardMobileShaderRD, variant 0
+Loading cache for shader SceneForwardMobileShaderRD, variant 1
+Loading cache for shader SceneForwardMobileShaderRD, variant 2
+Loading cache for shader SceneForwardMobileShaderRD, variant 3
+Loading cache for shader SceneForwardMobileShaderRD, variant 4
+Loading cache for shader SceneForwardMobileShaderRD, variant 5
+Loading cache for shader SceneForwardMobileShaderRD, variant 6
+Loading cache for shader SceneForwardMobileShaderRD, variant 7
+Loading cache for shader SceneForwardMobileShaderRD, variant 8
+Loading cache for shader SceneForwardMobileShaderRD, variant 9
+Loading cache for shader SceneForwardMobileShaderRD, variant 0
+Loading cache for shader SceneForwardMobileShaderRD, variant 1
+Loading cache for shader SceneForwardMobileShaderRD, variant 2
+Loading cache for shader SceneForwardMobileShaderRD, variant 3
+Loading cache for shader SceneForwardMobileShaderRD, variant 4
+Loading cache for shader SceneForwardMobileShaderRD, variant 5
+Loading cache for shader SceneForwardMobileShaderRD, variant 6
+Loading cache for shader SceneForwardMobileShaderRD, variant 7
+Loading cache for shader SceneForwardMobileShaderRD, variant 8
+Loading cache for shader SceneForwardMobileShaderRD, variant 9
+Loading resource: res://.godot/exported/133200997/export-9456edecc01af7e03333ffc1998775ac-kusunoki.res
+Loading resource: res://observation/trees/tree_definition.gdc
+Loading resource: res://models/environment/tree_game_v003.glb
+Loading resource: res://.godot/imported/tree_game_v003.glb-331709fa623322ef4f8d4680ec9b2f79.scn
+Loading cache for shader SceneForwardMobileShaderRD, variant 0
+Loading cache for shader SceneForwardMobileShaderRD, variant 1
+Loading cache for shader SceneForwardMobileShaderRD, variant 2
+Loading cache for shader SceneForwardMobileShaderRD, variant 3
+Loading cache for shader SceneForwardMobileShaderRD, variant 4
+Loading cache for shader SceneForwardMobileShaderRD, variant 5
+Loading cache for shader SceneForwardMobileShaderRD, variant 6
+Loading cache for shader SceneForwardMobileShaderRD, variant 7
+Loading cache for shader SceneForwardMobileShaderRD, variant 8
+Loading cache for shader SceneForwardMobileShaderRD, variant 9
+MultiUmaBuffer '{DEBUG_ENABLED unavailable}' used a total of 0 buffers. A large number may indicate a waste of VRAM and can be brought down by tweaking MAX_EXTRA_BUFFERS for this buffer.
+MultiUmaBuffer '{DEBUG_ENABLED unavailable}' used a total of 0 buffers. A large number may indicate a waste of VRAM and can be brought down by tweaking MAX_EXTRA_BUFFERS for this buffer.
+Accessibility: window 0 adapter activated.
+Accessibility: window 0 adapter initial update completed.
+Shader cache miss for SceneForwardMobileShaderRD/bd415e92e035607cef11b5ab18187cd93bfe25c7191fa2c89a4032d71b2ce2c1/6b86f9a255e71a385c8543b6f9f3a88caee274a4
+Shader cache miss for SceneForwardMobileShaderRD/bd415e92e035607cef11b5ab18187cd93bfe25c7191fa2c89a4032d71b2ce2c1/44c8bb65bc61477b435e2cb771334dde79db6d06
+OBSERVATION_INPUT_CHECK {"closeup_key":{"actual":"closeup","expected":"closeup","passed":true},"dead_does_not_loop":{"actual":0,"expected":0,"passed":true},"dead_key":{"actual":6,"expected":6,"passed":true},"distinct_identical_pan_events":{"actual":10.0000009536743,"expected":10.0,"passed":true},"drag_20_points_across_panel":{"actual":10.0,"expected":10.0,"passed":true},"drag_released_over_panel":{"actual":false,"expected":false,"passed":true},"drag_started_outside_panel":{"actual":true,"expected":true,WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2426)
+WARNING: Image format RGB8 not supported by hardware, converting to RGBA8.
+     at: _validate_texture_format (servers/rendering/renderer_rd/storage_rd/texture_storage.cpp:2426)
+"passed":true},"idle_key":{"actual":0,"expected":0,"passed":true},"overview_key":{"actual":"overview","expected":"overview","passed":true},"pan_over_panel_ignored":{"actual":0.0,"expected":0.0,"passed":true},"pinch_zoom":{"actual":0.171454176306725,"expected":0.171454176306725,"passed":true},"two_finger_pan":{"actual":5.00000047683716,"expected":5.0,"passed":true},"wheel_zoom":{"actual":0.342908352613449,"expected":0.342908352613449,"passed":true}}
+JOURNEY_DONE {"completion_opens_records":true,"keepsake_selected":true,"photo_saved":true,"small_window_fits":true}
+XR: Clearing primary interface
+XR: Removed interface "Native mobile"
+XR: Removed interface "OpenXR"
+MultiUmaBuffer '{DEBUG_ENABLED unavailable}' used a total of 6 buffers. A large number may indicate a waste of VRAM and can be brought down by tweaking MAX_EXTRA_BUFFERS for this buffer.
+MultiUmaBuffer '{DEBUG_ENABLED unavailable}' used a total of 1 buffers. A large number may indicate a waste of VRAM and can be brought down by tweaking MAX_EXTRA_BUFFERS for this buffer.
+MultiUmaBuffer '{DEBUG_ENABLED unavailable}' used a total of 0 buffers. A large number may indicate a waste of VRAM and can be brought down by tweaking MAX_EXTRA_BUFFERS for this buffer.
+MultiUmaBuffer '{DEBUG_ENABLED unavailable}' used a total of 1 buffers. A large number may indicate a waste of VRAM and can be brought down by tweaking MAX_EXTRA_BUFFERS for this buffer.
+MultiUmaBuffer '{DEBUG_ENABLED unavailable}' used a total of 1 buffers. A large number may indicate a waste of VRAM and can be brought down by tweaking MAX_EXTRA_BUFFERS for this buffer.
+Accessibility: window 0 adapter destroyed.

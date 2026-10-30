@@ -1,8 +1,8 @@
 # 蝉Final（cicada-final）
 
-**最新は観察 v021です。** Finderで `godot/observation/3分の見守りを開く.command` をダブルクリック。
-詳細欄を観察／木と風／記録／点検に整理。3分の見守り、画質3段階、足先の限定補正、写真と観察メモを使えます。
-[最初の案内](docs/development/START_HERE.md)、[第17〜21段階の変更と検証](docs/development/OBSERVATION_STAGE21.md)、[現在の状況](HANDOFF.md)。音はClaude Codeとの直接連携で候補調査と再生部品の準備まで進め、一旦保留。[再開メモ・素材配置パス・ClaudeとCodexの分担](docs/audio/README.md)を保存しました。
+**最新は観察 v026です。** このMacでは `/Users/mizumori/SemiFinal/builds/macOS/v026/SemiFinal_Observation_v026.app` をFinderでダブルクリック。
+画質などの設定保存、翅のまだら模様、遠景の草の削減、思い出の写真選択まで使えるMac用の観察試作です。3分の見守りも継続。
+[最初の案内](docs/development/START_HERE.md)、[第22〜26段階の変更と検証](docs/development/OBSERVATION_STAGE26.md)、[現在の状況](HANDOFF.md)。ソースからは `godot/observation/蝉Finalの観察試作を開く.command`。音の導入は一旦保留。[再開メモ・素材配置パス・ClaudeとCodexの分担](docs/audio/README.md)。
 
 
 蝉（アブラゼミ）の最期を描く PC ゲームの制作リポジトリ。タイトルは「セミファイナル」＝仰向けで死んだふりをして、近づくと暴れる蝉との掛け言葉。

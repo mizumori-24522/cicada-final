@@ -1,6 +1,6 @@
 {
   "date": "2026-10-30",
-  "milestone": "観察 v021（操作・画質・しぐさ・写真メモ・3分の見守り）",
+  "milestone": "観察 v026（設定保存・翅の模様・遠景の草・写真選択・Macアプリ）",
   "status": "verified",
   "completed": [
     "003",
@@ -39,6 +39,7 @@
     "064",
     "066",
     "067",
+    "068",
     "069",
     "071",
     "072",
@@ -48,10 +49,12 @@
     "079",
     "080",
     "081",
+    "084",
     "090",
     "091",
     "093",
-    "097"
+    "097",
+    "098"
   ],
   "partial": [
     "001",
@@ -84,22 +87,24 @@
     "096"
   ],
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
-  "details": "OBSERVATION_STAGE21.md",
-  "next": "観察v021の感想をもとに時間配分や演出を調整。音の導入は一旦保留し、持ち主の再開依頼後にdocs/audio/README.mdから続ける。新樹種は相談待ち。",
+  "details": "OBSERVATION_STAGE26.md",
+  "next": "Mac用v026を持ち主が試し、見た目・操作・写真を選ぶ流れの感想から調整する。音の導入は保留を継続。",
   "verification": {
-    "experience_checks": 55,
-    "tree_regression_checks": 105,
+    "journey_checks": 39,
+    "experience_regression_checks": 55,
     "input_checks": 13,
-    "native_experience_checks": 8,
-    "quality_cases": 6,
-    "real_watch_seconds": 180,
-    "successful_visible_launches": 1,
+    "native_journey_checks": 4,
+    "grass_benchmark_cases": 4,
+    "successful_visible_launches": 2,
     "failed_visible_launches": 1,
+    "mac_app_exported": true,
+    "codesign_verified": true,
+    "launchservices_verified": true,
     "errors": [],
-    "source_files_unchanged": true
+    "source_models_unchanged": true
   },
-  "main_integrated": true,
-  "canonical_launcher_verified": true,
+  "main_integrated": false,
+  "canonical_launcher_verified": false,
   "scope_notes": {
     "011": "v008で幹・太枝/細枝・葉柄/葉/原型の樹皮片を切替、12条件を同一全景で計測。",
     "016": "v007で短草・長草・広葉の草株の3形状を実装。",
@@ -119,7 +124,11 @@
     "072": "v017で蝉の小さなクリック範囲と遮蔽の確認、接写への移動。",
     "074": "v020で写真と短いメモ・状態を保存し、一覧から振り返る。",
     "079": "v020以降に保存した最新200件の写真/メモを一覧表示。以前の写真の自動取込は未対応。",
-    "088": "v018で草密度・影距離の3プリセットを1本/3本で実測。距離別の草の間引きや画質の永続保存は未対応。"
+    "088": "草密度・影距離の3画質、画質の永続保存、草の距離表示を実装。草の距離閾値は3画質共通で、速度向上の保証はしない。",
+    "068": "v023で翅の膜・色面6surfaceに写真を使わない局所座標のまだら模様。翅脈4surfaceと原本形状を維持し比較。",
+    "084": "v024で10〜28mの距離表示。草の根を保ち、縮小とMultiMesh送出数の制限を組み合わせる。全景2055→891本、速度向上は未確認。",
+    "078": "v022で画質・木の本数・草の種類、v023/024で翅の模様と草の距離表示を保存。音量は音導入保留で未対応。",
+    "098": "v026を公式macOSテンプレートからappへ書き出し、内部名を英数字に揃えてad-hoc署名・検証。LaunchServicesと実表示、写真/設定保存をこのMacで確認。公証と他Mac検証は未実施。"
   },
   "audio_status": "2026-10-30：持ち主の依頼で一旦保留。候補調査と再生部品（44項目確認）は保存済み。取得・試聴・採用と観察画面への接続は未実施。再開依頼まで音の取得・加工・組み込みは進めない。再開手順・素材配置パス・Claude/Codexの分担はdocs/audio/README.md。",
   "additional_features": [
@@ -133,7 +142,6 @@
     }
   ],
   "stage16_status": "実装・検証済み。第17〜21段階とまとめてmainへ統合。",
-  "milestone_implementation_commit": "27d4ab880bb85f3be5ea0d64d0292fafd7a9687a",
   "experiments": [
     {
       "id": "101",
@@ -141,11 +149,18 @@
       "status": "prototype_tested",
       "adoption": "未決定",
       "scope": "3分の見守りを実時間で完走。音なし、面白さの判断は持ち主が試してから。"
+    },
+    {
+      "id": "108",
+      "stage": 25,
+      "status": "prototype_tested",
+      "adoption": "未決定",
+      "scope": "写真一覧から1枚を選び、再起動後も選択を保存。点数・自動選定なし。"
     }
   ],
   "audio_preparation": {
     "status": "component_verified_unconnected",
-    "scene_stage_remains": 21,
+    "scene_stage_remains": 26,
     "details": "../audio/README.md",
     "checks": 44,
     "existing_observation_regression_checks": 55,

@@ -1,3 +1,8 @@
+> **最新：第22〜26段階／観察 v026（2026-10-30）**
+> 設定と小さい画面の対応、翅の自作まだら模様、草の距離表示、思い出の写真1枚の選択を追加し、Mac用appへ書き出した。[各段階・画像・検証](docs/development/OBSERVATION_STAGE26.md)。
+> このMacで開く：`/Users/mizumori/SemiFinal/builds/macOS/v026/SemiFinal_Observation_v026.app`。ソースからは `godot/observation/蝉Finalの観察試作を開く.command`。詳細→木と風で比較、詳細→記録で写真選択。新しい設定は `user://observation_v022.cfg`、写真選択は `user://observation_keepsake.json`。
+> 新規39項目・旧観察55項目、appの33骨7動作と統合検証、MacBook screen 1の入力13・実表示4項目を確認。最初の描画待ち停止を修正後、比較をまとめた正常表示1回と、写真UIを整理した後の確認1回を実施。遠景の草は2055→891本へ送出を減らしたが、速度向上は未確認。原本モデル・旧シーンは保持。翅の模様はGodot側だけの変更。音の保留は継続。
+
 > **音の導入は保留・再開メモ保存（2026-10-30）**
 > 持ち主が別のタイミングで進めるため、一旦保留。[鳴き声導入の再開メモ](docs/audio/README.md)へ、完了／未完了、入手・M4A／元動画からの手順、素材を置くパス、ClaudeとCodexの実際の分担を集約した。原本用の `/Users/mizumori/SemiFinal/audio_sources/downloads/` と `recordings/` は用意済みで空。再開依頼まで音の取得・加工・組み込みは進めない。
 
