@@ -1,4 +1,5 @@
 > **追加試作：小川 v001（2026-10-30〜31）**
+> 実装保存コミット：`10246dd`。mainへ統合し、普段の作業先でも取り込み・構造検証済み。
 > 持ち主の依頼で、草原右側へ小川を別シーン・別blendで試作。幅約1.6〜2.2m、中心水深約25cm、薄い水面・川床・岸の小石と草。4視点、川のON/OFF、停止と水面の流れを比較できる。[画像・使い方・次の改良計画](docs/development/RIVER_PROTOTYPE.md)。
 > 起動：`/Users/mizumori/cicada-final/godot/observation/小川の比較を開く.command`。Blender：`blender/environment/River_Prototype_v001.blend`。通常の観察と配布Mac appはv026を維持。提案中の第27〜30段階はまだ進めていない。
 > 川31項目・既存v026の39項目・33骨7動作を確認。MacBook内蔵screen 1で表示2回、入力13項目。最初に見つけた岸の格子模様と構図を修正して再確認。描画速度の比較計測は未実施。水面は見た目用で、入水や流される動作は未実装。

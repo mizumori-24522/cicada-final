@@ -10,6 +10,7 @@
 - `journey_regression.log`：通常のv026、39項目。
 - `validate.log`：最終ソースの構造確認。33骨7動作、エラー・警告なし。
 - `import.log`：Godot素材取り込み。
+- `canonical_import.log` / `canonical_validate.log`：main統合後、普段の作業先での取り込みと構造確認。
 - `build.log`：Blender別版の生成・4視点描画。
 
 実表示はMacBook内蔵screen 1。各 `report.json` はその実行時の記録を保持している。`benchmark_note` / `comparison_note` に継承元の説明が残っているが、`sample_count=0` で川の性能比較は行っていない。最終ソースの説明文は `validate.log` のレポートで更新済み。フレーム時間0を実測値として使わない。

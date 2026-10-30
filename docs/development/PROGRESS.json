@@ -155,8 +155,10 @@
         "native_failed_launches": 0,
         "screen": 1,
         "performance_comparison_measured": false,
-        "main_integrated": false
-      }
+        "main_integrated": true,
+        "canonical_import_and_validate": true
+      },
+      "implementation_commit": "10246dd"
     }
   ],
   "stage16_status": "実装・検証済み。第17〜21段階とまとめてmainへ統合。",
