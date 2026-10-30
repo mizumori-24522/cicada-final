@@ -85,7 +85,7 @@
   ],
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
   "details": "OBSERVATION_STAGE21.md",
-  "next": "第17〜21段階の試作を完了。3分の見守りの感想をもとに時間配分や演出を調整する。音素材・新樹種は相談待ち。",
+  "next": "観察v021の感想をもとに時間配分や演出を調整。音は主役候補を試聴・選定し、別途観察画面へ接続して実音確認。新樹種は相談待ち。",
   "verification": {
     "experience_checks": 55,
     "tree_regression_checks": 105,
@@ -121,7 +121,7 @@
     "079": "v020以降に保存した最新200件の写真/メモを一覧表示。以前の写真の自動取込は未対応。",
     "088": "v018で草密度・影距離の3プリセットを1本/3本で実測。距離別の草の間引きや画質の永続保存は未対応。"
   },
-  "audio_status": "持ち主がClaudeと素材・方針を相談して決めるまで選定と実装を保留。",
+  "audio_status": "2026-10-30：依頼を受けCodexがClaude Codeへ直接候補調査を依頼。5候補と利用条件を照合、未採用の再生部品を44項目検証。取得・試聴・観察画面への接続はまだ。docs/audio/README.md参照。",
   "additional_features": [
     {
       "id": "falling_leaves",
@@ -142,5 +142,15 @@
       "adoption": "未決定",
       "scope": "3分の見守りを実時間で完走。音なし、面白さの判断は持ち主が試してから。"
     }
-  ]
+  ],
+  "audio_preparation": {
+    "status": "component_verified_unconnected",
+    "scene_stage_remains": 21,
+    "details": "../audio/README.md",
+    "checks": 44,
+    "existing_observation_regression_checks": 55,
+    "sources_adopted": 0,
+    "native_audio_tested": false,
+    "claude_session_id": "cefe7034-3efb-4787-a8ff-063530bf4f28"
+  }
 }

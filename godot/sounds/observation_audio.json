@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "sources": {
+    "sing": {"approved": false, "path": "", "source_url": "", "license": "", "credit": ""},
+    "reaction": {"approved": false, "path": "", "source_url": "", "license": "", "credit": ""},
+    "distant": {"approved": false, "path": "", "source_url": "", "license": "", "credit": ""},
+    "wind": {"approved": false, "path": "", "source_url": "", "license": "", "credit": ""}
+  }
+}
