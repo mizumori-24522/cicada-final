@@ -1,5 +1,5 @@
 {
-  "date": "2026-10-30",
+  "date": "2026-10-31",
   "milestone": "観察 v026（設定保存・翅の模様・遠景の草・写真選択・Macアプリ）",
   "status": "verified",
   "completed": [
@@ -88,7 +88,7 @@
   ],
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
   "details": "OBSERVATION_STAGE26.md",
-  "next": "Mac用v026を持ち主が試し、見た目・操作・写真を選ぶ流れの感想から調整する。音の導入は保留を継続。",
+  "next": "追加の小川v001を持ち主が試す。次の改良候補は岸の非対称な形と石・草のまとまり。通常の観察はv026を維持。音の導入は保留。",
   "verification": {
     "journey_checks": 39,
     "experience_regression_checks": 55,
@@ -139,6 +139,24 @@
       "details": "OBSERVATION_STAGE14.md",
       "scope": "樹冠から少数の装飾用葉を発生。共通風・時計、中心線分の接触、6秒の着地表示、最大8枚、停止再開・R。111の小物セット全体の完了には含めない。",
       "implementation_commit": "96ed6e0e521483d2aee370558823a1a5ac9c78d0"
+    },
+    {
+      "id": "river_prototype",
+      "version": "v001",
+      "status": "prototype_verified",
+      "adoption": "未決定",
+      "details": "RIVER_PROTOTYPE.md",
+      "scope": "草原右側に幅約1.6〜2.2m・中心水深約25cmの小川を別シーンで追加。4視点、元の草原との切替、停止に連動する水面、川床の当たり判定。第27〜30段階とは別。",
+      "verification": {
+        "river_checks": 31,
+        "existing_journey_checks": 39,
+        "native_input_checks": 13,
+        "native_successful_launches": 2,
+        "native_failed_launches": 0,
+        "screen": 1,
+        "performance_comparison_measured": false,
+        "main_integrated": false
+      }
     }
   ],
   "stage16_status": "実装・検証済み。第17〜21段階とまとめてmainへ統合。",

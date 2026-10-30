@@ -5,6 +5,8 @@
 [最初の案内](docs/development/START_HERE.md)、[第22〜26段階の変更と検証](docs/development/OBSERVATION_STAGE26.md)、[現在の状況](HANDOFF.md)。ソースからは `godot/observation/蝉Finalの観察試作を開く.command`。音の導入は一旦保留。[再開メモ・素材配置パス・ClaudeとCodexの分担](docs/audio/README.md)。
 
 
+**追加試作：小川 v001。** `godot/observation/小川の比較を開く.command` で、4視点と元の草原との切替を試せます。Blenderは `blender/environment/River_Prototype_v001.blend`。[画像・操作・今後の改良計画](docs/development/RIVER_PROTOTYPE.md)。川は専用シーンで、上記v026のappには未収録。
+
 蝉（アブラゼミ）の最期を描く PC ゲームの制作リポジトリ。タイトルは「セミファイナル」＝仰向けで死んだふりをして、近づくと暴れる蝉との掛け言葉。
 
 - `blender/`：ローポリの3Dモデル（v1〜v7）、骨組みとアクションを作るスクリプト、Godot 用の .glb

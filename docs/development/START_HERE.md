@@ -11,6 +11,10 @@ Finderで **SemiFinal_Observation_v026.app** をダブルクリックします�
 
 Blenderを前面に出しておく必要はありません。ソースから確認する場合は `/Users/mizumori/cicada-final/godot/observation/蝉Finalの観察試作を開く.command` を使えます。[第22〜26段階と確認画像](OBSERVATION_STAGE26.md)。
 
+## 追加の小川を見たいとき
+
+`/Users/mizumori/cicada-final/godot/observation/小川の比較を開く.command` をダブルクリック。詳細→**川**で岸辺・流れ方向・真上を選び、「小川を表示」のON/OFFで元の草原と比較できます。Spaceで水面も停止／再開。[画像・Blenderファイル・次の改良計画](RIVER_PROTOTYPE.md)。通常のv026アプリとは別の試作です。
+
 ## 最初の小さな練習
 
 1. 詳細を開き、**観察→3分の見守りを始める**。蝉の小さな変化から夕方の区切りまで、写真を撮りながら見られます。

@@ -1,0 +1,123 @@
+{
+  "version": "river_v001",
+  "source": "/Users/mizumori/cicada-final-worktrees/river-prototype-v001/blender/environment/Meadow_Observation_v004.blend",
+  "source_sha256": "86f57b30fc5880bd0e77ec6fbcabe705b869df35b58ca8e9fb55e678b38cad03",
+  "blend": "/Users/mizumori/cicada-final-worktrees/river-prototype-v001/blender/environment/River_Prototype_v001.blend",
+  "glb": "/Users/mizumori/cicada-final-worktrees/river-prototype-v001/godot/models/environment/river/river_landscape_v001.glb",
+  "length_z_m": 36,
+  "water_width_m": [
+    1.64,
+    2.16
+  ],
+  "water_drop_m": 0.108,
+  "central_depth_m": 0.25,
+  "ground_vertices_changed": 1315,
+  "ground_outside_unchanged": true,
+  "pebbles": 104,
+  "bank_grass_clumps": 190,
+  "mesh_stats": {
+    "RiverGround": {
+      "vertices": 10201,
+      "triangles": 20000
+    },
+    "RiverWater": {
+      "vertices": 1305,
+      "triangles": 2304
+    },
+    "RiverPebbles": {
+      "vertices": 1248,
+      "triangles": 2080
+    },
+    "RiverBankGrass": {
+      "vertices": 2571,
+      "triangles": 857
+    }
+  },
+  "samples": [
+    {
+      "z": -18,
+      "center_x": 11.990228404114761,
+      "halfwidth": 1.023232546933048,
+      "water_y": -0.20600000000000002,
+      "bed_y": -0.456
+    },
+    {
+      "z": -9,
+      "center_x": 12.078443414716688,
+      "halfwidth": 0.8206391645246766,
+      "water_y": -0.233,
+      "bed_y": -0.483
+    },
+    {
+      "z": 0,
+      "center_x": 13.327368092464624,
+      "halfwidth": 1.0006243845001246,
+      "water_y": -0.26,
+      "bed_y": -0.51
+    },
+    {
+      "z": 9,
+      "center_x": 13.564574012442566,
+      "halfwidth": 1.0308903621915095,
+      "water_y": -0.28700000000000003,
+      "bed_y": -0.537
+    },
+    {
+      "z": 14,
+      "center_x": 13.15760020273469,
+      "halfwidth": 0.8901524310722302,
+      "water_y": -0.30200000000000005,
+      "bed_y": -0.552
+    }
+  ],
+  "cameras": {
+    "River_Overview": {
+      "eye": [
+        23.0,
+        10.0,
+        14.0
+      ],
+      "target": [
+        5,
+        2,
+        -3
+      ]
+    },
+    "River_Bank": {
+      "eye": [
+        16.299999237060547,
+        1.7000000476837158,
+        6.0
+      ],
+      "target": [
+        12.8,
+        -0.1,
+        1
+      ]
+    },
+    "River_Along": {
+      "eye": [
+        13.699999809265137,
+        1.600000023841858,
+        13.0
+      ],
+      "target": [
+        12.5,
+        -0.1,
+        -7
+      ]
+    },
+    "River_Plan": {
+      "eye": [
+        12.800000190734863,
+        29.0,
+        2.0
+      ],
+      "target": [
+        12.8,
+        0,
+        0
+      ]
+    }
+  }
+}

@@ -1,0 +1,1228 @@
+{
+	"animations_seconds": {
+		"Dead": 1.0,
+		"Fall": 1.0,
+		"Final": 2.0,
+		"Fly": 0.400000005960464,
+		"Idle": 4.0,
+		"OnBack": 4.0,
+		"Sing": 3.0
+	},
+	"bark_checks": {
+
+	},
+	"bark_detail": {
+		"collision_changed": false,
+		"distance_threshold_m": [
+			3.5,
+			4.5
+		],
+		"flakes_triangles": 11262,
+		"flakes_visible": false,
+		"mode": "new",
+		"near_patch": false,
+		"patch_world": "(-3.0, 1.3, -2.896063)",
+		"persisted": false,
+		"projection": "world_triplanar_0.4x0.8m",
+		"relief": true
+	},
+	"bark_note": "元の幹と衝突判定は固定。根・枝のUV伸びを三方向投影で置換。足場周辺の薄い細片は3.5mで表示・4.5mで省略。",
+	"benchmark_cases": [],
+	"benchmark_note": "1本/3本×3画質の同一全景。0.5秒準備後1.5秒採取。通常のVSync、1試行で性能を保証しない。",
+	"bone_count": 33,
+	"bookmark_count": 0,
+	"cameras": {
+		"branch": {
+			"fov_deg": 45.0,
+			"position": [
+				-2.5,
+				5.5,
+				-1.1
+			],
+			"target": [
+				-3.0,
+				5.3,
+				-3.0
+			]
+		},
+		"closeup": {
+			"fov_deg": 35.0,
+			"position": [
+				-0.64,
+				0.5020139,
+				0.58
+			],
+			"target": [
+				-0.85,
+				0.3370139,
+				0.32
+			]
+		},
+		"detail_far": {
+			"fov_deg": 40.0,
+			"position": [
+				28.6227798461914,
+				25.3396339416504,
+				40.2718887329102
+			],
+			"target": [
+				-2,
+				7.5,
+				-3
+			]
+		},
+		"detail_near": {
+			"fov_deg": 60.0,
+			"position": [
+				7.54092597961426,
+				8.47415256500244,
+				10.7572956085205
+			],
+			"target": [
+				-2,
+				7.5,
+				-3
+			]
+		},
+		"grass": {
+			"fov_deg": 52.0,
+			"position": [
+				1.6,
+				0.85,
+				2.6
+			],
+			"target": [
+				-0.1,
+				0.12,
+				0.3
+			]
+		},
+		"leaves": {
+			"fov_deg": 45.0,
+			"position": [
+				-6.0,
+				9.2,
+				-1.5
+			],
+			"target": [
+				-5.4,
+				9.4,
+				-5.5
+			]
+		},
+		"overview": {
+			"fov_deg": 52.0,
+			"position": [
+				29,
+				22,
+				33
+			],
+			"target": [
+				-2,
+				6,
+				-6
+			]
+		},
+		"river_along": {
+			"fov_deg": 38,
+			"position": [
+				13.7,
+				1.6,
+				13
+			],
+			"target": [
+				12.5,
+				-0.1,
+				-7
+			]
+		},
+		"river_bank": {
+			"fov_deg": 35,
+			"position": [
+				16.3,
+				1.7,
+				6
+			],
+			"target": [
+				12.8,
+				-0.1,
+				1
+			]
+		},
+		"river_overview": {
+			"fov_deg": 43,
+			"position": [
+				3,
+				8,
+				13
+			],
+			"target": [
+				5,
+				2,
+				-4
+			]
+		},
+		"river_plan": {
+			"fov_deg": 58,
+			"position": [
+				12.8,
+				29,
+				2
+			],
+			"target": [
+				12.8,
+				0,
+				0
+			]
+		},
+		"root": {
+			"fov_deg": 45.0,
+			"position": [
+				-2.55,
+				0.53,
+				-2.04
+			],
+			"target": [
+				-2.75,
+				0.3,
+				-2.86
+			]
+		},
+		"upward": {
+			"fov_deg": 75.0,
+			"position": [
+				-2.9,
+				0.691,
+				-1.55
+			],
+			"target": [
+				-3.0,
+				6.3,
+				-4.1
+			]
+		}
+	},
+	"cicada_bounds": {
+		"position": [
+			-0.0181411225348711,
+			-0.00910148397088051,
+			0.774677217006683
+		],
+		"size": [
+			0.0341345965862274,
+			0.0286263525485992,
+			0.0825394988059998
+		]
+	},
+	"comparison_note": "操作整理・画質比較・限定した足先補正・写真メモを含む3分の見守り試作。音と本編の結末は未確定。",
+	"contact": {
+		"corrected_feet": 6,
+		"max_correction_m": 0.000618403661064804,
+		"samples": [
+			{
+				"after_m": 0.000771957216784358,
+				"before_m": 0.00132202357053757,
+				"bone": "Leg_L1_tarsus"
+			},
+			{
+				"after_m": 0.000779612106271088,
+				"before_m": 0.0013661376433447,
+				"bone": "Leg_R1_tarsus"
+			},
+			{
+				"after_m": 0.000907601555809379,
+				"before_m": 0.00133134820498526,
+				"bone": "Leg_L2_tarsus"
+			},
+			{
+				"after_m": 0.000921386759728193,
+				"before_m": 0.00136675557587296,
+				"bone": "Leg_R2_tarsus"
+			},
+			{
+				"after_m": 0.000866939313709736,
+				"before_m": 0.00133688165806234,
+				"bone": "Leg_L3_tarsus"
+			},
+			{
+				"after_m": 0.000876121048349887,
+				"before_m": 0.00136613671202213,
+				"bone": "Leg_R3_tarsus"
+			}
+		]
+	},
+	"display": "macOS",
+	"environment_bounds": {
+		"position": [
+			-28.0,
+			-5.5,
+			-37.0
+		],
+		"size": [
+			62.0,
+			7.59999990463257,
+			53.0
+		]
+	},
+	"environment_path": "res://models/environment/meadow_base_v003.glb",
+	"environment_variant": "new",
+	"errors": [],
+	"experience_checks": {
+
+	},
+	"extended_settings": {
+		"grass_lod": true,
+		"quality": "standard",
+		"species": "mixed",
+		"tree_count": 3,
+		"wing_pattern": true
+	},
+	"falling_checks": {
+		"source_configured": true
+	},
+	"falling_leaves": {
+		"active": 0,
+		"clock": 3.69999999999999,
+		"enabled": true,
+		"first_delay_seconds": 4.8,
+		"interval_seconds": [
+			6,
+			10
+		],
+		"landed": 0,
+		"last_contact": "",
+		"max_leaves": 8,
+		"persisted": false,
+		"removed": 0,
+		"rest_seconds": 6,
+		"seed": 2090515975,
+		"source_points": 1804,
+		"spawned": 0,
+		"tree_scale": 1.0,
+		"triangles_per_leaf": 4,
+		"visible": true
+	},
+	"frame_ms_mean": 0.0,
+	"frame_ms_p95": 0.0,
+	"grass_checks": {
+
+	},
+	"grass_comparisons": [],
+	"grass_enabled": true,
+	"grass_mode": "mixed",
+	"grass_stats": {
+		"boundary_instances": 238,
+		"boundary_short_instances": 168,
+		"chunk_size_m": 2.0,
+		"chunks": 95,
+		"density": 32.0,
+		"distance_lod": {
+			"camera": "(3.0, 8.0, 13.0)",
+			"enabled": true,
+			"far_fraction": 0.35,
+			"far_m": 28.0,
+			"near_m": 10.0,
+			"submitted_instances": 1892,
+			"submitted_triangles": 22578
+		},
+		"enabled": true,
+		"instances": 2055,
+		"layout_chunks": 35,
+		"paused": true,
+		"placement_notes": "道の土幅.47mに根の余裕.70m、切株ellipse(.63,.60)、幹radius1.70mを除外。境界と区画端の密度を滑らかに下げ、境界は短草を優先。",
+		"position_checksum": 253.435992663317,
+		"seed": 28,
+		"source_range_x": [
+			-6.0,
+			5.0
+		],
+		"source_range_y": [
+			-5.0,
+			7.0
+		],
+		"species_mode": "mixed",
+		"triangles": 24495,
+		"type_counts": {
+			"clump": 111,
+			"short": 1055,
+			"tall": 889
+		},
+		"type_heights": {
+			"clump": [
+				0.12,
+				0.2
+			],
+			"short": [
+				0.07,
+				0.13
+			],
+			"tall": [
+				0.22,
+				0.32
+			]
+		},
+		"type_triangle_totals": {
+			"clump": 1665,
+			"short": 9495,
+			"tall": 13335
+		},
+		"type_triangles": {
+			"clump": 15,
+			"short": 9,
+			"tall": 15
+		},
+		"version": "v007",
+		"wind_strength": 0.5,
+		"wind_time": 3.701835
+	},
+	"grass_v006": {
+		"chunk_size_m": 2.0,
+		"chunks": 35,
+		"density": 22.0,
+		"enabled": false,
+		"instances": 2410,
+		"paused": true,
+		"position_checksum": 417.497961694128,
+		"seed": 28,
+		"source_range_x": [
+			-6.0,
+			5.0
+		],
+		"source_range_y": [
+			-5.0,
+			7.0
+		],
+		"triangles": 36150,
+		"wind_strength": 0.5,
+		"wind_time": 3.701835
+	},
+	"grass_v007": {
+		"boundary_instances": 238,
+		"boundary_short_instances": 168,
+		"chunk_size_m": 2.0,
+		"chunks": 95,
+		"density": 32.0,
+		"distance_lod": {
+			"camera": "(3.0, 8.0, 13.0)",
+			"enabled": true,
+			"far_fraction": 0.35,
+			"far_m": 28.0,
+			"near_m": 10.0,
+			"submitted_instances": 1892,
+			"submitted_triangles": 22578
+		},
+		"enabled": true,
+		"instances": 2055,
+		"layout_chunks": 35,
+		"paused": true,
+		"placement_notes": "道の土幅.47mに根の余裕.70m、切株ellipse(.63,.60)、幹radius1.70mを除外。境界と区画端の密度を滑らかに下げ、境界は短草を優先。",
+		"position_checksum": 253.435992663317,
+		"seed": 28,
+		"source_range_x": [
+			-6.0,
+			5.0
+		],
+		"source_range_y": [
+			-5.0,
+			7.0
+		],
+		"species_mode": "mixed",
+		"triangles": 24495,
+		"type_counts": {
+			"clump": 111,
+			"short": 1055,
+			"tall": 889
+		},
+		"type_heights": {
+			"clump": [
+				0.12,
+				0.2
+			],
+			"short": [
+				0.07,
+				0.13
+			],
+			"tall": [
+				0.22,
+				0.32
+			]
+		},
+		"type_triangle_totals": {
+			"clump": 1665,
+			"short": 9495,
+			"tall": 13335
+		},
+		"type_triangles": {
+			"clump": 15,
+			"short": 9,
+			"tall": 15
+		},
+		"version": "v007",
+		"wind_strength": 0.5,
+		"wind_time": 3.701835
+	},
+	"ground": {
+		"geometry_changed": true,
+		"grass_root_clearance_m": 0.7,
+		"mode": "new",
+		"path_transition_m": [
+			0.42,
+			1.02
+		],
+		"persisted": false,
+		"private_material": true,
+		"river_comparison": true,
+		"targets": 2,
+		"texture_path": "res://models/environment/meadow_ground_color_v004.png",
+		"texture_pixels": [
+			2048,
+			2048
+		]
+	},
+	"ground_checks": {
+
+	},
+	"ground_comparisons": [],
+	"gust_checks": {
+		"tree_adapter_configured": true
+	},
+	"input_checks": {
+		"closeup_key": {
+			"actual": "closeup",
+			"expected": "closeup",
+			"passed": true
+		},
+		"dead_does_not_loop": {
+			"actual": 0,
+			"expected": 0,
+			"passed": true
+		},
+		"dead_key": {
+			"actual": 6,
+			"expected": 6,
+			"passed": true
+		},
+		"distinct_identical_pan_events": {
+			"actual": 10.0000009536743,
+			"expected": 10.0,
+			"passed": true
+		},
+		"drag_20_points_across_panel": {
+			"actual": 10.0,
+			"expected": 10.0,
+			"passed": true
+		},
+		"drag_released_over_panel": {
+			"actual": false,
+			"expected": false,
+			"passed": true
+		},
+		"drag_started_outside_panel": {
+			"actual": true,
+			"expected": true,
+			"passed": true
+		},
+		"idle_key": {
+			"actual": 0,
+			"expected": 0,
+			"passed": true
+		},
+		"overview_key": {
+			"actual": "overview",
+			"expected": "overview",
+			"passed": true
+		},
+		"pan_over_panel_ignored": {
+			"actual": 0.0,
+			"expected": 0.0,
+			"passed": true
+		},
+		"pinch_zoom": {
+			"actual": 0.171454176306725,
+			"expected": 0.171454176306725,
+			"passed": true
+		},
+		"two_finger_pan": {
+			"actual": 5.00000047683716,
+			"expected": 5.0,
+			"passed": true
+		},
+		"wheel_zoom": {
+			"actual": 0.342908352613449,
+			"expected": 0.342908352613449,
+			"passed": true
+		}
+	},
+	"journal_entries": 0,
+	"keepsake": {
+		"prompted": false,
+		"selected": false
+	},
+	"leaf_checks": {
+		"leaf_detail_configured": true,
+		"leaf_transform_matches": true
+	},
+	"leaf_comparisons": [],
+	"leaf_detail": {
+		"distance_m": 19.7063217163086,
+		"enter_simple_m": 35.0,
+		"leaf_triangles": 165888,
+		"level": "near",
+		"mode": "auto",
+		"near_triangles": 165888,
+		"return_near_m": 30.0,
+		"simple_triangles": 82944,
+		"switches": 6
+	},
+	"light_checks": {
+		"environment_is_private": true
+	},
+	"lighting": {
+		"ambient_color": [
+			0.850000023841858,
+			0.910000026226044,
+			1.0,
+			1.0
+		],
+		"ambient_energy": 0.649999976158142,
+		"background_color": [
+			0.689999997615814,
+			0.800000011920929,
+			0.879999995231628,
+			1.0
+		],
+		"persisted": false,
+		"photos": {
+
+		},
+		"preset": "noon",
+		"shadow_bias": 0.0500000007450581,
+		"shadow_normal_bias": 1.0,
+		"sun_color": [
+			1.0,
+			0.910000026226044,
+			0.759999990463257,
+			1.0
+		],
+		"sun_energy": 1.70000004768372,
+		"sun_rotation_degrees": [
+			-48.0,
+			-30.0,
+			0.0
+		]
+	},
+	"manifest_path": "res://models/environment/meadow_manifest_v003.json",
+	"measurement_note": "同一実行内の経過時間。シェーダー準備後に採取。目標fpsの合否判定ではない。",
+	"model_path": "res://models/aburazemi.glb",
+	"motion": {
+		"action": "Idle",
+		"active": false,
+		"duration": 0.0,
+		"elapsed": 0.0,
+		"mode": "idle",
+		"perch": "ground",
+		"position": [
+			-0.00106370483990759,
+			0.00895749777555466,
+			0.80075603723526
+		]
+	},
+	"motion_checks": {
+
+	},
+	"node_count": 1159,
+	"paused": true,
+	"perch_setup": {
+		"camera_constraint": "地面関数の高さ制限と、直前の視点から半径2cm球をsweep。注視点からは射線を出さない。初期の表面重なりを検出した場合は脱出を妨げないためsweepを省く",
+		"camera_initial_overlap_skips": 0,
+		"camera_radius_m": 0.02,
+		"collision_count": 3,
+		"collision_meshes": [
+			"/root/Observation/EnvironmentInstance/MeadowGround",
+			"/root/Observation/EnvironmentInstance/Cicada perch _ small old stump_mesh",
+			"/root/Observation/TreeGame/TreeWoodGame"
+		],
+		"errors": [],
+		"foot_distance_m": 0.0162890031933784,
+		"hits": {
+			"ground": {
+				"mesh": "MeadowGround",
+				"normal": [
+					-0.0615249350667,
+					0.997147262096405,
+					0.0437272451817989
+				],
+				"point": [
+					0.0,
+					-0.00828218460083008,
+					0.800000011920929
+				]
+			},
+			"trunk": {
+				"mesh": "TreeWoodGame",
+				"normal": [
+					-0.327138453722,
+					0.0593972690403461,
+					0.943107843399048
+				],
+				"point": [
+					-3.0,
+					1.29999995231628,
+					-2.89606261253357
+				]
+			}
+		},
+		"perch_names": [
+			"stump",
+			"ground",
+			"trunk"
+		]
+	},
+	"photo_directory": "/Users/mizumori/Library/Application Support/Godot/app_userdata/蝉Final ビューア/screenshots",
+	"preferences_path": "/tmp/semifinal-river-native-refined.cfg",
+	"quality": "standard",
+	"quality_benchmarks": [],
+	"renderer": "mobile",
+	"river": {
+		"asset": "res://models/environment/river/river_landscape_v001.glb",
+		"checks": {
+			"pause_freezes_water": true
+		},
+		"enabled": true,
+		"flow_enabled": true,
+		"flow_speed": 0.22,
+		"flow_time": 3.28885566666667
+	},
+	"sample_count": 0,
+	"scene": "res://observation/river_observation.tscn",
+	"session_checks": {
+
+	},
+	"settings": {
+		"details_open": true,
+		"grass_enabled": true,
+		"tree_enabled": true,
+		"tree_mode": "game",
+		"wind_strength": 0.5
+	},
+	"shadow_checks": {
+		"shadow_configured": true
+	},
+	"shadow_detail": {
+		"directional_shadow_max_distance": 65.0,
+		"directional_shadow_mode": 2,
+		"directional_shadow_split_1": 0.100000001490116,
+		"directional_shadow_split_2": 0.200000002980232,
+		"directional_shadow_split_3": 0.5,
+		"distance_m": 18.1383571624756,
+		"first_split_m": 6.50000009685755,
+		"mode": "tuned",
+		"persisted": false,
+		"shadow_bias": 0.0500000007450581,
+		"shadow_normal_bias": 1.0
+	},
+	"shadow_photos": {
+
+	},
+	"stage": "river_prototype_v001",
+	"tools_checks": {
+
+	},
+	"tree_count": 3,
+	"tree_enabled": true,
+	"tree_game_bounds": {
+		"position": [
+			-12.6973133087158,
+			-0.415147125720978,
+			-12.9838609695435
+		],
+		"size": [
+			19.7218818664551,
+			17.4872608184814,
+			18.1145877838135
+		]
+	},
+	"tree_mode": "game",
+	"tree_reference_bounds": {
+		"position": [
+			-12.7432813644409,
+			-0.415147125720978,
+			-12.9838609695435
+		],
+		"size": [
+			19.7982521057129,
+			17.5036754608154,
+			18.1145877838135
+		]
+	},
+	"tree_wind": {
+		"clock_source": "active_grass",
+		"enabled": true,
+		"max_displacement_m": 0.0145,
+		"strength_source": "wind_gust",
+		"targets": 2,
+		"wind_direction": [
+			0.920000016689301,
+			0.389999985694885
+		],
+		"wind_strength": 0.5,
+		"wind_time": 3.701835
+	},
+	"trees": [
+		{
+			"active": true,
+			"bark": {
+				"collision_changed": false,
+				"distance_threshold_m": [
+					3.5,
+					4.5
+				],
+				"flakes_triangles": 11262,
+				"flakes_visible": false,
+				"mode": "new",
+				"near_patch": false,
+				"patch_world": "(-3.0, 1.3, -2.896063)",
+				"persisted": false,
+				"projection": "world_triplanar_0.4x0.8m",
+				"relief": true
+			},
+			"collider_enabled": true,
+			"configured": true,
+			"definition_id": "kusunoki_v001",
+			"errors": [],
+			"falling": {
+				"active": 0,
+				"clock": 3.69999999999999,
+				"enabled": true,
+				"first_delay_seconds": 4.8,
+				"interval_seconds": [
+					6,
+					10
+				],
+				"landed": 0,
+				"last_contact": "",
+				"max_leaves": 8,
+				"persisted": false,
+				"removed": 0,
+				"rest_seconds": 6,
+				"seed": 2090515975,
+				"source_points": 1804,
+				"spawned": 0,
+				"tree_scale": 1.0,
+				"triangles_per_leaf": 4,
+				"visible": true
+			},
+			"instance_id": "main",
+			"leaf_detail": {
+				"distance_m": 19.7063217163086,
+				"enter_simple_m": 35.0,
+				"leaf_triangles": 165888,
+				"level": "near",
+				"mode": "auto",
+				"near_triangles": 165888,
+				"return_near_m": 30.0,
+				"simple_triangles": 82944,
+				"switches": 6
+			},
+			"parts": {
+				"branches": true,
+				"flakes": true,
+				"leaves": true,
+				"trunk": true
+			},
+			"perch_available": true,
+			"position": [
+				-3.0,
+				0.0414125062525272,
+				-4.0
+			],
+			"scale": [
+				1.0,
+				1.0,
+				1.0
+			],
+			"wind": {
+				"clock_source": "active_grass",
+				"enabled": true,
+				"max_displacement_m": 0.0145,
+				"strength_source": "wind_gust",
+				"targets": 2,
+				"wind_direction": [
+					0.920000016689301,
+					0.389999985694885
+				],
+				"wind_strength": 0.5,
+				"wind_time": 3.701835
+			}
+		},
+		{
+			"active": true,
+			"bark": {
+				"collision_changed": false,
+				"distance_threshold_m": [
+					3.5,
+					4.5
+				],
+				"flakes_triangles": 11262,
+				"flakes_visible": false,
+				"mode": "new",
+				"near_patch": false,
+				"patch_world": "(-12.3627, 0.841693, -11.41956)",
+				"persisted": false,
+				"projection": "world_triplanar_0.4x0.8m",
+				"relief": true
+			},
+			"collider_enabled": true,
+			"configured": true,
+			"definition_id": "kusunoki_v001",
+			"errors": [],
+			"falling": {
+				"active": 1,
+				"clock": 3.69999999999999,
+				"enabled": true,
+				"first_delay_seconds": 3.0,
+				"interval_seconds": [
+					6,
+					10
+				],
+				"landed": 0,
+				"last_contact": "",
+				"max_leaves": 8,
+				"persisted": false,
+				"removed": 0,
+				"rest_seconds": 6,
+				"seed": 2090880037,
+				"source_points": 1804,
+				"spawned": 1,
+				"tree_scale": 0.620000004768372,
+				"triangles_per_leaf": 4,
+				"visible": true
+			},
+			"instance_id": "west",
+			"leaf_detail": {
+				"distance_m": 30.216251373291,
+				"enter_simple_m": 35.0,
+				"leaf_triangles": 82944,
+				"level": "simple",
+				"mode": "auto",
+				"near_triangles": 165888,
+				"return_near_m": 30.0,
+				"simple_triangles": 82944,
+				"switches": 5
+			},
+			"parts": {
+				"branches": true,
+				"flakes": true,
+				"leaves": true,
+				"trunk": true
+			},
+			"perch_available": true,
+			"position": [
+				-12.0,
+				0.0613689422607422,
+				-12.0
+			],
+			"scale": [
+				0.620000004768372,
+				0.620000004768372,
+				0.620000004768372
+			],
+			"wind": {
+				"clock_source": "active_grass",
+				"enabled": true,
+				"max_displacement_m": 0.0145,
+				"strength_source": "wind_gust",
+				"targets": 2,
+				"wind_direction": [
+					0.920000016689301,
+					0.389999985694885
+				],
+				"wind_strength": 0.5,
+				"wind_time": 3.701835
+			}
+		},
+		{
+			"active": true,
+			"bark": {
+				"collision_changed": false,
+				"distance_threshold_m": [
+					3.5,
+					4.5
+				],
+				"flakes_triangles": 11262,
+				"flakes_visible": false,
+				"mode": "new",
+				"near_patch": false,
+				"patch_world": "(9.518206, 0.994158, -8.312318)",
+				"persisted": false,
+				"projection": "world_triplanar_0.4x0.8m",
+				"relief": true
+			},
+			"collider_enabled": true,
+			"configured": true,
+			"definition_id": "kusunoki_v001",
+			"errors": [],
+			"falling": {
+				"active": 0,
+				"clock": 3.69999999999999,
+				"enabled": true,
+				"first_delay_seconds": 5.2,
+				"interval_seconds": [
+					6,
+					10
+				],
+				"landed": 0,
+				"last_contact": "",
+				"max_leaves": 8,
+				"persisted": false,
+				"removed": 0,
+				"rest_seconds": 6,
+				"seed": 2090228815,
+				"source_points": 1804,
+				"spawned": 0,
+				"tree_scale": 0.779999971389771,
+				"triangles_per_leaf": 4,
+				"visible": true
+			},
+			"instance_id": "east",
+			"leaf_detail": {
+				"distance_m": 24.1619701385498,
+				"enter_simple_m": 35.0,
+				"leaf_triangles": 165888,
+				"level": "near",
+				"mode": "auto",
+				"near_triangles": 165888,
+				"return_near_m": 30.0,
+				"simple_triangles": 82944,
+				"switches": 6
+			},
+			"parts": {
+				"branches": true,
+				"flakes": true,
+				"leaves": true,
+				"trunk": true
+			},
+			"perch_available": true,
+			"position": [
+				9.0,
+				0.0124597549438477,
+				-9.0
+			],
+			"scale": [
+				0.779999971389771,
+				0.779999971389771,
+				0.779999971389771
+			],
+			"wind": {
+				"clock_source": "active_grass",
+				"enabled": true,
+				"max_displacement_m": 0.0145,
+				"strength_source": "wind_gust",
+				"targets": 2,
+				"wind_direction": [
+					0.920000016689301,
+					0.389999985694885
+				],
+				"wind_strength": 0.5,
+				"wind_time": 3.701835
+			}
+		}
+	],
+	"trees_checks": {
+		"configured": true
+	},
+	"viewport_pixels": [
+		1440.0,
+		900.0
+	],
+	"vsync_mode": 1,
+	"warnings": [],
+	"watch": {
+		"elapsed": 0.0,
+		"events": 0,
+		"running": false
+	},
+	"wind_benchmarks": [],
+	"wind_checks": {
+		"wind_configured": true,
+		"wind_transforms_match": true
+	},
+	"wind_gust": {
+		"audio": "未導入",
+		"base_strength": 0.5,
+		"clock_source": "active_grass",
+		"duration_seconds": 7.0,
+		"effective_strength": 0.5,
+		"enabled": true,
+		"factor": 1.0,
+		"period_seconds": 24.0,
+		"persisted": false,
+		"transition_seconds": 1.5,
+		"wind_time": 3.701835
+	},
+	"window_position_pixels": [
+		6414,
+		212
+	],
+	"window_screen": 1,
+	"wing_pattern": {
+		"enabled": true,
+		"source": "authored procedural shader; no reference photos",
+		"surfaces": 6
+	},
+	"wood_checks": {
+
+	},
+	"wood_comparisons": [],
+	"wood_parts": {
+		"legacy": {
+			"bark_material_count": 0,
+			"bark_relief_available": false,
+			"bark_relief_enabled": true,
+			"enabled_mesh_count": 3,
+			"enabled_triangles": 250899,
+			"groups": {
+				"branches": {
+					"enabled": true,
+					"meshes": 1,
+					"name": "細枝・葉柄",
+					"nodes": [
+						"TreeBranchesGame"
+					],
+					"triangles": 29160
+				},
+				"flakes": {
+					"enabled": true,
+					"meshes": 0,
+					"name": "樹皮片（原型のみ）",
+					"nodes": [],
+					"triangles": 0
+				},
+				"leaves": {
+					"enabled": true,
+					"meshes": 1,
+					"name": "葉",
+					"nodes": [
+						"TreeLeavesGame"
+					],
+					"triangles": 165888
+				},
+				"trunk": {
+					"enabled": true,
+					"meshes": 1,
+					"name": "幹・太枝",
+					"nodes": [
+						"TreeWoodGame"
+					],
+					"triangles": 55851
+				}
+			},
+			"mesh_count": 3,
+			"triangles": 250899,
+			"ungrouped_nodes": [],
+			"visibility_note": "部位のローカル表示状態。親の木全体の表示や、カメラによる描画範囲は含まない"
+		},
+		"new": {
+			"bark_material_count": 1,
+			"bark_relief_available": true,
+			"bark_relief_enabled": true,
+			"enabled_mesh_count": 3,
+			"enabled_triangles": 250899,
+			"groups": {
+				"branches": {
+					"enabled": true,
+					"meshes": 1,
+					"name": "細枝・葉柄",
+					"nodes": [
+						"TreeBranchesGame"
+					],
+					"triangles": 29160
+				},
+				"flakes": {
+					"enabled": false,
+					"meshes": 1,
+					"name": "接写の樹皮片",
+					"nodes": [
+						"BarkFlakesCloseup"
+					],
+					"triangles": 11262
+				},
+				"leaves": {
+					"enabled": true,
+					"meshes": 1,
+					"name": "葉",
+					"nodes": [
+						"TreeLeavesGame"
+					],
+					"triangles": 165888
+				},
+				"trunk": {
+					"enabled": true,
+					"meshes": 1,
+					"name": "幹・太枝",
+					"nodes": [
+						"TreeWoodGame"
+					],
+					"triangles": 55851
+				}
+			},
+			"mesh_count": 4,
+			"triangles": 262161,
+			"ungrouped_nodes": [],
+			"visibility_note": "基本3部位の選択状態と、距離により表示される接写の樹皮片を含む。親の木の非表示は別管理。"
+		},
+		"reference": {
+			"bark_material_count": 0,
+			"bark_relief_available": false,
+			"bark_relief_enabled": true,
+			"enabled_mesh_count": 5,
+			"enabled_triangles": 838152,
+			"groups": {
+				"branches": {
+					"enabled": true,
+					"meshes": 2,
+					"name": "細枝・葉柄",
+					"nodes": [
+						"Kusunoki _ secondary branches and twigs",
+						"Kusunoki _ fine connected leaf sprays"
+					],
+					"triangles": 200232
+				},
+				"flakes": {
+					"enabled": true,
+					"meshes": 1,
+					"name": "樹皮片（原型のみ）",
+					"nodes": [
+						"Kusunoki _ shallow physical bark flakes"
+					],
+					"triangles": 38700
+				},
+				"leaves": {
+					"enabled": true,
+					"meshes": 1,
+					"name": "葉",
+					"nodes": [
+						"Kusunoki _ individual folded leaves"
+					],
+					"triangles": 497664
+				},
+				"trunk": {
+					"enabled": true,
+					"meshes": 1,
+					"name": "幹・太枝",
+					"nodes": [
+						"Kusunoki _ fused trunk, buttresses and main limbs"
+					],
+					"triangles": 101556
+				}
+			},
+			"mesh_count": 5,
+			"triangles": 838152,
+			"ungrouped_nodes": [],
+			"visibility_note": "部位のローカル表示状態。親の木全体の表示や、カメラによる描画範囲は含まない"
+		}
+	},
+	"wood_photos": {
+
+	}
+}
