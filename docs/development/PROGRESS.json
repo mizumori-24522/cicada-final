@@ -133,7 +133,7 @@
     }
   ],
   "stage16_status": "実装・検証済み。第17〜21段階とまとめてmainへ統合。",
-  "milestone_implementation_commit": "a32f2adb33cfd2b9e6f86cf4deb4fff824e6439a",
+  "milestone_implementation_commit": "27d4ab880bb85f3be5ea0d64d0292fafd7a9687a",
   "experiments": [
     {
       "id": "101",
