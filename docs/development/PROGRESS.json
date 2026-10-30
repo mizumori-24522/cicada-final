@@ -85,7 +85,7 @@
   ],
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
   "details": "OBSERVATION_STAGE21.md",
-  "next": "観察v021の感想をもとに時間配分や演出を調整。音は主役候補を試聴・選定し、別途観察画面へ接続して実音確認。新樹種は相談待ち。",
+  "next": "観察v021の感想をもとに時間配分や演出を調整。音の導入は一旦保留し、持ち主の再開依頼後にdocs/audio/README.mdから続ける。新樹種は相談待ち。",
   "verification": {
     "experience_checks": 55,
     "tree_regression_checks": 105,
@@ -121,7 +121,7 @@
     "079": "v020以降に保存した最新200件の写真/メモを一覧表示。以前の写真の自動取込は未対応。",
     "088": "v018で草密度・影距離の3プリセットを1本/3本で実測。距離別の草の間引きや画質の永続保存は未対応。"
   },
-  "audio_status": "2026-10-30：依頼を受けCodexがClaude Codeへ直接候補調査を依頼。5候補と利用条件を照合、未採用の再生部品を44項目検証。取得・試聴・観察画面への接続はまだ。docs/audio/README.md参照。",
+  "audio_status": "2026-10-30：持ち主の依頼で一旦保留。候補調査と再生部品（44項目確認）は保存済み。取得・試聴・採用と観察画面への接続は未実施。再開依頼まで音の取得・加工・組み込みは進めない。再開手順・素材配置パス・Claude/Codexの分担はdocs/audio/README.md。",
   "additional_features": [
     {
       "id": "falling_leaves",
@@ -151,6 +151,9 @@
     "existing_observation_regression_checks": 55,
     "sources_adopted": 0,
     "native_audio_tested": false,
-    "claude_session_id": "cefe7034-3efb-4787-a8ff-063530bf4f28"
+    "claude_session_id": "cefe7034-3efb-4787-a8ff-063530bf4f28",
+    "resume_status": "deferred_by_owner",
+    "raw_download_directory": "/Users/mizumori/SemiFinal/audio_sources/downloads/",
+    "own_recording_directory": "/Users/mizumori/SemiFinal/audio_sources/recordings/"
   }
 }

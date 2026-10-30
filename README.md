@@ -2,7 +2,7 @@
 
 **最新は観察 v021です。** Finderで `godot/observation/3分の見守りを開く.command` をダブルクリック。
 詳細欄を観察／木と風／記録／点検に整理。3分の見守り、画質3段階、足先の限定補正、写真と観察メモを使えます。
-[最初の案内](docs/development/START_HERE.md)、[第17〜21段階の変更と検証](docs/development/OBSERVATION_STAGE21.md)、[現在の状況](HANDOFF.md)。音はClaude Codeとの直接連携で[候補調査と再生部品の準備](docs/audio/README.md)まで進行。素材の試聴・採用と観察画面への接続はこれからです。
+[最初の案内](docs/development/START_HERE.md)、[第17〜21段階の変更と検証](docs/development/OBSERVATION_STAGE21.md)、[現在の状況](HANDOFF.md)。音はClaude Codeとの直接連携で候補調査と再生部品の準備まで進め、一旦保留。[再開メモ・素材配置パス・ClaudeとCodexの分担](docs/audio/README.md)を保存しました。
 
 
 蝉（アブラゼミ）の最期を描く PC ゲームの制作リポジトリ。タイトルは「セミファイナル」＝仰向けで死んだふりをして、近づくと暴れる蝉との掛け言葉。
