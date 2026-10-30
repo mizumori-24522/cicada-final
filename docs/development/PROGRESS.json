@@ -1,7 +1,7 @@
 {
   "date": "2026-10-30",
   "milestone": "観察 v016（木の部品化・複数配置の土台）",
-  "status": "verified_review_ready",
+  "status": "verified_unmerged",
   "completed": [
     "003",
     "004",
@@ -79,7 +79,7 @@
   ],
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
   "details": "OBSERVATION_STAGE16.md",
-  "next": "Claudeレビュー後、樹種・配置の美術方針を相談。音素材は保留。",
+  "next": "操作画面の整理・複数木の負荷確認など次のまとまりを相談。段階ごとの別担当への受け渡しは前提にしない。音素材は保留。",
   "verification": {
     "tree_instances_checks": 105,
     "input_checks": 13,
@@ -117,6 +117,6 @@
       "implementation_commit": "96ed6e0e521483d2aee370558823a1a5ac9c78d0"
     }
   ],
-  "stage16_status": "実装・検証済み。codex/observation-stage16でClaudeレビュー待ち。",
+  "stage16_status": "実装・検証済み。codex/observation-stage16に保存、main未統合。",
   "milestone_implementation_commit": "a32f2adb33cfd2b9e6f86cf4deb4fff824e6439a"
 }
