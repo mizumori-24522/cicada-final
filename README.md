@@ -2,9 +2,9 @@
 
 **レビュー用の最新：観察v016**（`codex/observation-stage16`、main未統合）。`godot/observation/木々の配置を観察する.command` で木を選び、幹・枝葉・落葉を確認できます。[第16段階の変更点と追加手順](docs/development/OBSERVATION_STAGE16.md)。以下のv015はmain側の保存済み版です。
 
-**最新は観察 v015です。** Finderで `godot/observation/風のゆらぎを観察する.command` をダブルクリック。
-Gで草・Lで枝葉へ寄り、詳細欄の「ひと吹き試す」で風の強まりを確認。落ち葉にも同じ風が届き、Spaceで一緒に停止・再開します。
-[最初の案内](docs/development/START_HERE.md)、[第15段階のGIFと検証](docs/development/OBSERVATION_STAGE15.md)、[引き継ぎ](HANDOFF.md)。音素材と第16段階の木の複数配置は相談待ちです。
+**最新は観察 v021です。** Finderで `godot/observation/3分の見守りを開く.command` をダブルクリック。
+詳細欄を観察／木と風／記録／点検に整理。3分の見守り、画質3段階、足先の限定補正、写真と観察メモを使えます。
+[最初の案内](docs/development/START_HERE.md)、[第17〜21段階の変更と検証](docs/development/OBSERVATION_STAGE21.md)、[現在の状況](HANDOFF.md)。音素材は相談待ちです。
 
 
 蝉（アブラゼミ）の最期を描く PC ゲームの制作リポジトリ。タイトルは「セミファイナル」＝仰向けで死んだふりをして、近づくと暴れる蝉との掛け言葉。

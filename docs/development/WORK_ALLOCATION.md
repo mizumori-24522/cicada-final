@@ -1,5 +1,7 @@
 # 作業担当と引き継ぎ
 
+2026-10-30：Codexが専用ブランチ `codex/observation-stages17-21` で第17〜21段階を続けて実装・検証。操作整理、画質、待機/足先、記録、3分の見守り。第16段階を含めてmainへ統合。別担当への受け渡しはせず、通常の進捗記録へまとめる。音素材は保留。
+
 2026-10-30：段階ごとに別担当へ渡す運用を取りやめ、必要な区切りでまとめて引き継ぐ。専用の依頼原稿2件は削除。以下の過去の受け渡し予定は当時の記録で、現在の必須手順ではない。
 
 2026-10-30：第16段階の実装・検証を完了。`codex/observation-stage16` に保存し、実装・検証済みの区切り。main未統合。新規trees/・v016シーン・配置表・テストのみで旧コードと資産を保持。音は保留。[変更点・検証・残り](OBSERVATION_STAGE16.md)。以下は各段階当時の記録。
@@ -18,13 +20,13 @@
 
 2026-10-29：Codexは第8段階を実装・検証して保存。ブランチ `codex/observation-stage8` からmainへ統合。木の部位別計測、幹の接写材質、切り株断面、新しい観察v008を追加した。
 
-第1〜15段階はmainへ統合した区切りを次の担当へ渡す。音源と本編の案は相談し、同PCでの実装は担当を交代する。環境と観察コードを同時編集しない。
+第1〜21段階をmainへまとめ、継続して作業する。必要な区切りで現在の記録を参照する。音源と本編の案は相談し、同PCでの実装は担当を交代する。環境と観察コードを同時編集しない。
 
 ## 正とする場所
 
 - リポジトリ：`/Users/mizumori/cicada-final`、GitHubの `mizumori-24522/cicada-final` のmain。
-- 最新の起動口：`godot/observation/風のゆらぎを観察する.command`。
-- [最初の案内](START_HERE.md)／[現在の進捗](PROGRESS.json)／[第15段階のGIF](OBSERVATION_STAGE15.md)。
+- 最新の起動口：`godot/observation/3分の見守りを開く.command`。
+- [最初の案内](START_HERE.md)／[現在の進捗](PROGRESS.json)／[第17〜21段階の画像と検証](OBSERVATION_STAGE21.md)。
 - 別フォルダの `cicada-final-worktrees/observation-stageN` は制作ブランチの作業用コピー。次の作業は最新mainから始める。
 
 ## 今回Codexが変更した範囲
