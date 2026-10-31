@@ -299,3 +299,5 @@ godot/    Godot 4.6 の「蝉ビューア」
 
 > **進捗画面PR #1の確認準備（2026-10-31）**
 > Claudeの雛型は `claude/happy-newton-enz45f`／[PR #1](https://github.com/mizumori-24522/cicada-final/pull/1) に保存済み、まだmain未統合。Codexは `cicada-final-worktrees/progress-hub-review` に確認用コピーを取り込み、120案とPROGRESSの完了・部分完了の一致、変換スクリプトの実行を確認。Macブラウザの操作検証は別途。GitHub Desktopへ本体を登録。持ち主の依頼で元の `docs/試作/` 資料もGit管理へ追加。データ確認はコード全体のレビュー完了を意味しない。
+
+- 2026-10-31：持ち主提供のBranch解説図を `docs/guides/git/セーブ地点から分かれるGitHub Branch.png` に追加。PR/Merge図解と同じ資料フォルダへ保存。
