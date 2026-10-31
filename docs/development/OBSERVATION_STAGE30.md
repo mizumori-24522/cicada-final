@@ -51,6 +51,8 @@ v026と同じ `user://` を使う。このMacでは `/Users/mizumori/Library/App
 - Blender MCPで素材ファイルを開き、カメラからの見本を確認。接続先の未保存シーンは先に `/tmp/semifinal-before-stage27-30-1793407261.blend` へコピーして保持した。[素材見本](checks/stages27_30/blender_details.png)は1920×1200px。
 - 地面・接写・タイトルの画像を目視確認。今回は新しい描画時間の計測と実時間3分の再走行は行っていない。見守りの時計を進めて終了への接続を確認した。
 
+mainへ統合し、普段の作業先でも[取り込み](checks/stages27_30/canonical_import.log)と[構造確認](checks/stages27_30/canonical_validate.log)を実施した。実装保存コミットは `75652c7`。
+
 ## 作り直す場合
 
 素材ファイルは `/Users/mizumori/cicada-final/blender/environment/Meadow_Details_v001.blend`。生成スクリプトは `blender/scripts/build_meadow_details.py`。既存版があると生成を停止するので、改良時は新しい版名へ変更し、元の版を残す。素材の部品数は [manifest](../../godot/models/environment/details/details_manifest_v001.json)。
