@@ -1,0 +1,2281 @@
+// 自動生成ファイル。手で編集しない。
+// 作り直し: python3 docs/progress_hub/build_hub_data.py
+window.HUB_DATA = {
+ "generated_at": "2026-10-31T09:00+00:00",
+ "settings": {
+  "title": "蝉Final 制作の地図",
+  "title_is_provisional": true,
+  "title_candidates": [
+   {
+    "name": "蝉Final 制作の地図",
+    "note": "現在地と、次に選ぶ道が分かる（Codexのおすすめ）"
+   },
+   {
+    "name": "蝉Final 制作の入口",
+    "note": "既存の試作名を引き継ぎ、資料もまとめて見る"
+   },
+   {
+    "name": "蝉Final 開発ボード",
+    "note": "優先・作業中・できた、が分かりやすい"
+   },
+   {
+    "name": "蝉Final 制作ノート",
+    "note": "記録と振り返りを大事にする、やわらかい名前"
+   },
+   {
+    "name": "蝉Final 進み具合",
+    "note": "初めて見ても役目が伝わる、率直な名前"
+   }
+  ]
+ },
+ "progress": {
+  "date": "2026-10-31",
+  "milestone": "川辺の観察 v035（川の統合・岸・水深・風と、限定範囲の仮操作）",
+  "status": "verified",
+  "details": "OBSERVATION_STAGE35.md",
+  "next": "仮操作の感触を確認し、歩行アニメ・飛行中のカメラ・操作範囲を育てる候補。音は保留。",
+  "other_items": "未着手または今回の対象外。101以降は採用未定。",
+  "audio_status": "2026-10-30：持ち主の依頼で一旦保留。候補調査と再生部品（44項目確認）は保存済み。取得・試聴・採用と観察画面への接続は未実施。再開依頼まで音の取得・加工・組み込みは進めない。再開手順・素材配置パス・Claude/Codexの分担はdocs/audio/README.md。",
+  "additional_features": [
+   {
+    "id": "falling_leaves",
+    "stage": 14,
+    "status": "verified",
+    "details": "OBSERVATION_STAGE14.md",
+    "scope": "樹冠から少数の装飾用葉を発生。共通風・時計、中心線分の接触、6秒の着地表示、最大8枚、停止再開・R。111の小物セット全体の完了には含めない。",
+    "implementation_commit": "96ed6e0e521483d2aee370558823a1a5ac9c78d0"
+   },
+   {
+    "id": "river_prototype",
+    "version": "v001",
+    "status": "prototype_verified",
+    "adoption": "未決定",
+    "details": "RIVER_PROTOTYPE.md",
+    "scope": "草原右側に幅約1.6〜2.2m・中心水深約25cmの小川を別シーンで追加。4視点、元の草原との切替、停止に連動する水面、川床の当たり判定。第27〜30段階とは別。",
+    "verification": {
+     "river_checks": 31,
+     "existing_journey_checks": 39,
+     "native_input_checks": 13,
+     "native_successful_launches": 2,
+     "native_failed_launches": 0,
+     "screen": 1,
+     "performance_comparison_measured": false,
+     "main_integrated": true,
+     "canonical_import_and_validate": true
+    },
+    "implementation_commit": "10246dd"
+   },
+   {
+    "id": "riverside_v035",
+    "stages": [
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "status": "verified",
+    "details": "OBSERVATION_STAGE35.md",
+    "app": "/Users/mizumori/SemiFinal/builds/macOS/v035-r1/SemiFinal_Observation_v035_r1.app",
+    "river_version": "v002",
+    "direct_control": "limited_prototype",
+    "audio": "deferred"
+   }
+  ],
+  "experiments": [
+   {
+    "id": "101",
+    "stage": 21,
+    "status": "prototype_tested",
+    "adoption": "未決定",
+    "scope": "3分の見守りを実時間で完走。音なし、面白さの判断は持ち主が試してから。"
+   },
+   {
+    "id": "108",
+    "stage": 25,
+    "status": "prototype_tested",
+    "adoption": "未決定",
+    "scope": "v025の1枚選択・再読込に加え、v030のタイトルと終了画面で同じ写真とメモを表示。点数・自動選定なし。"
+   },
+   {
+    "id": "120",
+    "stage": 30,
+    "status": "prototype_tested",
+    "adoption": "未決定",
+    "scope": "木陰のタイトルから観察へ入り、選んだ一枚で静かに区切る比較版。蝉の最期や本編ルールは確定していない。"
+   }
+  ],
+  "game_direction": {
+   "updated": "2026-10-31",
+   "owner_intent": "最終的には蝉を直接操作できるゲームにする。翅と既存の動作を活かしたい。",
+   "direct_control_status": "limited_prototype_verified",
+   "undecided": [
+    "操作キー・速度の本採用",
+    "歩行専用アニメ",
+    "幹を登る動き",
+    "本編の目的と結末"
+   ],
+   "next_candidate": "仮操作を触って感触を確認。歩行アニメ・飛行中カメラ・操作範囲の改善。"
+  },
+  "verification": {
+   "pilot_checks": 40,
+   "riverside_checks": 60,
+   "presentation_regression_checks": 58,
+   "camera_pan_regression_checks": 21,
+   "native_input_checks": 17,
+   "native_flow_checks": 7,
+   "manual_checks": 9,
+   "screen": 1,
+   "bones": 33,
+   "actions": 7,
+   "native_minimization_full_cycle_verified": false,
+   "runtime_errors": []
+  },
+  "main_integrated": true
+ },
+ "progress_details_file": "../development/OBSERVATION_STAGE35.md",
+ "sections": [
+  {
+   "key": "A",
+   "name": "制作物をゲームへ渡す基盤",
+   "from": "001",
+   "to": "010"
+  },
+  {
+   "key": "B",
+   "name": "木・草・地面のゲーム用素材",
+   "from": "011",
+   "to": "020"
+  },
+  {
+   "key": "C",
+   "name": "Godotに「蝉のいる一角」を作る",
+   "from": "021",
+   "to": "030"
+  },
+  {
+   "key": "D",
+   "name": "小さな蝉を見失わないカメラ",
+   "from": "031",
+   "to": "040"
+  },
+  {
+   "key": "E",
+   "name": "蝉の動作を環境につなげる",
+   "from": "041",
+   "to": "050"
+  },
+  {
+   "key": "F",
+   "name": "鳴き声と風の音",
+   "from": "051",
+   "to": "060"
+  },
+  {
+   "key": "G",
+   "name": "風景の空気と見た目",
+   "from": "061",
+   "to": "070"
+  },
+  {
+   "key": "H",
+   "name": "観察しやすい画面と記録",
+   "from": "071",
+   "to": "080"
+  },
+  {
+   "key": "I",
+   "name": "負荷を測り、調整を楽にする",
+   "from": "081",
+   "to": "090"
+  },
+  {
+   "key": "J",
+   "name": "壊れていないことを確かめ、続けられる形にする",
+   "from": "091",
+   "to": "100"
+  },
+  {
+   "key": "K",
+   "name": "遊び方を見つける実験",
+   "from": "101",
+   "to": "110"
+  },
+  {
+   "key": "L",
+   "name": "背景・造形・表現を育てる選択案",
+   "from": "111",
+   "to": "120"
+  }
+ ],
+ "items": [
+  {
+   "id": "001",
+   "title": "素材の対応表と自動点検を用意する",
+   "done_when": "地面・木・草・蝉・小物の元ファイル、出力先、版、材質、動作を一覧にできる",
+   "section": "A",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE1.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "002",
+   "title": "比較用の基準画像を残す",
+   "done_when": "Blenderの3視点とGodotの既存7動作を、版・撮影条件付きで保存できる。既存撮影処理を使う",
+   "section": "A",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE1.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "003",
+   "title": "制作用とゲーム用の保存先を分ける",
+   "done_when": "原本・軽量版・GLB・確認画像が区別でき、前の版へ戻す手順がある",
+   "section": "A",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE1.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "004",
+   "title": "書き出す対象をまとめる",
+   "done_when": "コレクションで地面・木・小物を選べ、参照画像や練習用カメラを意図せず出力しない",
+   "section": "A",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE1.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "005",
+   "title": "寸法・軸・原点の受け渡しを点検する",
+   "done_when": "1mの目印と蝉・切り株で、向きと縮尺をBlender／Godot間で比較できる。蝉の大きさは勝手に変えない",
+   "section": "A",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE1.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "006",
+   "title": "地面の一部と切り株をGLBへ出す",
+   "done_when": "小さい試験場面を、表裏・位置・大きさの崩れなく読み込める",
+   "section": "A",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE1.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "007",
+   "title": "土の道と樹皮の材質を試験移植する",
+   "done_when": "各1サンプルで色・凹凸・粗さを確認し、画像へ焼くかGodot側で組むかを決められる",
+   "section": "A",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE1.md",
+    "../development/OBSERVATION_STAGE2.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "008",
+   "title": "蝉と草の時間を個別に合わせる",
+   "done_when": "草原内でも蝉の7動作の秒数が元と対応し、草の揺れは意図した速さを保つ。別名blendで確認する",
+   "section": "A",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE1.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "009",
+   "title": "再書き出しを再現できる手順にする",
+   "done_when": "対象名・保存先を指定して出力でき、不足部品や既存リグの重複を変更前に検出する",
+   "section": "A",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE1.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "010",
+   "title": "開発メモと素材READMEを整える",
+   "done_when": "古いv002案内と現在のv003の関係、開くファイル、出力・確認の手順が一致する",
+   "section": "A",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE1.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "011",
+   "title": "大木の負荷を部品ごとに計測する",
+   "done_when": "幹・細枝・葉・樹皮片を切り替え、Godotの同一視点で処理時間の違いを記録できる",
+   "section": "B",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v008で幹・太枝/細枝・葉柄/葉/原型の樹皮片を切替、12条件を同一全景で計測。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE2.md",
+    "../development/OBSERVATION_STAGE6.md",
+    "../development/OBSERVATION_STAGE8.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "012",
+   "title": "幹・太枝の軽量版を作る",
+   "done_when": "二股と曲がった大枝の輪郭を保ち、面数と見た目を原版と並べて比較できる",
+   "section": "B",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE2.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "013",
+   "title": "葉の軽量な表現を比較する",
+   "done_when": "現在の実形状、簡単な葉、葉の集まりを描く板を小範囲で比較し、裏側・影・透けの破綻を確認できる",
+   "section": "B",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE2.md",
+    "../development/OBSERVATION_STAGE10.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "014",
+   "title": "木に近・中・遠の表示を用意する",
+   "done_when": "距離に応じた細かさを選べ、切替時に輪郭が大きく跳ねない。必要な段階数は計測で決める",
+   "section": "B",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "35mで簡略形、30mで従来形へ復帰する2段階。全景・遠景・近景・下から比較して2段階を採用。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE2.md",
+    "../development/OBSERVATION_STAGE10.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "015",
+   "title": "樹皮の細片を接写範囲へ絞る",
+   "done_when": "低い幹の立体感を残し、遠い部分は画像の凹凸表現と比較できる",
+   "section": "B",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v012で幹の足場周辺だけ1,877枚/11,262三角形の薄い樹皮片。3.5mで表示し4.5mで省略。根・枝は三方向投影、元の幹と衝突は保持。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE2.md",
+    "../development/OBSERVATION_STAGE8.md",
+    "../development/OBSERVATION_STAGE10.md",
+    "../development/OBSERVATION_STAGE12.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "016",
+   "title": "ゲーム用の草束を数種類作る",
+   "done_when": "小さな草束を繰り返しても単調になりにくく、根元と揺れる先端が区別できる",
+   "section": "B",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v007で短草・長草・広葉の草株の3形状を実装。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE2.md",
+    "../development/OBSERVATION_STAGE6.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "017",
+   "title": "草の配置を区画ごとに作る",
+   "done_when": "密度・種類・乱数の種を指定でき、小道・切り株・幹の上に意図しない草が生えない",
+   "section": "B",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v007で種類指定・混合、密度とseed、除外範囲、境界の密度減衰を実装。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE2.md",
+    "../development/OBSERVATION_STAGE6.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "018",
+   "title": "地面を移行し、簡単な当たり判定を作る",
+   "done_when": "足元の起伏と見た目が大きく食い違わず、蝉やカメラ用の接地位置を取得できる",
+   "section": "B",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "019",
+   "title": "切り株・小石・花をゲーム素材にする",
+   "done_when": "色・縮尺・接地が揃い、部品の差し替えができる。既存素材をまず再利用する",
+   "section": "B",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE2.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "020",
+   "title": "木と小物を再利用できる部品にする",
+   "done_when": "木1本／切り株1個を配置しても材質や衝突設定が欠けず、元モデル再出力後も設定を保てる",
+   "section": "B",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": "v016で木の定義・配置・個別効果・幹足場を部品化。クスノキ3本と別名パーツ定義で検証。切り株等の小物は未部品化のため部分完了。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE16.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "021",
+   "title": "観察用のシーンを別に作る",
+   "done_when": "既存の動作ビューアを保ち、環境付き試作を独立して起動できる",
+   "section": "C",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE1.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "022",
+   "title": "エディタで配置を見えるようにする",
+   "done_when": "地面・光・カメラ・蝉を実行前に選択して確認できる。必要な部分を現在のmain.gdから切り出す",
+   "section": "C",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE1.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "023",
+   "title": "地面・切り株・蝉を一緒に置く",
+   "done_when": "Aの小さな素材セットを表示でき、蝉の7動作も従来どおり確認できる",
+   "section": "C",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE1.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "024",
+   "title": "大木を1本追加する",
+   "done_when": "幹・葉・根元を全景と見上げで確認でき、距離や影の設定で途中から消えない",
+   "section": "C",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE2.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "025",
+   "title": "草の試験区画を追加する",
+   "done_when": "草なし／ありを同じカメラ条件で比較し、まず小面積で動作を確認できる",
+   "section": "C",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE2.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "026",
+   "title": "蝉の止まり場所を3種類用意する",
+   "done_when": "切り株・幹・地面の目印に位置と向きを設定し、蝉を直接操作せず配置できる",
+   "section": "C",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [
+    "033の注視点を配置位置へ合わせる処理を先に（120案の計画メモ）"
+   ],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "027",
+   "title": "足場の向きと蝉の姿勢を合わせる",
+   "done_when": "幹の側面でも向きが合い、足・腹が大きく浮く／埋まる状態を避けられる",
+   "section": "C",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "028",
+   "title": "配置を調整用の設定にする",
+   "done_when": "木・切り株・蝉の位置をスクリプトの数値を探し回らず変更できる",
+   "section": "C",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE2.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "029",
+   "title": "観察と動作点検を切り替える",
+   "done_when": "景色を見る画面では点検ボタンを隠し、必要時に7動作や状態情報を表示できる",
+   "section": "C",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "030",
+   "title": "環境付き観察試作v001をまとめる",
+   "done_when": "地面・大木・草区画・蝉が一緒に動き、起動方法・画像・計測結果・既知の問題が残る",
+   "section": "C",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE2.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "031",
+   "title": "全景・接写・見上げの視点を作る",
+   "done_when": "Blenderの3視点に対応する位置へ、ボタンまたはキーで移れる",
+   "section": "D",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [
+    "見上げの確認は木を入れてから（024）"
+   ],
+   "records": [
+    "../development/OBSERVATION_STAGE1.md",
+    "../development/OBSERVATION_STAGE2.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "032",
+   "title": "視点を滑らかに切り替える",
+   "done_when": "近景と遠景の移動が急に跳ばず、即時切替にも設定できる",
+   "section": "D",
+   "status": "todo",
+   "status_source": "PROGRESS.json の completed・partial に無い（other_items：未着手または今回の対象外）",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "033",
+   "title": "移動する蝉へ注視点を追従させる",
+   "done_when": "原点以外へ蝉を置いても、体の中心を見失わず追える",
+   "section": "D",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE2.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "034",
+   "title": "全景と接写で表示範囲を調整する",
+   "done_when": "36mの草原と数cmの蝉をそれぞれ見られ、近くの翅や遠い木が欠けない",
+   "section": "D",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE1.md",
+    "../development/OBSERVATION_STAGE2.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "035",
+   "title": "観察カメラの地面・幹抜けを防ぐ",
+   "done_when": "観察モードでは地中へ潜らず、点検モードでは従来の腹側確認ができる",
+   "section": "D",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE1.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "036",
+   "title": "周囲を見渡す自由観察を追加する",
+   "done_when": "蝉を動かさず、限定した範囲で視点だけ移動できる",
+   "section": "D",
+   "status": "todo",
+   "status_source": "PROGRESS.json の completed・partial に無い（other_items：未着手または今回の対象外）",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "037",
+   "title": "「蝉に戻る」を作る",
+   "done_when": "視点を遠くへ動かしても一操作で蝉の接写へ戻れる",
+   "section": "D",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "038",
+   "title": "視点のしおりを保存する",
+   "done_when": "気に入った位置を少数登録し、再起動後も呼び出せる",
+   "section": "D",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "039",
+   "title": "景色用の撮影モードを作る",
+   "done_when": "UIを隠して画像を保存でき、保存先を示し、以前の画像を上書きしない",
+   "section": "D",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE4.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "040",
+   "title": "新しい視点操作も入力機器間で確認する",
+   "done_when": "マウスとMacトラックパッドで切替・移動・解除が一致し、既存ドラッグ診断にも通る",
+   "section": "D",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "041",
+   "title": "動作の名前と再生規則をデータ化する",
+   "done_when": "7動作の秒数・繰り返し・次の状態・音を1か所で確認できる",
+   "section": "E",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "042",
+   "title": "繰り返しと一回動作を分ける",
+   "done_when": "鳴く／待つは必要に応じて継続し、落下等は終了後の状態へ進む。点検用の反復も残す",
+   "section": "E",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "043",
+   "title": "状態間のつなぎを整える",
+   "done_when": "とまる→鳴く、飛ぶ→とまる等で体や脚が大きく飛ばず、接地が崩れない",
+   "section": "E",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "044",
+   "title": "短い飛行経路を作る",
+   "done_when": "2つの目印間を体ごと移動し、向きと羽ばたきが対応する",
+   "section": "E",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "045",
+   "title": "飛び立ちと着地をつなぐ",
+   "done_when": "地面／幹から出発し、到着先で速度が落ちて足場の姿勢へ移れる",
+   "section": "E",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "046",
+   "title": "落下を実際の移動にする",
+   "done_when": "高さが減り、地面で止まって仰向けへつながる。単に7cm浮く表示から進める",
+   "section": "E",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "047",
+   "title": "仰向けとセミファイナルの遷移を作る",
+   "done_when": "決めた試験条件でOnBack→Final→落ち着く動作を確認でき、連続発火しない",
+   "section": "E",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "048",
+   "title": "小さなしぐさの間隔を変える",
+   "done_when": "触角・脚・腹の既存動作を壊さず、同じ短周期の繰り返し感を弱める。再現用の固定乱数も使える",
+   "section": "E",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v019でIdleの速度だけを共通の経過時間からゆっくり変え、待機のしぐさの間隔を変化。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "049",
+   "title": "全動作の接地を点検する",
+   "done_when": "切り株・地面・幹で脚・腹・翅の干渉を記録し、必要箇所だけ補正する",
+   "section": "E",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": "v019でIdle/Singの近接した足先を最大20度・4mm以内で補正。空中・全ポーズ・全脚IKは未対応。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "050",
+   "title": "動作の診断表示を追加する",
+   "done_when": "現在の状態・再生秒数・次の遷移・足場を見られ、一時停止とコマ送りで確認できる",
+   "section": "E",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "051",
+   "title": "音源の割当表と素材情報を作る",
+   "done_when": "鳴き声・短い反応音・風・葉擦れについて、使用素材、出典、利用条件、未入手を区別できる",
+   "section": "F",
+   "status": "hold",
+   "status_source": "hub_settings.json の保留：鳴き声の導入は持ち主の依頼で保留（PROGRESS.json の audio_status）",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [
+    "音の再開を持ち主が依頼すること（docs/audio/README.md）"
+   ],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "052",
+   "title": "蝉の音に位置と距離を持たせる",
+   "done_when": "接写と全景で音量・左右の聞こえ方が変わり、カメラを回して確かめられる",
+   "section": "F",
+   "status": "hold",
+   "status_source": "hub_settings.json の保留：鳴き声の導入は持ち主の依頼で保留（PROGRESS.json の audio_status）",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [
+    "音の再開を持ち主が依頼すること（docs/audio/README.md）"
+   ],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "053",
+   "title": "鳴き声を自然に繰り返す",
+   "done_when": "ループの継ぎ目で大きく途切れず、始まりと終わりに短い音量変化を付けられる",
+   "section": "F",
+   "status": "hold",
+   "status_source": "hub_settings.json の保留：鳴き声の導入は持ち主の依頼で保留（PROGRESS.json の audio_status）",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [
+    "音の再開を持ち主が依頼すること（docs/audio/README.md）"
+   ],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "054",
+   "title": "SingとFinalの音を分ける",
+   "done_when": "それぞれ別素材・別音量・別の再生タイミングを指定できる",
+   "section": "F",
+   "status": "hold",
+   "status_source": "hub_settings.json の保留：鳴き声の導入は持ち主の依頼で保留（PROGRESS.json の audio_status）",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "055",
+   "title": "風と葉擦れを接続する",
+   "done_when": "風の強さに応じて変わり、常に同じ大きさで鳴り続けない",
+   "section": "F",
+   "status": "hold",
+   "status_source": "hub_settings.json の保留：鳴き声の導入は持ち主の依頼で保留（PROGRESS.json の audio_status）",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "056",
+   "title": "遠くの環境音を試す",
+   "done_when": "主役の蝉と背景の鳴き声を分け、音の数や範囲を調整できる",
+   "section": "F",
+   "status": "hold",
+   "status_source": "hub_settings.json の保留：鳴き声の導入は持ち主の依頼で保留（PROGRESS.json の audio_status）",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "057",
+   "title": "再生状態と音を同期する",
+   "done_when": "一時停止・状態変更・シーン切替で音が置き去りにならない",
+   "section": "F",
+   "status": "hold",
+   "status_source": "hub_settings.json の保留：鳴き声の導入は持ち主の依頼で保留（PROGRESS.json の audio_status）",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "058",
+   "title": "音量を用途別に調整する",
+   "done_when": "全体・蝉・環境の音量を別々に変えられ、無音にもできる",
+   "section": "F",
+   "status": "hold",
+   "status_source": "hub_settings.json の保留：鳴き声の導入は持ち主の依頼で保留（PROGRESS.json の audio_status）",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "059",
+   "title": "視点移動時の音の変化を整える",
+   "done_when": "全景→接写で急激な音量ジャンプが起きず、短い反応音にも上限を設ける",
+   "section": "F",
+   "status": "hold",
+   "status_source": "hub_settings.json の保留：鳴き声の導入は持ち主の依頼で保留（PROGRESS.json の audio_status）",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "060",
+   "title": "音の点検用場面を用意する",
+   "done_when": "近い／遠い／無音／欠損素材／ループ／停止を順に確認し、結果を記録できる",
+   "section": "F",
+   "status": "hold",
+   "status_source": "hub_settings.json の保留：鳴き声の導入は持ち主の依頼で保留（PROGRESS.json の audio_status）",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "061",
+   "title": "昼と夕方の照明を比較できるようにする",
+   "done_when": "同じ配置で2つの光を切り替え、どちらでも蝉の形を読める",
+   "section": "G",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE5.md",
+    "../development/OBSERVATION_STAGE6.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "062",
+   "title": "風向き・強さの共通設定を作る",
+   "done_when": "草・葉・環境音が同じ値を参照し、無風に戻せる",
+   "section": "G",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": "草・枝・葉が同じ風の強さ・向き・時計を参照し、無風と停止を確認。環境音は相談待ちで未導入。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [
+    "環境音の部分は音の再開待ち"
+   ],
+   "records": [
+    "../development/OBSERVATION_STAGE2.md",
+    "../development/OBSERVATION_STAGE11.md",
+    "../development/OBSERVATION_STAGE13.md",
+    "../development/OBSERVATION_STAGE15.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "063",
+   "title": "Godotで草の先端を揺らす",
+   "done_when": "根元を固定し、位置ごとに少し位相が違う揺れが出る",
+   "section": "G",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE2.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "064",
+   "title": "葉と細枝を控えめに揺らす",
+   "done_when": "太い幹の根元は動かず、先端ほど風へ反応する",
+   "section": "G",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "太い幹を固定し、細枝・葉に近さと葉先の重みを付け、草と共通の風で描画。近/簡略の根元・先端重みが全枚数で一致。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE11.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "065",
+   "title": "短い風の波を作る",
+   "done_when": "弱風から少し強い風へ滑らかに移り、草・葉・音の反応が揃う",
+   "section": "G",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": "v015で共通時計の7秒の波を24秒ごとに加え、草・枝葉・落ち葉の風量を共通化。手動・停止再開・無風・基準値保存を確認。音の反応は未導入のため部分完了。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [
+    "音の反応は音の再開待ち"
+   ],
+   "records": [
+    "../development/OBSERVATION_STAGE15.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "066",
+   "title": "木陰と日なたの見え方を整える",
+   "done_when": "幹の下でも蝉が真っ黒にならず、葉の影が草原の距離でも適切に見える",
+   "section": "G",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v013で65mの影範囲を維持し、実カメラ距離に応じて接写の影分割/biasを連続調整。昼夕・6視点の比較。全景は昼夕とも従来と画素一致。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE6.md",
+    "../development/OBSERVATION_STAGE13.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "067",
+   "title": "草と土の境界をなじませる",
+   "done_when": "道の端に隙間・一直線の草壁・浮いた草が目立たない",
+   "section": "G",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v007の密度・形状・風の減衰に加え、v009で土から草への色の遷移と地面の渦模様を修正。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "068",
+   "title": "蝉の翅に控えめなまだらを試す",
+   "done_when": "不透明の茶色・翅脈を残した比較版を作り、資料写真をそのままゲーム画像に貼らない",
+   "section": "G",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v023で翅の膜・色面6surfaceに写真を使わない局所座標のまだら模様。翅脈4surfaceと原本形状を維持し比較。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "069",
+   "title": "切り株の接写表現を整える",
+   "done_when": "年輪の太い立体線を自然な断面表現と比較し、蝉の形が主役として読みやすい",
+   "section": "G",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v008で太い立体年輪を薄い平面帯へ変更し、蝉の同姿勢・同構図で昼夕の旧新比較を確認。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE8.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "070",
+   "title": "見た目の設定をまとめる",
+   "done_when": "光・空・影・草の色をプリセットで戻せ、変更前後の同一構図画像を残せる",
+   "section": "G",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE5.md",
+    "../development/OBSERVATION_STAGE6.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "071",
+   "title": "最小限の観察UIを作る",
+   "done_when": "視点切替・停止・設定だけを邪魔にならない位置へ置き、必要時に隠せる",
+   "section": "H",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "072",
+   "title": "小さな蝉を選びやすくする",
+   "done_when": "見た目の蝉を巨大化せず、適切な範囲で選択・接写へ移れる",
+   "section": "H",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v017で蝉の小さなクリック範囲と遮蔽の確認、接写への移動。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "073",
+   "title": "点検情報の表示を段階化する",
+   "done_when": "通常表示、動作の説明、骨や状態名を見る開発表示を切り替えられる",
+   "section": "H",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "074",
+   "title": "簡単な観察メモを作る",
+   "done_when": "写真と「鳴いていた／飛んだ」等の記録を結び付けられる。生死の正解を自動で教える仕様にはまだしない",
+   "section": "H",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v020で写真と短いメモ・状態を保存し、一覧から振り返る。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE4.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "075",
+   "title": "見つけた対象へ戻れるようにする",
+   "done_when": "木・切り株・蝉など登録した目印を選び、観察位置へ移れる",
+   "section": "H",
+   "status": "todo",
+   "status_source": "PROGRESS.json の completed・partial に無い（other_items：未着手または今回の対象外）",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "076",
+   "title": "世界全体の一時停止を作る",
+   "done_when": "蝉・風・音の停止範囲が明確で、再開時に時間が飛ばない",
+   "section": "H",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "導入済みの蝉移動・骨・草を停止。音は未導入。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "077",
+   "title": "画面サイズと文字サイズに対応する",
+   "done_when": "既存Retina対応を保ち、小さなウィンドウでも重要な操作が画面外へ出ない",
+   "section": "H",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "078",
+   "title": "設定の保存対象を広げる",
+   "done_when": "既存の回転感度に、音量・画質・表示設定を追加し、既定値へ戻せる",
+   "section": "H",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": "v022で画質・木の本数・草の種類、v023/024で翅の模様と草の距離表示を保存。音量は音導入保留で未対応。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [
+    "音量の保存は音の再開待ち"
+   ],
+   "records": [
+    "../development/OBSERVATION_STAGE5.md",
+    "../development/OBSERVATION_STAGE6.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "079",
+   "title": "撮影画像の履歴を見られるようにする",
+   "done_when": "039で保存した画像を順番に見られ、画像がない場合も正常表示する",
+   "section": "H",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v020以降に保存した最新200件の写真/メモを一覧表示。以前の写真の自動取込は未対応。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE4.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "080",
+   "title": "初期状態へ戻して観察をやり直せるようにする",
+   "done_when": "視点・蝉・試作イベントをリセットでき、音や古い処理が重複しない",
+   "section": "H",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "081",
+   "title": "場面別の負荷計測を追加する",
+   "done_when": "地面のみ／木あり／草あり／蝉接写で、解像度・レンダラー・平均と遅いフレームを記録できる",
+   "section": "I",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE2.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "082",
+   "title": "調整値の置き場所を整理する",
+   "done_when": "草密度・描画距離・風・視点が名前付き設定で変えられ、初心者が触る値を区別できる",
+   "section": "I",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "083",
+   "title": "草を区画単位でまとめて描く方式を比較する",
+   "done_when": "小区画のMultiMesh等と現方式を同条件で比較し、速くなる範囲と見た目の差を記録できる",
+   "section": "I",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [
+    "../development/OBSERVATION_STAGE2.md"
+   ],
+   "extra_links": []
+  },
+  {
+   "id": "084",
+   "title": "距離に応じて草を減らす",
+   "done_when": "手前は保ち、遠い草の密度や形を変えても境界が急に見えない",
+   "section": "I",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v024で10〜28mの距離表示。草の根を保ち、縮小とMultiMesh送出数の制限を組み合わせる。全景2055→891本、速度向上は未確認。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "085",
+   "title": "画面外の区画を描かない構成を確認する",
+   "done_when": "画面を反対へ向けた時の描画量が減り、草の揺れによる境界の欠けもない",
+   "section": "I",
+   "status": "todo",
+   "status_source": "PROGRESS.json の completed・partial に無い（other_items：未着手または今回の対象外）",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "086",
+   "title": "影の設定を近景と遠景で調整する",
+   "done_when": "蝉の足元の影と大木の影を維持しながら、不要な遠景の影を減らせる",
+   "section": "I",
+   "status": "todo",
+   "status_source": "PROGRESS.json の completed・partial に無い（other_items：未着手または今回の対象外）",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "087",
+   "title": "画像と材質のメモリを見直す",
+   "done_when": "接写に必要な解像度を保ち、似た材質の統合前後のメモリ・見た目を比較できる",
+   "section": "I",
+   "status": "todo",
+   "status_source": "PROGRESS.json の completed・partial に無い（other_items：未着手または今回の対象外）",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "088",
+   "title": "画質を低・標準・高で切り替える",
+   "done_when": "草密度・影・表示距離の組合せが変わり、設定の効果を実測できる",
+   "section": "I",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": "草密度・影距離の3画質、画質の永続保存、草の距離表示を実装。草の距離閾値は3画質共通で、速度向上の保証はしない。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "089",
+   "title": "読み込み中と素材欠損を扱う",
+   "done_when": "起動中の状態が分かり、欠けたモデルや動作の名前を説明して止まれる／代替表示できる",
+   "section": "I",
+   "status": "todo",
+   "status_source": "PROGRESS.json の completed・partial に無い（other_items：未着手または今回の対象外）",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "090",
+   "title": "一定時間動かして変化を測る",
+   "done_when": "固定条件で数分動かし、処理時間・メモリの増加・音の重複等を確認できる",
+   "section": "I",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "091",
+   "title": "モデルの必須構造を点検する",
+   "done_when": "Skeleton・Root・7動作がない場合、配列参照のエラーだけで終わらず不足名が分かる",
+   "section": "J",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "092",
+   "title": "動作の遷移を繰り返して確認する",
+   "done_when": "状態の素早い切替でも飛行処理・音・姿勢が重複せず、停止／再開ができる",
+   "section": "J",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "093",
+   "title": "入力の取りこぼしを確認する",
+   "done_when": "既存ドラッグ診断を新シーンへ広げ、UI上での解除・ズーム・視点切替を確認できる",
+   "section": "J",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "094",
+   "title": "確認画像をまとめて残す",
+   "done_when": "既存7動作に環境の3視点を追加し、版・設定・失敗した撮影を報告できる",
+   "section": "J",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "095",
+   "title": "音源がない状態を確認する",
+   "done_when": "音素材未配置でも観察を続けられ、開発画面では未入手と分かる",
+   "section": "J",
+   "status": "todo",
+   "status_source": "PROGRESS.json の completed・partial に無い（other_items：未着手または今回の対象外）",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "096",
+   "title": "処理速度が変わっても時間を保つ",
+   "done_when": "表示fpsを変えても飛行・風・動作の秒数が大きく変わらない",
+   "section": "J",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "097",
+   "title": "保存設定の異常から復帰する",
+   "done_when": "初回起動、設定の欠損・不正値・古い版で、適切な既定値へ戻れる",
+   "section": "J",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "098",
+   "title": "Mac用のローカル試作を出力する",
+   "done_when": "エディタ外で起動し、モデル・音・設定保存が使えることを実機で確認する",
+   "section": "J",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v026を公式macOSテンプレートからappへ書き出し、内部名を英数字に揃えてad-hoc署名・検証。LaunchServicesと実表示、写真/設定保存をこのMacで確認。公証と他Mac検証は未実施。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "099",
+   "title": "Windows向け出力を試す",
+   "done_when": "設定と成果物を用意し、Windowsで確認できた項目と未確認項目を分ける。Macでの出力だけで動作確認済みにしない",
+   "section": "J",
+   "status": "todo",
+   "status_source": "PROGRESS.json の completed・partial に無い（other_items：未着手または今回の対象外）",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "100",
+   "title": "各段階の引き継ぎ記録を作る",
+   "done_when": "完了項目、変更ファイル、実行方法、確認画像、残った問題、次の候補を短く残す",
+   "section": "J",
+   "status": "todo",
+   "status_source": "PROGRESS.json の completed・partial に無い（other_items：未着手または今回の対象外）",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "101",
+   "title": "3分ほど見守るだけの場面",
+   "done_when": "接写・鳴き声・小さな変化で時間を過ごせる。「操作が少なくても見ていたいか」を確かめる",
+   "section": "K",
+   "status": "review",
+   "status_source": "PROGRESS.json の experiments（prototype_tested・採用は未決定）",
+   "scope": "3分の見守りを実時間で完走。音なし、面白さの判断は持ち主が試してから。",
+   "adoption": "未決定",
+   "stage": 21,
+   "prerequisites": [
+    "遊びの採否は持ち主が試してから決める"
+   ],
+   "records": [],
+   "extra_links": [
+    "../development/OBSERVATION_STAGE21.md"
+   ]
+  },
+  {
+   "id": "102",
+   "title": "距離に反応する蝉",
+   "done_when": "視点が近づくと鳴き止む／離れると再開する比較版。「近づき方を考えたくなるか」を見る",
+   "section": "K",
+   "status": "unsorted",
+   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "103",
+   "title": "鳴き声を手がかりに探す",
+   "done_when": "姿を常に指示せず、音と視点移動で蝉を見つける短い場面を作る",
+   "section": "K",
+   "status": "unsorted",
+   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "104",
+   "title": "日陰を通じて関わる",
+   "done_when": "限られた範囲の影を変え、設定した蝉の反応を比べる。反応はゲーム仮説として扱う",
+   "section": "K",
+   "status": "unsorted",
+   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "105",
+   "title": "風を通じて関わる",
+   "done_when": "風向き・強さだけを変え、草や葉と蝉の反応を見る。何が変わったか伝わるかを測る",
+   "section": "K",
+   "status": "unsorted",
+   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "106",
+   "title": "仰向けの蝉を観察する",
+   "done_when": "しぐさを見て判断する場面を作る。「クイズ」か「見守る体験」かは比較後に決める",
+   "section": "K",
+   "status": "unsorted",
+   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "107",
+   "title": "戻る足場をそっと用意する",
+   "done_when": "枝などの足場を置く行為を1つだけ試し、蝉が自ら移る演出を確認する。救済を本編の目的にはまだ決めない",
+   "section": "K",
+   "status": "unsorted",
+   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "108",
+   "title": "一枚の写真を持ち帰る",
+   "done_when": "点数なしで構図を選び、観察の終わりに選んだ写真を残す",
+   "section": "K",
+   "status": "review",
+   "status_source": "PROGRESS.json の experiments（prototype_tested・採用は未決定）",
+   "scope": "v025の1枚選択・再読込に加え、v030のタイトルと終了画面で同じ写真とメモを表示。点数・自動選定なし。",
+   "adoption": "未決定",
+   "stage": 25,
+   "prerequisites": [
+    "遊びの採否は持ち主が試してから決める"
+   ],
+   "records": [],
+   "extra_links": [
+    "../development/OBSERVATION_STAGE25.md"
+   ]
+  },
+  {
+   "id": "109",
+   "title": "さっきとの違いを見つける",
+   "done_when": "少し時間が進んだ同じ場所を比べ、鳴き声・姿勢・光の変化へ気づけるかを見る",
+   "section": "K",
+   "status": "unsorted",
+   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "110",
+   "title": "短い一日の終わりを体験する",
+   "done_when": "開始・小さな変化・終わりまでを数分でつなぎ、余韻の方向を比べる。結末は差し替え可能にする",
+   "section": "K",
+   "status": "unsorted",
+   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "111",
+   "title": "地面の小物セット",
+   "done_when": "枯れ葉・小枝・小石を少数作り、木の根元と道端へ偏りを付けて配置できる",
+   "section": "L",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v027で枯れ葉・小枝・小石を各2種類。根元と道端の6か所へ80個、seed固定、地面レイで配置。6MultiMesh、衝突追加なし。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": [
+    "../development/OBSERVATION_STAGE27.md"
+   ]
+  },
+  {
+   "id": "112",
+   "title": "蝉の抜け殻",
+   "done_when": "幹か葉の裏に1つ置き、生体との大きさ・色の違いが伝わる",
+   "section": "L",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v028で体長30mm・6脚・背中の開口・腹節の自作抜け殻を主木へ配置し、生体と比較。種の識別用の微細形状は省略。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": [
+    "../development/OBSERVATION_STAGE28.md"
+   ]
+  },
+  {
+   "id": "113",
+   "title": "幹の接写区画を作り込む",
+   "done_when": "蝉がとまる狭い範囲だけ樹皮・くぼみ・小さな苔を整え、全体を重くせず見応えを足せる",
+   "section": "L",
+   "status": "unsorted",
+   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "114",
+   "title": "雨上がりの比較版",
+   "done_when": "同じ場面で濡れた土・小さな水たまり・控えめな滴を試し、乾いた夏との印象を比較できる",
+   "section": "L",
+   "status": "unsorted",
+   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "115",
+   "title": "木漏れ日が移る時間の表現",
+   "done_when": "数分で光の位置が緩やかに変わり、同じ場所にいる時間を感じられる",
+   "section": "L",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v029で既存の太陽光1灯を最大1.25/5度・12分周期で往復。Space/OFF/Rと昼夕の見守りに連動。",
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": [
+    "../development/OBSERVATION_STAGE29.md"
+   ]
+  },
+  {
+   "id": "116",
+   "title": "住宅地の縁の小区画",
+   "done_when": "縁石・舗装の端・草のある根元を少量だけ作り、草原案と蝉の見え方を比べる",
+   "section": "L",
+   "status": "unsorted",
+   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "117",
+   "title": "公園の小区画",
+   "done_when": "ベンチや低い柵を必要最小限置き、人を描かず人の暮らしの近さを表せるか比較する",
+   "section": "L",
+   "status": "unsorted",
+   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "118",
+   "title": "遠景の作り方を比較する",
+   "done_when": "丘・木立・空の少数案を同一の前景で比べ、過去のコンセプト画像にあった海を必須にしない",
+   "section": "L",
+   "status": "unsorted",
+   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "119",
+   "title": "ローポリ感の強さを比較する",
+   "done_when": "蝉と背景の面の細かさ・陰影を2案で揃え、蝉だけが浮いて見えない方向を探す",
+   "section": "L",
+   "status": "unsorted",
+   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
+   "scope": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "extra_links": []
+  },
+  {
+   "id": "120",
+   "title": "タイトルと終わりの一枚を試す",
+   "done_when": "選んだ風景に『蝉Final』を置いた画面と、静かな終了画面を作り、作品全体の印象を確認する",
+   "section": "L",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v030でタイトル・前に選んだ一枚・終了画面・記録への復帰を比較できるMac版を作成。作品の結末や本編の採用決定は未実施。",
+   "adoption": "未決定",
+   "stage": 30,
+   "prerequisites": [
+    "作品の結末・本編の採用は未決定。持ち主の確認が必要"
+   ],
+   "records": [],
+   "extra_links": [
+    "../development/OBSERVATION_STAGE30.md",
+    "../development/checks/stages27_30/native/title.png"
+   ]
+  }
+ ],
+ "records": [
+  {
+   "file": "../development/OBSERVATION_STAGE1.md",
+   "name": "OBSERVATION_STAGE1.md",
+   "title": "第1段階：地面・切り株・蝉の観察試作 v001",
+   "image": null
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE2.md",
+   "name": "OBSERVATION_STAGE2.md",
+   "title": "第2段階：草原・大木・草区画 v002",
+   "image": null
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE3.md",
+   "name": "OBSERVATION_STAGE3.md",
+   "title": "第3段階：足場と移動の観察試作 v003",
+   "image": null
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE4.md",
+   "name": "OBSERVATION_STAGE4.md",
+   "title": "第4段階：止めて眺める・写真を残す観察試作 v004",
+   "image": "../development/checks/stage4_godot/trunk_ui_free.png"
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE5.md",
+   "name": "OBSERVATION_STAGE5.md",
+   "title": "第5段階：視点のしおりと表示設定の保存 v005",
+   "image": "../development/checks/stage5_godot/bookmarks_ui.png"
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE6.md",
+   "name": "OBSERVATION_STAGE6.md",
+   "title": "第6段階：同じ構図で昼と夕方を比べる v006",
+   "image": "../development/checks/stage6_godot/light_comparison.png"
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE7.md",
+   "name": "OBSERVATION_STAGE7.md",
+   "title": "第7段階：草3タイプと足元の配置を整える v007",
+   "image": "../development/checks/stage7_godot/03_mixed_foot.png"
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE8.md",
+   "name": "OBSERVATION_STAGE8.md",
+   "title": "第8段階：木の部位と接写を比べる v008",
+   "image": "../development/checks/stage8_godot/new_lighting_comparison.png"
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE9.md",
+   "name": "OBSERVATION_STAGE9.md",
+   "title": "第9段階：地面と小道をなじませる v009",
+   "image": "../development/checks/stage9_godot/new_ground_comparison.png"
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE10.md",
+   "name": "OBSERVATION_STAGE10.md",
+   "title": "第10段階：木の距離表示 v010",
+   "image": "../development/checks/stage10_godot/overview_comparison.png"
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE11.md",
+   "name": "OBSERVATION_STAGE11.md",
+   "title": "第11段階：葉と細枝を風で揺らす v011",
+   "image": "../development/checks/stage11_godot/wind_preview.gif"
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE12.md",
+   "name": "OBSERVATION_STAGE12.md",
+   "title": "第12段階：木を近くで見る（観察 v012）",
+   "image": null
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE13.md",
+   "name": "OBSERVATION_STAGE13.md",
+   "title": "第13段階：接写の光と影（観察 v013）",
+   "image": null
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE14.md",
+   "name": "OBSERVATION_STAGE14.md",
+   "title": "第14段階：時折、葉が落ちる（観察 v014）",
+   "image": "../development/checks/stage14_godot/falling_leaf_preview.gif"
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE15.md",
+   "name": "OBSERVATION_STAGE15.md",
+   "title": "第15段階：風にゆらぎを加える（観察 v015）",
+   "image": "../development/checks/stage15_godot/gust_preview.gif"
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE16.md",
+   "name": "OBSERVATION_STAGE16.md",
+   "title": "第16段階：木の部品化と複数配置（観察 v016）",
+   "image": "../development/checks/stage16_godot/three_noon.png"
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE17.md",
+   "name": "OBSERVATION_STAGE17.md",
+   "title": "第17段階：観察画面を整理する（v017）",
+   "image": null
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE18.md",
+   "name": "OBSERVATION_STAGE18.md",
+   "title": "第18段階：木1本／3本と画質を比べる（v018）",
+   "image": null
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE19.md",
+   "name": "OBSERVATION_STAGE19.md",
+   "title": "第19段階：蝉の待機と足先を整える（v019）",
+   "image": null
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE20.md",
+   "name": "OBSERVATION_STAGE20.md",
+   "title": "第20段階：写真と観察メモ（v020）",
+   "image": null
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE21.md",
+   "name": "OBSERVATION_STAGE21.md",
+   "title": "第21段階：3分の見守り（v021）",
+   "image": null
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE22.md",
+   "name": "OBSERVATION_STAGE22.md",
+   "title": "第22段階：設定保存と小さな画面（v022）",
+   "image": null
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE23.md",
+   "name": "OBSERVATION_STAGE23.md",
+   "title": "第23段階：翅のまだら模様（v023）",
+   "image": null
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE24.md",
+   "name": "OBSERVATION_STAGE24.md",
+   "title": "第24段階：遠景の草を段階的に減らす（v024）",
+   "image": null
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE25.md",
+   "name": "OBSERVATION_STAGE25.md",
+   "title": "第25段階：思い出の1枚を選ぶ（v025）",
+   "image": null
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE26.md",
+   "name": "OBSERVATION_STAGE26.md",
+   "title": "第26段階：Mac用の観察試作アプリ（v026）",
+   "image": null
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE27.md",
+   "name": "OBSERVATION_STAGE27.md",
+   "title": "第27段階：根元と道端の小物（v027）",
+   "image": "../development/checks/stages27_30/native/litter_on.png"
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE28.md",
+   "name": "OBSERVATION_STAGE28.md",
+   "title": "第28段階：幹の抜け殻（v028）",
+   "image": "../development/checks/stages27_30/native/exuvia.png"
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE29.md",
+   "name": "OBSERVATION_STAGE29.md",
+   "title": "第29段階：ゆっくり移る木漏れ日（v029）",
+   "image": null
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE30.md",
+   "name": "OBSERVATION_STAGE30.md",
+   "title": "第30段階：タイトルと終わりの一枚（v030）",
+   "image": "../development/checks/stages27_30/native/title.png"
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE35.md",
+   "name": "OBSERVATION_STAGE35.md",
+   "title": "第31〜35段階：川辺の観察 v035",
+   "image": "../development/checks/stages31_35/native_final/river_bank_v002.png"
+  },
+  {
+   "file": "../development/RIVER_PROTOTYPE.md",
+   "name": "RIVER_PROTOTYPE.md",
+   "title": "小川の試作と、これからの作り方",
+   "image": "../development/checks/river_v001/godot_refined/river_bank.png"
+  },
+  {
+   "file": "../development/CAMERA_PAN.md",
+   "name": "CAMERA_PAN.md",
+   "title": "v030：Shiftで視点を平行移動",
+   "image": null
+  }
+ ],
+ "git": {
+  "commit": "2b20f65",
+  "branch": "claude/happy-newton-enz45f",
+  "recent": [
+   {
+    "date": "2026-10-31",
+    "hash": "2b20f65",
+    "subject": "docs: Claudeクラウド用の進捗画面資料の準備を引き継ぎに記録"
+   },
+   {
+    "date": "2026-10-31",
+    "hash": "c416dbe",
+    "subject": "docs: Claudeクラウドへ進捗HTML雛型を頼む依頼文とデザイン参考を追加"
+   },
+   {
+    "date": "2026-10-31",
+    "hash": "912ea53",
+    "subject": "docs: 川辺の観察v035の統合と通常作業先の検証を記録"
+   },
+   {
+    "date": "2026-10-31",
+    "hash": "c552818",
+    "subject": "feat: 川辺の観察v035へ川v002と限定的な蝉操作を追加"
+   },
+   {
+    "date": "2026-10-31",
+    "hash": "b845032",
+    "subject": "docs: 蝉の直接操作を最終目標に加える方針へ更新"
+   },
+   {
+    "date": "2026-10-31",
+    "hash": "c427107",
+    "subject": "docs: 観察アプリの重複起動を避け確認後に終了する運用を記録"
+   },
+   {
+    "date": "2026-10-31",
+    "hash": "381efee",
+    "subject": "docs: 平行移動対応版の統合と検証を記録"
+   },
+   {
+    "date": "2026-10-31",
+    "hash": "2f0bacc",
+    "subject": "feat: Shiftで視点を平行移動し第31〜35段階の計画を記録"
+   }
+  ]
+ }
+};

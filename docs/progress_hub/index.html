@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蝉Final 制作の地図（仮題）</title>
+<style>
+/* 黒地のデザイン見本（docs/progress_hub_reference/デザインの見本.png）が基準。明るい表示も用意 */
+:root{
+  color-scheme:dark;
+  --bg:#141414; --frame:#1b1b1b; --panel:#212121; --panel-2:#2a2a2a; --line:#343434; --line-2:#444;
+  --ink:#e8e6e3; --strong:#ffffff; --muted:#9a9895; --accent:#6aa9e9; --accent-soft:rgba(106,169,233,.14);
+  --done:#3fbf6a; --partial:#e2a33a; --wip:#ef7d3a; --review:#5d9cf0; --hold:#a58ad8; --todo:#8a8885; --unsorted:#c9b458;
+  --f:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic UI",system-ui,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg:#eef0f2; --frame:#f7f7f6; --panel:#ffffff; --panel-2:#f0f1f2; --line:#dedfe0; --line-2:#c9cbcd;
+  --ink:#24211e; --strong:#0d0b09; --muted:#6a6662; --accent:#1f6fbf; --accent-soft:rgba(31,111,191,.10);
+  --done:#23914b; --partial:#b97a0d; --wip:#cc5a17; --review:#2a6fcf; --hold:#7b5cc0; --todo:#77736f; --unsorted:#9a8417;
+}
+*{box-sizing:border-box}
+html,body{margin:0; background:var(--bg); color:var(--ink); font:15px/1.65 var(--f)}
+a{color:var(--accent); text-underline-offset:3px}
+code{font-family:var(--mono); font-size:.86em; background:var(--panel-2); padding:.05em .35em; border-radius:4px}
+h1,h2,h3{margin:0; color:var(--strong); line-height:1.35}
+button{font:inherit; color:inherit}
+.muted{color:var(--muted)} .small{font-size:.84rem}
+
+.app{display:grid; grid-template-columns:200px minmax(0,1fr); max-width:1500px; margin:18px auto; background:var(--frame); border:1px solid var(--line); border-radius:14px; min-height:calc(100vh - 36px)}
+.side{padding:22px 12px; border-right:1px solid var(--line); display:flex; flex-direction:column; gap:2px; position:sticky; top:0; align-self:start; max-height:100vh}
+.brand{padding:0 10px 16px}
+.brand b{display:block; font-size:1.05rem; color:var(--strong)}
+.brand small{color:var(--muted); font-size:.82rem}
+.nav a{display:flex; gap:10px; align-items:center; padding:7px 10px; border-radius:8px; color:var(--ink); text-decoration:none; font-size:.95rem}
+.nav a:hover{background:var(--panel-2)}
+.nav a.on{background:var(--panel-2); color:var(--strong); font-weight:700}
+.nav a .ic{width:1.2em; text-align:center; color:var(--muted)}
+.nav a .cnt{margin-left:auto; font:700 .72rem var(--mono); background:var(--review); color:#fff; border-radius:999px; padding:0 7px}
+.side .foot{margin-top:auto; padding:14px 10px 0; border-top:1px solid var(--line); font-size:.76rem; color:var(--muted)}
+.side .foot button{display:block; margin-top:8px; background:none; border:1px solid var(--line-2); border-radius:999px; padding:2px 10px; cursor:pointer; color:var(--ink)}
+
+.main{padding:22px clamp(14px,2vw,28px) 60px; min-width:0}
+.top{display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap; margin-bottom:14px}
+.top h1{font-size:1.3rem}
+.top .meta{color:var(--muted); font-size:.85rem}
+.prov{display:inline-block; font:700 .7rem var(--f); border:1px dashed var(--muted); color:var(--muted); border-radius:999px; padding:0 8px; margin-left:8px; vertical-align:middle; cursor:pointer; text-decoration:none}
+
+.panel{background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:14px 16px; min-width:0}
+.panel > h2{font-size:.98rem; display:flex; gap:8px; align-items:center; margin-bottom:10px}
+.panel > h2 .ic{color:var(--muted); font-weight:400}
+.panel > h2 .n{font:700 .72rem var(--mono); background:var(--panel-2); border:1px solid var(--line-2); border-radius:999px; padding:0 8px; color:var(--ink)}
+.panel > h2 .r{margin-left:auto; font:400 .78rem var(--f); color:var(--muted)}
+.grid{display:grid; gap:12px; margin-bottom:12px}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g2{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+
+/* 状態の印（色だけに頼らず、記号と文字も付ける） */
+.st{display:inline-flex; align-items:center; gap:5px; font-size:.8rem; font-weight:700; white-space:nowrap; border-radius:999px; padding:0 9px 0 7px; border:1px solid currentColor; line-height:1.6}
+.st i{font-style:normal; font-family:var(--mono)}
+.s-done{color:var(--done)} .s-partial{color:var(--partial)} .s-wip{color:var(--wip)} .s-review{color:var(--review)}
+.s-hold{color:var(--hold)} .s-todo{color:var(--todo)} .s-unsorted{color:var(--unsorted)}
+.legend{display:flex; flex-wrap:wrap; gap:6px 8px; margin-top:10px}
+
+ul.plain{list-style:none; margin:0; padding:0}
+ul.plain li{padding:5px 0; display:flex; gap:8px; align-items:flex-start}
+ul.plain li + li{border-top:1px solid var(--line)}
+.dot{width:10px; height:10px; border-radius:50%; flex:none; margin-top:7px}
+.kv{display:grid; grid-template-columns:6.5em minmax(0,1fr); gap:4px 10px; font-size:.9rem}
+.kv dt{color:var(--muted)} .kv dd{margin:0}
+.link{background:none; border:0; padding:0; color:var(--accent); cursor:pointer; text-align:left; text-decoration:underline; text-underline-offset:3px}
+.idchip{font:700 .78rem var(--mono); color:var(--muted)}
+
+/* 120案の地図（12区分×10案） */
+.map{display:grid; grid-template-columns:auto repeat(10,minmax(0,1fr)); gap:4px 4px; align-items:center}
+.map .sec{font-size:.78rem; color:var(--muted); padding-right:8px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:13em}
+.map .sec b{color:var(--ink); font-family:var(--mono); margin-right:4px}
+.cell{aspect-ratio:1.6; min-height:20px; border-radius:5px; border:1px solid var(--line-2); background:var(--panel-2); font:700 .62rem var(--mono); letter-spacing:-.02em; color:var(--muted); cursor:pointer; display:flex; align-items:center; justify-content:center; padding:0}
+.cell:hover{outline:2px solid var(--accent); outline-offset:1px}
+.cell.done{background:var(--done); border-color:var(--done); color:#0b1a10}
+:root[data-theme="light"] .cell.done{color:#fff}
+.cell.partial{background:linear-gradient(135deg,var(--partial) 50%,var(--panel-2) 50%); border-color:var(--partial); color:var(--strong)}
+.cell.wip{background:var(--wip); border-color:var(--wip); color:#1e0d02}
+.cell.review{background:var(--panel-2); border:2px solid var(--review); color:var(--review)}
+.cell.hold{background:repeating-linear-gradient(45deg,var(--panel-2) 0 4px,transparent 4px 8px); border:1px dashed var(--hold); color:var(--hold)}
+.cell.unsorted{border-style:dashed; color:var(--unsorted)}
+.cell.pick{box-shadow:0 0 0 2px var(--strong) inset}
+
+.shot{width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:8px; border:1px solid var(--line); display:block; background:var(--panel-2)}
+.feat{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:12px}
+
+/* 一覧と詳細 */
+.withdetail{display:grid; grid-template-columns:minmax(0,1fr) 380px; gap:12px; align-items:start}
+.filters{display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-bottom:10px}
+.filters input[type=search]{flex:1 1 220px; min-width:0; background:var(--panel); color:var(--ink); border:1px solid var(--line-2); border-radius:8px; padding:7px 10px; font:inherit}
+.chip{background:var(--panel); border:1px solid var(--line-2); border-radius:999px; padding:2px 11px; cursor:pointer; font-size:.82rem}
+.chip.on{border-color:var(--accent); background:var(--accent-soft); color:var(--strong)}
+select.chip{appearance:auto; padding:3px 8px}
+.rows{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:6px}
+.row{display:grid; grid-template-columns:2.2em 3.2em minmax(0,1fr) auto; gap:10px; align-items:center; background:var(--panel); border:1px solid var(--line); border-radius:9px; padding:8px 12px; cursor:pointer}
+.row:hover{border-color:var(--line-2)}
+.row.sel{border-color:var(--accent); background:var(--accent-soft)}
+.row .t{min-width:0}
+.row .t small{display:block; color:var(--muted); font-size:.78rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.pickbtn{width:2em; height:2em; border-radius:6px; border:1px solid var(--line-2); background:var(--panel-2); cursor:pointer; font-size:1rem; line-height:1; color:var(--muted)}
+.pickbtn.on{background:var(--accent); border-color:var(--accent); color:#fff}
+.detail{position:sticky; top:12px; max-height:calc(100vh - 24px); overflow:auto}
+.detail h3{font-size:1.05rem; margin:4px 0 8px}
+.detail h4{margin:14px 0 4px; font-size:.84rem; color:var(--muted); font-weight:700}
+.detail p{margin:0 0 4px}
+.detail ul{margin:0; padding-left:1.2em}
+.detail .shot{margin-top:8px}
+.btn{display:inline-flex; gap:6px; align-items:center; border:1px solid var(--accent); background:var(--accent); color:#fff; border-radius:8px; padding:5px 12px; cursor:pointer; font-weight:700; font-size:.88rem}
+.btn.ghost{background:transparent; color:var(--accent)}
+.note{border-left:3px solid var(--review); background:var(--panel-2); padding:8px 12px; border-radius:0 8px 8px 0; font-size:.86rem; margin:10px 0}
+.note.warn{border-color:var(--partial)}
+
+/* 依頼 */
+.picklist{list-style:none; margin:0; padding:0; counter-reset:p}
+.picklist li{display:grid; grid-template-columns:1.6em 3.2em minmax(0,1fr) auto; gap:8px; align-items:center; padding:7px 0; border-bottom:1px solid var(--line)}
+.picklist li::before{counter-increment:p; content:counter(p); font:700 .8rem var(--mono); color:var(--muted)}
+.picklist .ops button{background:var(--panel-2); border:1px solid var(--line-2); border-radius:6px; cursor:pointer; padding:0 7px; margin-left:3px}
+textarea{width:100%; min-height:340px; background:var(--panel-2); color:var(--ink); border:1px solid var(--line-2); border-radius:8px; padding:10px 12px; font:13px/1.6 var(--mono); resize:vertical}
+
+/* 記録 */
+.cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:10px}
+.card{background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:10px; display:flex; flex-direction:column; gap:6px; text-decoration:none; color:var(--ink)}
+.card:hover{border-color:var(--accent)}
+.card b{font-size:.9rem; color:var(--strong)}
+.card .ph{aspect-ratio:16/10; border-radius:6px; background:var(--panel-2); display:flex; align-items:center; justify-content:center; color:var(--muted); font-size:.78rem}
+.card .shot{aspect-ratio:16/10}
+
+.log li{display:grid; grid-template-columns:6.2em 4.6em minmax(0,1fr); gap:8px; font-size:.86rem}
+.log .d{font:700 .78rem var(--mono); color:var(--muted)}
+.log .h{font:.76rem var(--mono); color:var(--muted)}
+.empty{color:var(--muted); font-size:.88rem; padding:6px 0}
+[hidden]{display:none !important}
+
+@media (max-width:1180px){ .withdetail{grid-template-columns:1fr} .detail{position:static; max-height:none} .g4{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:900px){
+  .app{grid-template-columns:1fr; margin:0; border-radius:0; border:0}
+  .side{position:static; max-height:none; border-right:0; border-bottom:1px solid var(--line); flex-direction:row; flex-wrap:wrap; align-items:center; padding:12px 16px}
+  .brand{padding:0 12px 0 0} .nav{display:flex; flex-wrap:wrap; gap:2px} .side .foot{display:none}
+  .main{padding:16px 16px 50px}
+  .g3,.g2,.feat{grid-template-columns:1fr}
+}
+@media (max-width:560px){ .g4{grid-template-columns:1fr} .map .sec{max-width:3.2em} .row{grid-template-columns:2.2em 3em minmax(0,1fr)} .row .st{grid-column:3} }
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand"><b>蝉Final</b><small id="brandSub">制作の地図（仮題）</small></div>
+    <nav class="nav" id="nav"></nav>
+    <div class="foot">
+      <div id="footGen"></div>
+      <button id="themeBtn" type="button">明るい／暗い を切り替え</button>
+    </div>
+  </aside>
+  <main class="main">
+    <div class="top">
+      <h1><span id="title"></span><a class="prov" id="provBadge" href="#names" title="名前は未決定です">仮題</a></h1>
+      <div class="meta" id="topMeta"></div>
+    </div>
+    <div id="view"></div>
+  </main>
+</div>
+
+<script src="hub_data.js"></script>
+<script>
+"use strict";
+const D = window.HUB_DATA;
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const md = s => esc(s).replace(/`([^`]+)`/g, "<code>$1</code>").replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>");
+
+if (!D) {
+  document.body.innerHTML = '<p style="padding:24px;color:#ddd;background:#141414">hub_data.js が読めません。<code>python3 docs/progress_hub/build_hub_data.py</code> を実行してから開き直してください。</p>';
+  throw new Error("HUB_DATA missing");
+}
+
+/* ---- 保存（このブラウザだけ） ---- */
+const store = {
+  get(k, d) { try { const v = localStorage.getItem("cicadaHub." + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem("cicadaHub." + k, JSON.stringify(v)); } catch {} },
+};
+
+/* ---- 状態の定義 ---- */
+const ST = {
+  done:     {name:"完了",     mark:"✓", desc:"PROGRESS.json で完了"},
+  partial:  {name:"一部できた", mark:"½", desc:"PROGRESS.json で部分完了"},
+  wip:      {name:"作業中",   mark:"▶", desc:"hub_settings.json で作業中"},
+  review:   {name:"確認待ち", mark:"◆", desc:"試作済みで、採用を持ち主が判断"},
+  hold:     {name:"保留",     mark:"Ⅱ", desc:"持ち主の判断で止めている"},
+  todo:     {name:"未着手",   mark:"○", desc:"記録上まだ始めていない（または対象外）"},
+  unsorted: {name:"未分類・要確認", mark:"？", desc:"101以降の採用未定。根拠の記録なし"},
+};
+const ORDER = ["done","partial","wip","review","hold","todo","unsorted"];
+const stBadge = s => `<span class="st s-${s}"><i>${ST[s].mark}</i>${ST[s].name}</span>`;
+const byId = Object.fromEntries(D.items.map(i => [i.id, i]));
+const secName = Object.fromEntries(D.sections.map(s => [s.key, s.name]));
+
+/* ---- 状態（画面） ---- */
+let picks = store.get("picks", []).filter(id => byId[id]);
+let current = store.get("current", "065");
+let filter = {q:"", st:"all", sec:"all", onlyPicked:false};
+const savePicks = () => store.set("picks", picks);
+const isPicked = id => picks.includes(id);
+function togglePick(id) { picks = isPicked(id) ? picks.filter(x => x !== id) : [...picks, id]; savePicks(); render(); }
+
+/* ---- 名前（仮題） ---- */
+const titleTry = store.get("titleTry", null);
+const TITLE = titleTry || D.settings.title;
+$("#title").textContent = TITLE;
+$("#brandSub").textContent = TITLE.replace(/^蝉Final\s*/, "") + "（仮題）";
+document.title = TITLE + "（仮題）";
+
+/* ---- テーマ ---- */
+const theme = store.get("theme", "dark");
+document.documentElement.dataset.theme = theme;
+$("#themeBtn").onclick = () => {
+  const t = document.documentElement.dataset.theme === "light" ? "dark" : "light";
+  document.documentElement.dataset.theme = t; store.set("theme", t);
+};
+
+const P = D.progress;
+$("#topMeta").textContent = `記録の日付 ${P.date}・観察アプリ v035・データ作成 ${D.generated_at.replace("T"," ").slice(0,16)}`;
+$("#footGen").innerHTML = `データ：${esc(D.git.branch)} @ ${esc(D.git.commit)}<br>作り直し：<code>build_hub_data.py</code>`;
+
+/* ---- 目次 ---- */
+const PAGES = [
+  {id:"home",    ic:"⌂", name:"入口"},
+  {id:"items",   ic:"☰", name:"120案"},
+  {id:"request", ic:"✎", name:"依頼にする", cnt:() => picks.length || ""},
+  {id:"records", ic:"▤", name:"記録と画像"},
+  {id:"names",   ic:"✦", name:"名前の候補"},
+];
+function nav(page) {
+  $("#nav").innerHTML = PAGES.map(p => {
+    const c = p.cnt ? p.cnt() : "";
+    return `<a href="#${p.id}" class="${p.id === page ? "on" : ""}"><span class="ic">${p.ic}</span>${p.name}${c ? `<span class="cnt">${c}</span>` : ""}</a>`;
+  }).join("");
+}
+
+/* ---- 入口 ---- */
+function counts() {
+  const c = Object.fromEntries(ORDER.map(s => [s, 0]));
+  D.items.forEach(i => c[i.status]++);
+  return c;
+}
+function home() {
+  const gd = P.game_direction || {};
+  const c = counts();
+  const exps = (P.experiments || []).filter(e => e.adoption === "未決定");
+  const feats = P.additional_features || [];
+  const latest = D.records.find(r => r.name === "OBSERVATION_STAGE35.md");
+  const verified = P.status === "verified" ? "実装・確認済み" : esc(P.status);
+
+  const mapRows = D.sections.map(s => {
+    const cells = D.items.filter(i => i.section === s.key).map(i =>
+      `<button class="cell ${i.status} ${isPicked(i.id) ? "pick" : ""}" data-open="${i.id}" title="${i.id} ${esc(i.title)}（${ST[i.status].name}）">${i.id}</button>`).join("");
+    return `<div class="sec" title="${esc(s.name)}"><b>${s.key}</b>${esc(s.name)}</div>${cells}`;
+  }).join("");
+
+  return `
+  <div class="grid g3">
+    <section class="panel">
+      <h2><span class="ic">◎</span>いまの状態</h2>
+      <p style="margin:0 0 8px"><b>${esc(P.milestone)}</b></p>
+      <dl class="kv">
+        <dt>段階</dt><dd>第31〜35段階まで ${verified}</dd>
+        <dt>方向性</dt><dd>${esc(gd.owner_intent || "")}</dd>
+        <dt>操作</dt><dd>限定範囲の仮操作（移動・離陸・飛行・着地）は実装済み。キーと速度は仮</dd>
+        <dt>音</dt><dd>持ち主の依頼で保留中</dd>
+      </dl>
+      <p class="small muted" style="margin:8px 0 0">出典：PROGRESS.json・<a href="${esc(D.progress_details_file)}">${esc(P.details)}</a></p>
+    </section>
+    <section class="panel">
+      <h2><span class="ic">◉</span>持ち主の確認待ち <span class="n">${exps.length + 2}</span></h2>
+      <ul class="plain">
+        <li><span class="dot" style="background:var(--review)"></span><span>仮操作（v035）を触って、感触を確かめる</span></li>
+        ${exps.map(e => `<li><span class="dot" style="background:var(--review)"></span><span><button class="link" data-open="${e.id}">${e.id} ${esc(byId[e.id]?.title)}</button><br><span class="small muted">試作済み・採用は未決定</span></span></li>`).join("")}
+        <li><span class="dot" style="background:var(--review)"></span><span>まだ決めていないこと：<span class="small">${(gd.undecided || []).map(esc).join("／")}</span></span></li>
+      </ul>
+    </section>
+    <section class="panel">
+      <h2><span class="ic">→</span>次に優先したいもの</h2>
+      <p style="margin:0 0 8px">${esc(gd.next_candidate || P.next)}</p>
+      <h4 class="small muted" style="margin:10px 0 4px">あなたが選んだ案（このブラウザ内）</h4>
+      ${picks.length ? `<ul class="plain">${picks.slice(0,5).map((id,n) => `<li><span class="idchip">${n+1}</span><button class="link" data-open="${id}">${id} ${esc(byId[id].title)}</button></li>`).join("")}</ul>
+        <p style="margin:8px 0 0"><a class="btn ghost" href="#request">依頼文を確かめる（${picks.length}件）</a></p>`
+        : `<p class="empty">まだ選んでいません。120案の一覧で ☆ を押すと、ここに並びます。</p>`}
+    </section>
+  </div>
+
+  <div class="grid g2">
+    <section class="panel">
+      <h2><span class="ic">▣</span>できたもの<span class="r">第31〜35段階の画面より</span></h2>
+      <div class="feat">
+        <figure style="margin:0"><img class="shot" src="../development/checks/stages31_35/native_final/river_bank_v002.png" alt="川辺の岸"><figcaption class="small muted">岸辺（v035）</figcaption></figure>
+        <figure style="margin:0"><img class="shot" src="../development/checks/stages31_35/native_final/player_flight.png" alt="蝉の仮操作で飛ぶ"><figcaption class="small muted">仮操作で飛ぶ蝉（v035）</figcaption></figure>
+      </div>
+      <ul class="plain" style="margin-top:8px">
+        <li><span class="dot" style="background:var(--done)"></span><span>草原・複数の木・蝉・川・岸・風・落ち葉・写真・タイトル／終了画面</span></li>
+        ${feats.map(f => `<li><span class="dot" style="background:var(--done)"></span><span>${esc(featName(f))}<br><span class="small muted">${esc(f.scope || (f.direct_control ? "直接操作は限定範囲の試作" : ""))}</span></span></li>`).join("")}
+      </ul>
+      <p class="small muted" style="margin:8px 0 0">${latest ? `詳しくは <a href="${esc(latest.file)}">${esc(latest.title)}</a>` : ""}</p>
+    </section>
+    <section class="panel">
+      <h2><span class="ic">▦</span>120案の地図<span class="r">押すと詳細へ</span></h2>
+      <div class="map">${mapRows}</div>
+      <div class="legend">${ORDER.map(s => `${stBadge(s)}<span class="small muted" style="margin-right:6px">${c[s]}</span>`).join("")}</div>
+      <p class="small muted" style="margin:8px 0 0">件数は案ごとの記録の内訳です。ゲーム全体の完成率ではありません。採用の可否と実装の完了も別に扱います。</p>
+    </section>
+  </div>
+
+  <div class="grid g2">
+    <section class="panel">
+      <h2><span class="ic">#</span>番号の見分け方</h2>
+      <dl class="kv">
+        <dt>001〜120</dt><dd>120案（実装候補の番号）。順番にこなす段階ではありません</dd>
+        <dt>第1〜35段階</dt><dd>実際に進めた作業のまとまり。120案の番号とは別</dd>
+        <dt>v7</dt><dd>蝉モデルの版（Blender）</dd>
+        <dt>v035</dt><dd>観察アプリの版（Godot）</dd>
+      </dl>
+    </section>
+    <section class="panel">
+      <h2><span class="ic">↺</span>最近の記録<span class="r">git の履歴（データ作成時）</span></h2>
+      <ul class="plain log">${D.git.recent.slice(0,6).map(l => `<li><span class="d">${esc(l.date)}</span><span class="h">${esc(l.hash)}</span><span>${esc(l.subject)}</span></li>`).join("")}</ul>
+    </section>
+  </div>`;
+}
+function featName(f) {
+  return ({falling_leaves:"落ち葉（第14段階）", river_prototype:"小川の試作 v001", riverside_v035:"川辺の観察 v035（第31〜35段階）"})[f.id] || f.id;
+}
+
+/* ---- 120案 ---- */
+function matches(i) {
+  if (filter.st !== "all" && i.status !== filter.st) return false;
+  if (filter.sec !== "all" && i.section !== filter.sec) return false;
+  if (filter.onlyPicked && !isPicked(i.id)) return false;
+  const q = filter.q.trim();
+  if (q) {
+    const hay = `${i.id} ${i.title} ${i.done_when} ${i.scope || ""}`;
+    return q.split(/\s+/).every(w => hay.includes(w));
+  }
+  return true;
+}
+function items() {
+  const list = D.items.filter(matches);
+  const c = counts();
+  return `
+  <div class="withdetail">
+    <div>
+      <div class="filters">
+        <input type="search" id="q" placeholder="番号や言葉で探す（例：木、風、065）" value="${esc(filter.q)}">
+        <select class="chip" id="secSel"><option value="all">すべての区分</option>${D.sections.map(s => `<option value="${s.key}" ${filter.sec === s.key ? "selected" : ""}>${s.key}. ${esc(s.name)}</option>`).join("")}</select>
+      </div>
+      <div class="filters">
+        <button class="chip ${filter.st === "all" ? "on" : ""}" data-st="all">すべて 120</button>
+        ${ORDER.map(s => `<button class="chip ${filter.st === s ? "on" : ""}" data-st="${s}">${ST[s].mark} ${ST[s].name} ${c[s]}</button>`).join("")}
+        <button class="chip ${filter.onlyPicked ? "on" : ""}" id="onlyPicked">☆ 選んだ案だけ ${picks.length}</button>
+      </div>
+      <p class="small muted" style="margin:0 0 8px">${list.length}件を表示。☆で優先したい案を選ぶと「依頼にする」へ並びます（このブラウザ内だけの印）。</p>
+      <ul class="rows">${list.map(i => `
+        <li class="row ${i.id === current ? "sel" : ""}" data-open="${i.id}">
+          <button class="pickbtn ${isPicked(i.id) ? "on" : ""}" data-pick="${i.id}" title="優先したい案として選ぶ" aria-pressed="${isPicked(i.id)}">${isPicked(i.id) ? "★" : "☆"}</button>
+          <span class="idchip">${i.id}</span>
+          <span class="t">${md(i.title)}<small>${i.section}. ${esc(secName[i.section])}</small></span>
+          ${stBadge(i.status)}
+        </li>`).join("") || `<li class="empty">当てはまる案がありません。</li>`}
+      </ul>
+    </div>
+    <aside class="panel detail" id="detail">${detail(byId[current] || D.items[0])}</aside>
+  </div>`;
+}
+function detail(i) {
+  const recs = [...new Set([...(i.extra_links || []), ...(i.records || [])])];
+  const recItems = recs.map(f => {
+    const r = D.records.find(r => r.file === f);
+    if (r) return {kind:"doc", file:f, title:r.title, image:r.image};
+    if (/\.(png|jpe?g|gif|webp)$/i.test(f)) return {kind:"img", file:f};
+    return {kind:"doc", file:f, title:f.split("/").pop()};
+  });
+  const img = recItems.find(r => r.kind === "img")?.file || recItems.find(r => r.image)?.image;
+  const remaining = {
+    done: "完成条件までの記録あり。改良の余地は記録を参照。",
+    partial: "上の「今できている範囲」以外の完成条件が残り。詳しくは記録を確認。",
+    wip: "作業中。終わったら PROGRESS.json に記録されます。",
+    review: "試作はあり。採用するかどうかは持ち主の判断待ち。",
+    hold: "保留中。再開の依頼があるまで進めません。",
+    todo: "完成条件のすべて。",
+    unsorted: "採用するか未定。まず採否を決める必要があります。",
+  }[i.status];
+  return `
+    <div class="idchip">${i.id}・${i.section}. ${esc(secName[i.section])}</div>
+    <h3>${md(i.title)}</h3>
+    <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center">${stBadge(i.status)}
+      ${i.adoption ? `<span class="st s-review"><i>◆</i>採用：${esc(i.adoption)}</span>` : ""}
+      <button class="btn ${isPicked(i.id) ? "" : "ghost"}" data-pick="${i.id}">${isPicked(i.id) ? "★ 選択中（外す）" : "☆ 優先したい案に選ぶ"}</button>
+    </div>
+    <h4>何を作るか（完成条件）</h4><p>${md(i.done_when)}</p>
+    <h4>今できている範囲</h4><p>${i.scope ? md(i.scope) : `<span class="muted">${i.status === "done" || i.status === "partial" ? "範囲のメモは記録なし。記録を確認してください。" : "まだありません。"}</span>`}</p>
+    <h4>残り</h4><p>${esc(remaining)}</p>
+    <h4>必要な前提</h4>${i.prerequisites.length ? `<ul>${i.prerequisites.map(p => `<li>${md(p)}</li>`).join("")}</ul>` : `<p class="muted">記録なし（要確認）</p>`}
+    <h4>記録と画像</h4>
+    ${recItems.length ? `<ul>${recItems.map(r => `<li><a href="${esc(r.file)}">${esc(r.kind === "img" ? "画像：" + r.file.split("/").pop() : r.title)}</a></li>`).join("")}</ul>` : `<p class="muted">関連する記録は見つかりませんでした。</p>`}
+    ${img ? `<a href="${esc(img)}"><img class="shot" src="${esc(img)}" alt="${esc(i.id)} に関連する画像" loading="lazy"></a>` : ""}
+    <p class="small muted" style="margin-top:10px">状態の根拠：${esc(i.status_source)}<br>記録は本文の番号から自動で拾ったものを含みます（取りこぼし・誤りがあり得ます）。</p>`;
+}
+
+/* ---- 依頼にする ---- */
+function requestText() {
+  if (!picks.length) return "";
+  const lines = [
+    `蝉Finalの120案から、次の${picks.length}件を、この順で進めてください。`,
+    "",
+    "始める前に AGENTS.md・HANDOFF.md 冒頭・docs/development/PROGRESS.json を読み、最新の状態と下の内容が合っているか確かめてください。",
+    "前提が足りない案や、すでにできている範囲があれば、着手前に教えてください。番号は120案の番号で、段階の番号ではありません。",
+    "",
+  ];
+  picks.forEach((id, n) => {
+    const i = byId[id];
+    lines.push(`${n + 1}. 【${id}】${i.title}（いまの状態：${ST[i.status].name}）`);
+    lines.push(`   完成条件：${i.done_when}`);
+    if (i.scope) lines.push(`   今できている範囲：${i.scope}`);
+    if (i.prerequisites.length) lines.push(`   前提：${i.prerequisites.join("／")}`);
+    lines.push("");
+  });
+  lines.push("終わったら、完了・一部完了を PROGRESS.json に記録し、HANDOFF.md を更新してください。");
+  lines.push(`（この依頼文は「${TITLE}」の画面で ${new Date().toLocaleDateString("ja-JP")} に作成。選択はブラウザ内の印で、共有ファイルは変わっていません）`);
+  return lines.join("\n");
+}
+function request() {
+  const warn = picks.filter(id => ["done","hold","unsorted","review"].includes(byId[id].status));
+  return `
+  <div class="grid g2">
+    <section class="panel">
+      <h2><span class="ic">☆</span>選んだ案と順番 <span class="n">${picks.length}</span></h2>
+      ${picks.length ? `<ol class="picklist">${picks.map((id, n) => `
+        <li><span class="idchip">${id}</span><span><button class="link" data-open="${id}">${md(byId[id].title)}</button><br>${stBadge(byId[id].status)}</span>
+          <span class="ops"><button data-mv="${n}:-1" title="上へ">↑</button><button data-mv="${n}:1" title="下へ">↓</button><button data-pick="${id}" title="外す">×</button></span></li>`).join("")}</ol>
+        <p style="margin:10px 0 0"><button class="btn ghost" id="clearPicks">選択をすべて外す</button></p>`
+        : `<p class="empty">まだ選んでいません。<a href="#items">120案の一覧</a>や入口の地図から ☆ を押してください。</p>`}
+      ${warn.length ? `<div class="note warn">${warn.map(id => `${id}は「${ST[byId[id].status].name}」`).join("、")}です。順番を飛ばして頼む前に、前提と状態を確かめてください。</div>` : ""}
+      <div class="note">
+        <b>この選択はどこに残る？</b><br>
+        ・このブラウザの中（localStorage）だけに残り、再読込しても消えません。<br>
+        ・別のブラウザ・別のMac・GitHub・PROGRESS.json には<b>反映されません</b>。☆を付けても進捗の記録は変わりません。<br>
+        ・AIへ伝えるときは、右の依頼文をコピーしてCodexやClaudeに送ってください。
+      </div>
+    </section>
+    <section class="panel">
+      <h2><span class="ic">✎</span>AIへの依頼文<span class="r">コピーして送る</span></h2>
+      <textarea id="reqText" readonly placeholder="案を選ぶと、ここに依頼文ができます。">${esc(requestText())}</textarea>
+      <p style="margin:8px 0 0; display:flex; gap:8px; align-items:center"><button class="btn" id="copyBtn" ${picks.length ? "" : "disabled"}>依頼文をコピー</button><span class="small muted" id="copyMsg"></span></p>
+    </section>
+  </div>`;
+}
+
+/* ---- 記録 ---- */
+function records() {
+  return `
+  <p class="muted small" style="margin:0 0 10px">docs/development の段階記録（第1〜35段階の記録と試作のメモ）。新しいものが先頭。画像は記録の中の最初の1枚です。</p>
+  <div class="cards">${[...D.records].reverse().map(r => `
+    <a class="card" href="${esc(r.file)}">
+      ${r.image ? `<img class="shot" src="${esc(r.image)}" alt="" loading="lazy">` : `<div class="ph">画像なし</div>`}
+      <b>${esc(r.title)}</b><span class="small muted">${esc(r.name)}</span>
+    </a>`).join("")}
+  </div>`;
+}
+
+/* ---- 名前 ---- */
+function names() {
+  return `
+  <section class="panel" style="max-width:760px">
+    <h2><span class="ic">✦</span>画面の名前は未決定です</h2>
+    <p style="margin:0 0 10px">持ち主が選ぶまで「${esc(D.settings.title)}」を仮題として使っています。下の「試しに表示」は、このブラウザでの見え方を変えるだけです。</p>
+    <ul class="plain">${D.settings.title_candidates.map((c, n) => `
+      <li><span class="idchip" style="margin-top:2px">${n + 1}</span><span style="flex:1"><b>${esc(c.name)}</b>${c.name === D.settings.title ? ' <span class="prov">いまの仮題</span>' : ""}<br><span class="small muted">${esc(c.note)}</span></span>
+        <button class="btn ${TITLE === c.name ? "" : "ghost"}" data-title="${esc(c.name)}">${TITLE === c.name ? "表示中" : "試しに表示"}</button></li>`).join("")}
+    </ul>
+    <div class="note">決まったら <code>docs/progress_hub/hub_settings.json</code> の <code>title</code> を書き換え、<code>title_is_provisional</code> を <code>false</code> にして、<code>build_hub_data.py</code> を実行します。</div>
+  </section>`;
+}
+
+/* ---- 描画と操作 ---- */
+const VIEWS = {home, items, request, records, names};
+function page() { const h = location.hash.slice(1); return VIEWS[h] ? h : "home"; }
+function render() {
+  const p = page();
+  nav(p);
+  $("#provBadge").hidden = !D.settings.title_is_provisional;
+  $("#view").innerHTML = VIEWS[p]();
+  if (p === "items") {
+    const q = $("#q");
+    q.oninput = () => { filter.q = q.value; const pos = q.selectionStart; render(); const nq = $("#q"); nq.focus(); nq.setSelectionRange(pos, pos); };
+    $("#secSel").onchange = e => { filter.sec = e.target.value; render(); };
+    $("#onlyPicked").onclick = () => { filter.onlyPicked = !filter.onlyPicked; render(); };
+  }
+  if (p === "request" && $("#copyBtn")) {
+    $("#copyBtn").onclick = async () => {
+      const t = $("#reqText");
+      try { await navigator.clipboard.writeText(t.value); }
+      catch { t.select(); document.execCommand("copy"); }
+      $("#copyMsg").textContent = "コピーしました。AIへの依頼欄に貼り付けてください。";
+    };
+    const clr = $("#clearPicks"); if (clr) clr.onclick = () => { picks = []; savePicks(); render(); };
+  }
+}
+document.addEventListener("click", e => {
+  const pk = e.target.closest("[data-pick]");
+  if (pk) { e.stopPropagation(); togglePick(pk.dataset.pick); return; }
+  const mv = e.target.closest("[data-mv]");
+  if (mv) { const [n, d] = mv.dataset.mv.split(":").map(Number); const m = n + d;
+    if (m >= 0 && m < picks.length) { [picks[n], picks[m]] = [picks[m], picks[n]]; savePicks(); render(); } return; }
+  const st = e.target.closest("[data-st]");
+  if (st) { filter.st = st.dataset.st; render(); return; }
+  const tt = e.target.closest("[data-title]");
+  if (tt) { store.set("titleTry", tt.dataset.title === D.settings.title ? null : tt.dataset.title); location.reload(); return; }
+  const op = e.target.closest("[data-open]");
+  if (op) {
+    current = op.dataset.open; store.set("current", current);
+    if (page() !== "items") { location.hash = "items"; }
+    else { render(); if (matchMedia("(max-width:1180px)").matches) $("#detail").scrollIntoView({behavior:"smooth"}); }
+  }
+});
+window.addEventListener("hashchange", () => { render(); window.scrollTo(0, 0); });
+render();
+</script>
+</body>
+</html>
