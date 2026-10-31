@@ -3,6 +3,11 @@
 > 起動：`/Users/mizumori/SemiFinal/builds/macOS/v035-r1/SemiFinal_Observation_v035_r1.app`。詳細→川で比較。詳細→観察の下の方のチェックから、仮の蝉操作も試せる（WASD/矢印、J離着陸、E/Q上下）。歩行アニメは仮、限定範囲で、本編のルールは未確定。
 > 操作40・統合60・既存58・平行移動21項目、33骨7動作、appのMacBook screen1表示と実キーを確認。前面60／背面12fpsへ抑制。macOSの最小化判定と復帰の全工程は未確認、記録へ明記。試験appは終了。旧版・原本は保持、音は保留。ブランチ `codex/observation-stages31-35`。
 
+> **進捗HTMLの最初の雛型（2026-10-31、Claudeクラウド）**
+> `docs/progress_hub/index.html` をFinderで開く（サーバー不要）。仮題「蝉Final 制作の地図」、名前は未決定。入口・120案（検索・絞り込み・詳細）・依頼文のコピー・記録と画像・名前の候補。
+> 完了・一部は既存の `PROGRESS.json` だけが正。`python3 docs/progress_hub/build_hub_data.py` で `hub_data.js` を作り直す。作業中・保留・前提・仮題は `hub_settings.json`。☆の選択はブラウザ内だけで共有ファイルは変わらない。
+> クラウドのChromiumで表示・操作・明暗・スマホ幅を確認（[README](docs/progress_hub/README.md)・screenshots）。Mac実機のブラウザは未確認。道のり・工程表・設計など残りの画面は未実装。ブランチ `claude/happy-newton-enz45f`。
+
 > **進捗HTMLの雛型をClaudeクラウドへ依頼する準備（2026-10-31）**
 > 持ち主は手動のクラウドセッションで最初の雛型を作る方針。Codexは [依頼文と名前候補](docs/development/requests/PROGRESS_HUB_CLOUD.md)、`docs/progress_hub_reference/` のデザイン参考をGitHubへ保存済み（準備コミット `c416dbe`）。最新進捗は既存PROGRESS.jsonとSTAGE35を参照。HTML雛型は未実装、依頼の送信は持ち主が行う。名前は未決定で「蝉Final 制作の地図」が仮題。Claudeの担当は新しい `docs/progress_hub/` の画面・更新方法で、Godot/Blenderの制作とは分ける。
 

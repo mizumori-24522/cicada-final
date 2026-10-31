@@ -1,0 +1,58 @@
+{
+  "_about": "進捗画面だけの補足設定。完了・一部完了はここに書かない（docs/development/PROGRESS.json だけが正）。編集後は python3 docs/progress_hub/build_hub_data.py を実行する。",
+  "title": "蝉Final 制作の地図",
+  "title_is_provisional": true,
+  "title_candidates": [
+    {"name": "蝉Final 制作の地図", "note": "現在地と、次に選ぶ道が分かる（Codexのおすすめ）"},
+    {"name": "蝉Final 制作の入口", "note": "既存の試作名を引き継ぎ、資料もまとめて見る"},
+    {"name": "蝉Final 開発ボード", "note": "優先・作業中・できた、が分かりやすい"},
+    {"name": "蝉Final 制作ノート", "note": "記録と振り返りを大事にする、やわらかい名前"},
+    {"name": "蝉Final 進み具合", "note": "初めて見ても役目が伝わる、率直な名前"}
+  ],
+  "in_progress": {
+    "_about": "作業中の案だけを書く。始めたら追加し、終わったらPROGRESS.jsonへ完了・一部を書いてここから消す。",
+    "items": {}
+  },
+  "on_hold": {
+    "_about": "持ち主の判断で止めている案。PROGRESS.jsonの完了・一部と重ならないこと（重なるとスクリプトが止まる）。",
+    "items": {
+      "051": "鳴き声の導入は持ち主の依頼で保留（PROGRESS.json の audio_status）",
+      "052": "鳴き声の導入は持ち主の依頼で保留（PROGRESS.json の audio_status）",
+      "053": "鳴き声の導入は持ち主の依頼で保留（PROGRESS.json の audio_status）",
+      "054": "鳴き声の導入は持ち主の依頼で保留（PROGRESS.json の audio_status）",
+      "055": "鳴き声の導入は持ち主の依頼で保留（PROGRESS.json の audio_status）",
+      "056": "鳴き声の導入は持ち主の依頼で保留（PROGRESS.json の audio_status）",
+      "057": "鳴き声の導入は持ち主の依頼で保留（PROGRESS.json の audio_status）",
+      "058": "鳴き声の導入は持ち主の依頼で保留（PROGRESS.json の audio_status）",
+      "059": "鳴き声の導入は持ち主の依頼で保留（PROGRESS.json の audio_status）",
+      "060": "鳴き声の導入は持ち主の依頼で保留（PROGRESS.json の audio_status）"
+    }
+  },
+  "prerequisites": {
+    "_about": "番号ごとの前提。分かっているものだけ。書いていない案は画面で『記録なし（要確認）』と出る。",
+    "items": {
+      "051": ["音の再開を持ち主が依頼すること（docs/audio/README.md）"],
+      "052": ["音の再開を持ち主が依頼すること（docs/audio/README.md）"],
+      "053": ["音の再開を持ち主が依頼すること（docs/audio/README.md）"],
+      "062": ["環境音の部分は音の再開待ち"],
+      "065": ["音の反応は音の再開待ち"],
+      "078": ["音量の保存は音の再開待ち"],
+      "026": ["033の注視点を配置位置へ合わせる処理を先に（120案の計画メモ）"],
+      "031": ["見上げの確認は木を入れてから（024）"],
+      "101": ["遊びの採否は持ち主が試してから決める"],
+      "108": ["遊びの採否は持ち主が試してから決める"],
+      "120": ["作品の結末・本編の採用は未決定。持ち主の確認が必要"]
+    }
+  },
+  "links": {
+    "_about": "番号ごとに手で足したい記録・画像（リポジトリのルートからの相対パス）。自動で見つけた記録に追加される。",
+    "items": {
+      "120": ["docs/development/OBSERVATION_STAGE30.md", "docs/development/checks/stages27_30/native/title.png"],
+      "111": ["docs/development/OBSERVATION_STAGE27.md"],
+      "112": ["docs/development/OBSERVATION_STAGE28.md"],
+      "115": ["docs/development/OBSERVATION_STAGE29.md"],
+      "101": ["docs/development/OBSERVATION_STAGE21.md"],
+      "108": ["docs/development/OBSERVATION_STAGE25.md"]
+    }
+  }
+}
