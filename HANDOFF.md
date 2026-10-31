@@ -1,3 +1,6 @@
+> **進捗画面PR #1の確認準備（2026-10-31）**
+> Claudeの雛型は `claude/happy-newton-enz45f`／[PR #1](https://github.com/mizumori-24522/cicada-final/pull/1) に保存済み、まだmain未統合。Codexは `cicada-final-worktrees/progress-hub-review` に確認用コピーを取り込み、120案とPROGRESSの完了・部分完了の一致、変換スクリプトの実行を確認。Macブラウザの操作検証は別途。GitHub Desktopへ本体を登録。持ち主の依頼で元の `docs/試作/` 資料もGit管理へ追加。データ確認はコード全体のレビュー完了を意味しない。
+
 > **最新：第31〜35段階／川辺の観察 v035（2026-10-31）**
 > 実装 `c552818` をmainへ統合し、普段の作業先で取り込み・構造を確認。中断から再開し、川の統合・岸v002・水深の色・岸草の風・川辺の蝉・Mac版まで実装・検証。[使い方・画像・検証・残る点](docs/development/OBSERVATION_STAGE35.md)。
 > 起動：`/Users/mizumori/SemiFinal/builds/macOS/v035-r1/SemiFinal_Observation_v035_r1.app`。詳細→川で比較。詳細→観察の下の方のチェックから、仮の蝉操作も試せる（WASD/矢印、J離着陸、E/Q上下）。歩行アニメは仮、限定範囲で、本編のルールは未確定。
