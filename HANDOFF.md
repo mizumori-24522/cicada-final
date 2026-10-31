@@ -1,3 +1,8 @@
+> **進捗画面の全体改修：図鑑型の1画面（2026-10-31、Claudeクラウド）**
+> 持ち主が図鑑型を選び、`docs/progress_hub/index.html` を縦スクロールなしの1画面へ作り直した。基準は6K 32インチ（3008×1692）、MacBook（1440×900）でも同じ配置。左＝いまの状態とあなたの番（試し方・採用／見送り）、中央＝120案の図鑑（完了・一部は実際の確認画像、これからは線画）、右＝詳細と依頼トレイ、下＝第1〜35段階の歩み（記録を画面内で読める）。
+> 完了・一部は引き続き `PROGRESS.json` だけが正。案ごとの画像は `item_media.json`（Claudeが確認画像を見て72案に割り当て）。`build_hub_data.py` が縮小画像 `thumbs/`（約14MB）と記録の本文 `hub_records.js` も作る。`--check` で作り直し忘れを確認できる。
+> クラウドのChromiumで4つの画面サイズと操作を確認（[README](docs/progress_hub/README.md)・screenshots）。Mac実機・6Kモニターでの表示は未確認。ワールドマップ型は未着手。改修中はCodexが `docs/progress_hub/` を触らない前提で進めた。
+
 > **進捗画面を本体へ統合（2026-10-31）**
 > 持ち主の依頼でClaudeのPR #1をmainへ統合。開く場所は `docs/progress_hub/index.html`。Gitの図解は `docs/guides/git/`。ホームの確認用エイリアスは本体へ付け替える。データ整合性は確認済み、Macブラウザの表示操作は未確認。
 

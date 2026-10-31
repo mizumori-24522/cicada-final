@@ -3,11 +3,26 @@
   "title": "蝉Final 制作の地図",
   "title_is_provisional": true,
   "title_candidates": [
-    {"name": "蝉Final 制作の地図", "note": "現在地と、次に選ぶ道が分かる（Codexのおすすめ）"},
-    {"name": "蝉Final 制作の入口", "note": "既存の試作名を引き継ぎ、資料もまとめて見る"},
-    {"name": "蝉Final 開発ボード", "note": "優先・作業中・できた、が分かりやすい"},
-    {"name": "蝉Final 制作ノート", "note": "記録と振り返りを大事にする、やわらかい名前"},
-    {"name": "蝉Final 進み具合", "note": "初めて見ても役目が伝わる、率直な名前"}
+    {
+      "name": "蝉Final 制作の地図",
+      "note": "現在地と、次に選ぶ道が分かる（Codexのおすすめ）"
+    },
+    {
+      "name": "蝉Final 制作の入口",
+      "note": "既存の試作名を引き継ぎ、資料もまとめて見る"
+    },
+    {
+      "name": "蝉Final 開発ボード",
+      "note": "優先・作業中・できた、が分かりやすい"
+    },
+    {
+      "name": "蝉Final 制作ノート",
+      "note": "記録と振り返りを大事にする、やわらかい名前"
+    },
+    {
+      "name": "蝉Final 進み具合",
+      "note": "初めて見ても役目が伝わる、率直な名前"
+    }
   ],
   "in_progress": {
     "_about": "作業中の案だけを書く。始めたら追加し、終わったらPROGRESS.jsonへ完了・一部を書いてここから消す。",
@@ -31,28 +46,80 @@
   "prerequisites": {
     "_about": "番号ごとの前提。分かっているものだけ。書いていない案は画面で『記録なし（要確認）』と出る。",
     "items": {
-      "051": ["音の再開を持ち主が依頼すること（docs/audio/README.md）"],
-      "052": ["音の再開を持ち主が依頼すること（docs/audio/README.md）"],
-      "053": ["音の再開を持ち主が依頼すること（docs/audio/README.md）"],
-      "062": ["環境音の部分は音の再開待ち"],
-      "065": ["音の反応は音の再開待ち"],
-      "078": ["音量の保存は音の再開待ち"],
-      "026": ["033の注視点を配置位置へ合わせる処理を先に（120案の計画メモ）"],
-      "031": ["見上げの確認は木を入れてから（024）"],
-      "101": ["遊びの採否は持ち主が試してから決める"],
-      "108": ["遊びの採否は持ち主が試してから決める"],
-      "120": ["作品の結末・本編の採用は未決定。持ち主の確認が必要"]
+      "051": [
+        "音の再開を持ち主が依頼すること（docs/audio/README.md）"
+      ],
+      "052": [
+        "音の再開を持ち主が依頼すること（docs/audio/README.md）"
+      ],
+      "053": [
+        "音の再開を持ち主が依頼すること（docs/audio/README.md）"
+      ],
+      "062": [
+        "環境音の部分は音の再開待ち"
+      ],
+      "065": [
+        "音の反応は音の再開待ち"
+      ],
+      "078": [
+        "音量の保存は音の再開待ち"
+      ],
+      "026": [
+        "033の注視点を配置位置へ合わせる処理を先に（120案の計画メモ）"
+      ],
+      "031": [
+        "見上げの確認は木を入れてから（024）"
+      ],
+      "101": [
+        "遊びの採否は持ち主が試してから決める"
+      ],
+      "108": [
+        "遊びの採否は持ち主が試してから決める"
+      ],
+      "120": [
+        "作品の結末・本編の採用は未決定。持ち主の確認が必要"
+      ]
     }
   },
   "links": {
     "_about": "番号ごとに手で足したい記録・画像（リポジトリのルートからの相対パス）。自動で見つけた記録に追加される。",
     "items": {
-      "120": ["docs/development/OBSERVATION_STAGE30.md", "docs/development/checks/stages27_30/native/title.png"],
-      "111": ["docs/development/OBSERVATION_STAGE27.md"],
-      "112": ["docs/development/OBSERVATION_STAGE28.md"],
-      "115": ["docs/development/OBSERVATION_STAGE29.md"],
-      "101": ["docs/development/OBSERVATION_STAGE21.md"],
-      "108": ["docs/development/OBSERVATION_STAGE25.md"]
+      "120": [
+        "docs/development/OBSERVATION_STAGE30.md",
+        "docs/development/checks/stages27_30/native/title.png"
+      ],
+      "111": [
+        "docs/development/OBSERVATION_STAGE27.md"
+      ],
+      "112": [
+        "docs/development/OBSERVATION_STAGE28.md"
+      ],
+      "115": [
+        "docs/development/OBSERVATION_STAGE29.md"
+      ],
+      "101": [
+        "docs/development/OBSERVATION_STAGE21.md"
+      ],
+      "108": [
+        "docs/development/OBSERVATION_STAGE25.md"
+      ]
+    }
+  },
+  "owner_turn": {
+    "_about": "「あなたの番」の補足。PROGRESS.json の experiments で採用が未決定の案は自動で並ぶので、ここでは試し方と画像だけを足す。key の項目は案番号の無い確認ごと。",
+    "extra": [
+      {
+        "key": "pilot",
+        "title": "仮操作（v035）を触って、感触を確かめる",
+        "how": "v035のアプリ→詳細→観察の下の方「蝉を操作する（小さな試作）」をON。WASD／矢印で移動、Jで離陸・着地、E／Qで上下",
+        "image": "docs/development/checks/stages31_35/native_final/pilot_ui.png",
+        "record": "OBSERVATION_STAGE35.md"
+      }
+    ],
+    "how": {
+      "101": "詳細→観察→「3分の見守りを始める」。Spaceで停止・再開",
+      "108": "記録タブで写真を一枚選び、観察→「今日はここまで」",
+      "120": "タイトル→観察をはじめる→観察→「今日はここまで」で終了画面へ"
     }
   }
 }

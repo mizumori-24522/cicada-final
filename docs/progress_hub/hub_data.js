@@ -1,7 +1,9 @@
 // 自動生成ファイル。手で編集しない。
 // 作り直し: python3 docs/progress_hub/build_hub_data.py
 window.HUB_DATA = {
- "generated_at": "2026-10-31T09:00+00:00",
+ "fingerprint": "66cc1ef43984efd9",
+ "generated_at": "2026-10-31T11:44+00:00",
+ "thumbnail_mode": "pillow",
  "settings": {
   "title": "蝉Final 制作の地図",
   "title_is_provisional": true,
@@ -133,7 +135,7 @@ window.HUB_DATA = {
   },
   "main_integrated": true
  },
- "progress_details_file": "../development/OBSERVATION_STAGE35.md",
+ "progress_details": "OBSERVATION_STAGE35.md",
  "sections": [
   {
    "key": "A",
@@ -221,9 +223,12 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE1.md"
+    "OBSERVATION_STAGE1.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE1.md"
+   ],
+   "media": []
   },
   {
    "id": "002",
@@ -237,9 +242,27 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE1.md"
+    "OBSERVATION_STAGE1.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE1.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/viewer_baseline_v001__1_Idle.jpg",
+     "m": "thumbs/m/viewer_baseline_v001__1_Idle.jpg",
+     "orig": "../development/checks/viewer_baseline_v001/1_Idle.png",
+     "anim": false,
+     "name": "1_Idle.png"
+    },
+    {
+     "s": "thumbs/s/viewer_baseline_v001__3_Fly.jpg",
+     "m": "thumbs/m/viewer_baseline_v001__3_Fly.jpg",
+     "orig": "../development/checks/viewer_baseline_v001/3_Fly.png",
+     "anim": false,
+     "name": "3_Fly.png"
+    }
+   ]
   },
   {
    "id": "003",
@@ -253,9 +276,12 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE1.md"
+    "OBSERVATION_STAGE1.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE1.md"
+   ],
+   "media": []
   },
   {
    "id": "004",
@@ -269,9 +295,20 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE1.md"
+    "OBSERVATION_STAGE1.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE1.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage2_blender__overview_v002.jpg",
+     "m": "thumbs/m/stage2_blender__overview_v002.jpg",
+     "orig": "../development/checks/stage2_blender/overview_v002.png",
+     "anim": false,
+     "name": "overview_v002.png"
+    }
+   ]
   },
   {
    "id": "005",
@@ -285,9 +322,20 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE1.md"
+    "OBSERVATION_STAGE1.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE1.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/godot_observation_v001__closeup.jpg",
+     "m": "thumbs/m/godot_observation_v001__closeup.jpg",
+     "orig": "../development/checks/godot_observation_v001/closeup.png",
+     "anim": false,
+     "name": "closeup.png"
+    }
+   ]
   },
   {
    "id": "006",
@@ -301,9 +349,20 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE1.md"
+    "OBSERVATION_STAGE1.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE1.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/godot_observation_v001__overview.jpg",
+     "m": "thumbs/m/godot_observation_v001__overview.jpg",
+     "orig": "../development/checks/godot_observation_v001/overview.png",
+     "anim": false,
+     "name": "overview.png"
+    }
+   ]
   },
   {
    "id": "007",
@@ -317,10 +376,29 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE1.md",
-    "../development/OBSERVATION_STAGE2.md"
+    "OBSERVATION_STAGE1.md",
+    "OBSERVATION_STAGE2.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE1.md",
+    "OBSERVATION_STAGE2.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage8_godot__trunk_new_noon.jpg",
+     "m": "thumbs/m/stage8_godot__trunk_new_noon.jpg",
+     "orig": "../development/checks/stage8_godot/trunk_new_noon.png",
+     "anim": false,
+     "name": "trunk_new_noon.png"
+    },
+    {
+     "s": "thumbs/s/stage9_godot__closeup_new_noon.jpg",
+     "m": "thumbs/m/stage9_godot__closeup_new_noon.jpg",
+     "orig": "../development/checks/stage9_godot/closeup_new_noon.png",
+     "anim": false,
+     "name": "closeup_new_noon.png"
+    }
+   ]
   },
   {
    "id": "008",
@@ -334,9 +412,12 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE1.md"
+    "OBSERVATION_STAGE1.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE1.md"
+   ],
+   "media": []
   },
   {
    "id": "009",
@@ -350,9 +431,12 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE1.md"
+    "OBSERVATION_STAGE1.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE1.md"
+   ],
+   "media": []
   },
   {
    "id": "010",
@@ -366,9 +450,12 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE1.md"
+    "OBSERVATION_STAGE1.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE1.md"
+   ],
+   "media": []
   },
   {
    "id": "011",
@@ -382,11 +469,24 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE2.md",
-    "../development/OBSERVATION_STAGE6.md",
-    "../development/OBSERVATION_STAGE8.md"
+    "OBSERVATION_STAGE2.md",
+    "OBSERVATION_STAGE6.md",
+    "OBSERVATION_STAGE8.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE2.md",
+    "OBSERVATION_STAGE6.md",
+    "OBSERVATION_STAGE8.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage8_godot__tree_parts_comparison.jpg",
+     "m": "thumbs/m/stage8_godot__tree_parts_comparison.jpg",
+     "orig": "../development/checks/stage8_godot/tree_parts_comparison.png",
+     "anim": false,
+     "name": "tree_parts_comparison.png"
+    }
+   ]
   },
   {
    "id": "012",
@@ -400,9 +500,27 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE2.md"
+    "OBSERVATION_STAGE2.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE2.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage8_godot__02_new_all.jpg",
+     "m": "thumbs/m/stage8_godot__02_new_all.jpg",
+     "orig": "../development/checks/stage8_godot/02_new_all.png",
+     "anim": false,
+     "name": "02_new_all.png"
+    },
+    {
+     "s": "thumbs/s/stage8_godot__12_legacy_all.jpg",
+     "m": "thumbs/m/stage8_godot__12_legacy_all.jpg",
+     "orig": "../development/checks/stage8_godot/12_legacy_all.png",
+     "anim": false,
+     "name": "12_legacy_all.png"
+    }
+   ]
   },
   {
    "id": "013",
@@ -416,10 +534,22 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE2.md",
-    "../development/OBSERVATION_STAGE10.md"
+    "OBSERVATION_STAGE2.md",
+    "OBSERVATION_STAGE10.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE2.md",
+    "OBSERVATION_STAGE10.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage10_godot__detail_near_comparison.jpg",
+     "m": "thumbs/m/stage10_godot__detail_near_comparison.jpg",
+     "orig": "../development/checks/stage10_godot/detail_near_comparison.png",
+     "anim": false,
+     "name": "detail_near_comparison.png"
+    }
+   ]
   },
   {
    "id": "014",
@@ -433,10 +563,29 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE2.md",
-    "../development/OBSERVATION_STAGE10.md"
+    "OBSERVATION_STAGE2.md",
+    "OBSERVATION_STAGE10.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE2.md",
+    "OBSERVATION_STAGE10.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage10_godot__overview_comparison.jpg",
+     "m": "thumbs/m/stage10_godot__overview_comparison.jpg",
+     "orig": "../development/checks/stage10_godot/overview_comparison.png",
+     "anim": false,
+     "name": "overview_comparison.png"
+    },
+    {
+     "s": "thumbs/s/stage10_godot__upward_near.jpg",
+     "m": "thumbs/m/stage10_godot__upward_near.jpg",
+     "orig": "../development/checks/stage10_godot/upward_near.png",
+     "anim": false,
+     "name": "upward_near.png"
+    }
+   ]
   },
   {
    "id": "015",
@@ -450,12 +599,33 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE2.md",
-    "../development/OBSERVATION_STAGE8.md",
-    "../development/OBSERVATION_STAGE10.md",
-    "../development/OBSERVATION_STAGE12.md"
+    "OBSERVATION_STAGE2.md",
+    "OBSERVATION_STAGE8.md",
+    "OBSERVATION_STAGE10.md",
+    "OBSERVATION_STAGE12.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE2.md",
+    "OBSERVATION_STAGE8.md",
+    "OBSERVATION_STAGE10.md",
+    "OBSERVATION_STAGE12.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage12_godot__trunk_comparison.jpg",
+     "m": "thumbs/m/stage12_godot__trunk_comparison.jpg",
+     "orig": "../development/checks/stage12_godot/trunk_comparison.png",
+     "anim": false,
+     "name": "trunk_comparison.png"
+    },
+    {
+     "s": "thumbs/s/stage13_godot__trunk_noon_tuned.jpg",
+     "m": "thumbs/m/stage13_godot__trunk_noon_tuned.jpg",
+     "orig": "../development/checks/stage13_godot/trunk_noon_tuned.png",
+     "anim": false,
+     "name": "trunk_noon_tuned.png"
+    }
+   ]
   },
   {
    "id": "016",
@@ -469,10 +639,29 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE2.md",
-    "../development/OBSERVATION_STAGE6.md"
+    "OBSERVATION_STAGE2.md",
+    "OBSERVATION_STAGE6.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE2.md",
+    "OBSERVATION_STAGE6.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage7_godot__grass_species_comparison.jpg",
+     "m": "thumbs/m/stage7_godot__grass_species_comparison.jpg",
+     "orig": "../development/checks/stage7_godot/grass_species_comparison.png",
+     "anim": false,
+     "name": "grass_species_comparison.png"
+    },
+    {
+     "s": "thumbs/s/stage7_godot__06_clump_foot.jpg",
+     "m": "thumbs/m/stage7_godot__06_clump_foot.jpg",
+     "orig": "../development/checks/stage7_godot/06_clump_foot.png",
+     "anim": false,
+     "name": "06_clump_foot.png"
+    }
+   ]
   },
   {
    "id": "017",
@@ -486,10 +675,29 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE2.md",
-    "../development/OBSERVATION_STAGE6.md"
+    "OBSERVATION_STAGE2.md",
+    "OBSERVATION_STAGE6.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE2.md",
+    "OBSERVATION_STAGE6.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage7_godot__03_mixed_foot.jpg",
+     "m": "thumbs/m/stage7_godot__03_mixed_foot.jpg",
+     "orig": "../development/checks/stage7_godot/03_mixed_foot.png",
+     "anim": false,
+     "name": "03_mixed_foot.png"
+    },
+    {
+     "s": "thumbs/s/stage7_godot__08_mixed_overview.jpg",
+     "m": "thumbs/m/stage7_godot__08_mixed_overview.jpg",
+     "orig": "../development/checks/stage7_godot/08_mixed_overview.png",
+     "anim": false,
+     "name": "08_mixed_overview.png"
+    }
+   ]
   },
   {
    "id": "018",
@@ -503,7 +711,16 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stage2_godot__01_base.jpg",
+     "m": "thumbs/m/stage2_godot__01_base.jpg",
+     "orig": "../development/checks/stage2_godot/01_base.png",
+     "anim": false,
+     "name": "01_base.png"
+    }
+   ]
   },
   {
    "id": "019",
@@ -517,9 +734,20 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE2.md"
+    "OBSERVATION_STAGE2.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE2.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage9_godot__grass_new_noon.jpg",
+     "m": "thumbs/m/stage9_godot__grass_new_noon.jpg",
+     "orig": "../development/checks/stage9_godot/grass_new_noon.png",
+     "anim": false,
+     "name": "grass_new_noon.png"
+    }
+   ]
   },
   {
    "id": "020",
@@ -533,9 +761,27 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE16.md"
+    "OBSERVATION_STAGE16.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE16.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage16_godot__three_noon.jpg",
+     "m": "thumbs/m/stage16_godot__three_noon.jpg",
+     "orig": "../development/checks/stage16_godot/three_noon.png",
+     "anim": false,
+     "name": "three_noon.png"
+    },
+    {
+     "s": "thumbs/s/stage16_godot__three_evening.jpg",
+     "m": "thumbs/m/stage16_godot__three_evening.jpg",
+     "orig": "../development/checks/stage16_godot/three_evening.png",
+     "anim": false,
+     "name": "three_evening.png"
+    }
+   ]
   },
   {
    "id": "021",
@@ -549,9 +795,20 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE1.md"
+    "OBSERVATION_STAGE1.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE1.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/godot_observation_v001__closeup.jpg",
+     "m": "thumbs/m/godot_observation_v001__closeup.jpg",
+     "orig": "../development/checks/godot_observation_v001/closeup.png",
+     "anim": false,
+     "name": "closeup.png"
+    }
+   ]
   },
   {
    "id": "022",
@@ -565,9 +822,12 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE1.md"
+    "OBSERVATION_STAGE1.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE1.md"
+   ],
+   "media": []
   },
   {
    "id": "023",
@@ -581,9 +841,20 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE1.md"
+    "OBSERVATION_STAGE1.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE1.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/godot_observation_v001__state_Idle.jpg",
+     "m": "thumbs/m/godot_observation_v001__state_Idle.jpg",
+     "orig": "../development/checks/godot_observation_v001/state_Idle.png",
+     "anim": false,
+     "name": "state_Idle.png"
+    }
+   ]
   },
   {
    "id": "024",
@@ -597,9 +868,20 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE2.md"
+    "OBSERVATION_STAGE2.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE2.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage2_godot__03_game_tree.jpg",
+     "m": "thumbs/m/stage2_godot__03_game_tree.jpg",
+     "orig": "../development/checks/stage2_godot/03_game_tree.png",
+     "anim": false,
+     "name": "03_game_tree.png"
+    }
+   ]
   },
   {
    "id": "025",
@@ -613,9 +895,20 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE2.md"
+    "OBSERVATION_STAGE2.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE2.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage7_godot__01_legacy_foot.jpg",
+     "m": "thumbs/m/stage7_godot__01_legacy_foot.jpg",
+     "orig": "../development/checks/stage7_godot/01_legacy_foot.png",
+     "anim": false,
+     "name": "01_legacy_foot.png"
+    }
+   ]
   },
   {
    "id": "026",
@@ -631,7 +924,30 @@ window.HUB_DATA = {
     "033の注視点を配置位置へ合わせる処理を先に（120案の計画メモ）"
    ],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stage3_godot__perch_trunk.jpg",
+     "m": "thumbs/m/stage3_godot__perch_trunk.jpg",
+     "orig": "../development/checks/stage3_godot/perch_trunk.png",
+     "anim": false,
+     "name": "perch_trunk.png"
+    },
+    {
+     "s": "thumbs/s/stage3_godot__perch_stump.jpg",
+     "m": "thumbs/m/stage3_godot__perch_stump.jpg",
+     "orig": "../development/checks/stage3_godot/perch_stump.png",
+     "anim": false,
+     "name": "perch_stump.png"
+    },
+    {
+     "s": "thumbs/s/stage3_godot__perch_ground.jpg",
+     "m": "thumbs/m/stage3_godot__perch_ground.jpg",
+     "orig": "../development/checks/stage3_godot/perch_ground.png",
+     "anim": false,
+     "name": "perch_ground.png"
+    }
+   ]
   },
   {
    "id": "027",
@@ -645,7 +961,23 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stages17_21__contact_trunk.jpg",
+     "m": "thumbs/m/stages17_21__contact_trunk.jpg",
+     "orig": "../development/checks/stages17_21/contact_trunk.png",
+     "anim": false,
+     "name": "contact_trunk.png"
+    },
+    {
+     "s": "thumbs/s/stages17_21__contact_trunk_before.jpg",
+     "m": "thumbs/m/stages17_21__contact_trunk_before.jpg",
+     "orig": "../development/checks/stages17_21/contact_trunk_before.png",
+     "anim": false,
+     "name": "contact_trunk_before.png"
+    }
+   ]
   },
   {
    "id": "028",
@@ -659,9 +991,12 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE2.md"
+    "OBSERVATION_STAGE2.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE2.md"
+   ],
+   "media": []
   },
   {
    "id": "029",
@@ -675,7 +1010,16 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stages17_21__organized_ui.jpg",
+     "m": "thumbs/m/stages17_21__organized_ui.jpg",
+     "orig": "../development/checks/stages17_21/organized_ui.png",
+     "anim": false,
+     "name": "organized_ui.png"
+    }
+   ]
   },
   {
    "id": "030",
@@ -689,9 +1033,20 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE2.md"
+    "OBSERVATION_STAGE2.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE2.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage2_godot__04_tree_and_grass.jpg",
+     "m": "thumbs/m/stage2_godot__04_tree_and_grass.jpg",
+     "orig": "../development/checks/stage2_godot/04_tree_and_grass.png",
+     "anim": false,
+     "name": "04_tree_and_grass.png"
+    }
+   ]
   },
   {
    "id": "031",
@@ -707,10 +1062,29 @@ window.HUB_DATA = {
     "見上げの確認は木を入れてから（024）"
    ],
    "records": [
-    "../development/OBSERVATION_STAGE1.md",
-    "../development/OBSERVATION_STAGE2.md"
+    "OBSERVATION_STAGE1.md",
+    "OBSERVATION_STAGE2.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE1.md",
+    "OBSERVATION_STAGE2.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage2_godot__06_upward.jpg",
+     "m": "thumbs/m/stage2_godot__06_upward.jpg",
+     "orig": "../development/checks/stage2_godot/06_upward.png",
+     "anim": false,
+     "name": "06_upward.png"
+    },
+    {
+     "s": "thumbs/s/stage2_godot__05_closeup.jpg",
+     "m": "thumbs/m/stage2_godot__05_closeup.jpg",
+     "orig": "../development/checks/stage2_godot/05_closeup.png",
+     "anim": false,
+     "name": "05_closeup.png"
+    }
+   ]
   },
   {
    "id": "032",
@@ -724,7 +1098,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "033",
@@ -738,9 +1113,20 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE2.md"
+    "OBSERVATION_STAGE2.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE2.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage3_godot__flight_midpoint.jpg",
+     "m": "thumbs/m/stage3_godot__flight_midpoint.jpg",
+     "orig": "../development/checks/stage3_godot/flight_midpoint.png",
+     "anim": false,
+     "name": "flight_midpoint.png"
+    }
+   ]
   },
   {
    "id": "034",
@@ -754,10 +1140,22 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE1.md",
-    "../development/OBSERVATION_STAGE2.md"
+    "OBSERVATION_STAGE1.md",
+    "OBSERVATION_STAGE2.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE1.md",
+    "OBSERVATION_STAGE2.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage2_godot__05_closeup.jpg",
+     "m": "thumbs/m/stage2_godot__05_closeup.jpg",
+     "orig": "../development/checks/stage2_godot/05_closeup.png",
+     "anim": false,
+     "name": "05_closeup.png"
+    }
+   ]
   },
   {
    "id": "035",
@@ -771,9 +1169,20 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE1.md"
+    "OBSERVATION_STAGE1.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE1.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage10_godot__upward_near.jpg",
+     "m": "thumbs/m/stage10_godot__upward_near.jpg",
+     "orig": "../development/checks/stage10_godot/upward_near.png",
+     "anim": false,
+     "name": "upward_near.png"
+    }
+   ]
   },
   {
    "id": "036",
@@ -787,7 +1196,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "037",
@@ -801,7 +1211,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "038",
@@ -815,7 +1226,16 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stage5_godot__bookmarks_ui.jpg",
+     "m": "thumbs/m/stage5_godot__bookmarks_ui.jpg",
+     "orig": "../development/checks/stage5_godot/bookmarks_ui.png",
+     "anim": false,
+     "name": "bookmarks_ui.png"
+    }
+   ]
   },
   {
    "id": "039",
@@ -829,9 +1249,20 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE4.md"
+    "OBSERVATION_STAGE4.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE4.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage4_godot__trunk_ui_free.jpg",
+     "m": "thumbs/m/stage4_godot__trunk_ui_free.jpg",
+     "orig": "../development/checks/stage4_godot/trunk_ui_free.png",
+     "anim": false,
+     "name": "trunk_ui_free.png"
+    }
+   ]
   },
   {
    "id": "040",
@@ -845,7 +1276,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "041",
@@ -859,7 +1291,16 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/viewer_baseline_v001__2_Sing.jpg",
+     "m": "thumbs/m/viewer_baseline_v001__2_Sing.jpg",
+     "orig": "../development/checks/viewer_baseline_v001/2_Sing.png",
+     "anim": false,
+     "name": "2_Sing.png"
+    }
+   ]
   },
   {
    "id": "042",
@@ -873,7 +1314,16 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/viewer_baseline_v001__6_Final.jpg",
+     "m": "thumbs/m/viewer_baseline_v001__6_Final.jpg",
+     "orig": "../development/checks/viewer_baseline_v001/6_Final.png",
+     "anim": false,
+     "name": "6_Final.png"
+    }
+   ]
   },
   {
    "id": "043",
@@ -887,7 +1337,16 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stages17_21__contact_ground.jpg",
+     "m": "thumbs/m/stages17_21__contact_ground.jpg",
+     "orig": "../development/checks/stages17_21/contact_ground.png",
+     "anim": false,
+     "name": "contact_ground.png"
+    }
+   ]
   },
   {
    "id": "044",
@@ -901,7 +1360,16 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/viewer_baseline_v001__3_Fly.jpg",
+     "m": "thumbs/m/viewer_baseline_v001__3_Fly.jpg",
+     "orig": "../development/checks/viewer_baseline_v001/3_Fly.png",
+     "anim": false,
+     "name": "3_Fly.png"
+    }
+   ]
   },
   {
    "id": "045",
@@ -915,7 +1383,16 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stage3_godot__flight_landed.jpg",
+     "m": "thumbs/m/stage3_godot__flight_landed.jpg",
+     "orig": "../development/checks/stage3_godot/flight_landed.png",
+     "anim": false,
+     "name": "flight_landed.png"
+    }
+   ]
   },
   {
    "id": "046",
@@ -929,7 +1406,16 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stage3_godot__fall_midpoint.jpg",
+     "m": "thumbs/m/stage3_godot__fall_midpoint.jpg",
+     "orig": "../development/checks/stage3_godot/fall_midpoint.png",
+     "anim": false,
+     "name": "fall_midpoint.png"
+    }
+   ]
   },
   {
    "id": "047",
@@ -943,7 +1429,23 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stage3_godot__fall_onback.jpg",
+     "m": "thumbs/m/stage3_godot__fall_onback.jpg",
+     "orig": "../development/checks/stage3_godot/fall_onback.png",
+     "anim": false,
+     "name": "fall_onback.png"
+    },
+    {
+     "s": "thumbs/s/stage3_godot__final.jpg",
+     "m": "thumbs/m/stage3_godot__final.jpg",
+     "orig": "../development/checks/stage3_godot/final.png",
+     "anim": false,
+     "name": "final.png"
+    }
+   ]
   },
   {
    "id": "048",
@@ -957,7 +1459,16 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stages17_21__watch_030.jpg",
+     "m": "thumbs/m/stages17_21__watch_030.jpg",
+     "orig": "../development/checks/stages17_21/watch_030.png",
+     "anim": false,
+     "name": "watch_030.png"
+    }
+   ]
   },
   {
    "id": "049",
@@ -971,7 +1482,23 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stages17_21__contact_stump.jpg",
+     "m": "thumbs/m/stages17_21__contact_stump.jpg",
+     "orig": "../development/checks/stages17_21/contact_stump.png",
+     "anim": false,
+     "name": "contact_stump.png"
+    },
+    {
+     "s": "thumbs/s/stages17_21__contact_stump_before.jpg",
+     "m": "thumbs/m/stages17_21__contact_stump_before.jpg",
+     "orig": "../development/checks/stages17_21/contact_stump_before.png",
+     "anim": false,
+     "name": "contact_stump_before.png"
+    }
+   ]
   },
   {
    "id": "050",
@@ -985,7 +1512,16 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stage3_godot__perch_ground.jpg",
+     "m": "thumbs/m/stage3_godot__perch_ground.jpg",
+     "orig": "../development/checks/stage3_godot/perch_ground.png",
+     "anim": false,
+     "name": "perch_ground.png"
+    }
+   ]
   },
   {
    "id": "051",
@@ -1001,7 +1537,8 @@ window.HUB_DATA = {
     "音の再開を持ち主が依頼すること（docs/audio/README.md）"
    ],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "052",
@@ -1017,7 +1554,8 @@ window.HUB_DATA = {
     "音の再開を持ち主が依頼すること（docs/audio/README.md）"
    ],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "053",
@@ -1033,7 +1571,8 @@ window.HUB_DATA = {
     "音の再開を持ち主が依頼すること（docs/audio/README.md）"
    ],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "054",
@@ -1047,7 +1586,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "055",
@@ -1061,7 +1601,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "056",
@@ -1075,7 +1616,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "057",
@@ -1089,7 +1631,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "058",
@@ -1103,7 +1646,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "059",
@@ -1117,7 +1661,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "060",
@@ -1131,7 +1676,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "061",
@@ -1145,10 +1691,29 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE5.md",
-    "../development/OBSERVATION_STAGE6.md"
+    "OBSERVATION_STAGE5.md",
+    "OBSERVATION_STAGE6.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE5.md",
+    "OBSERVATION_STAGE6.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage6_godot__light_comparison.jpg",
+     "m": "thumbs/m/stage6_godot__light_comparison.jpg",
+     "orig": "../development/checks/stage6_godot/light_comparison.png",
+     "anim": false,
+     "name": "light_comparison.png"
+    },
+    {
+     "s": "thumbs/s/stage6_godot__overview_evening.jpg",
+     "m": "thumbs/m/stage6_godot__overview_evening.jpg",
+     "orig": "../development/checks/stage6_godot/overview_evening.png",
+     "anim": false,
+     "name": "overview_evening.png"
+    }
+   ]
   },
   {
    "id": "062",
@@ -1164,12 +1729,26 @@ window.HUB_DATA = {
     "環境音の部分は音の再開待ち"
    ],
    "records": [
-    "../development/OBSERVATION_STAGE2.md",
-    "../development/OBSERVATION_STAGE11.md",
-    "../development/OBSERVATION_STAGE13.md",
-    "../development/OBSERVATION_STAGE15.md"
+    "OBSERVATION_STAGE2.md",
+    "OBSERVATION_STAGE11.md",
+    "OBSERVATION_STAGE13.md",
+    "OBSERVATION_STAGE15.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE2.md",
+    "OBSERVATION_STAGE11.md",
+    "OBSERVATION_STAGE13.md",
+    "OBSERVATION_STAGE15.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage11_godot__overview_wind_on.jpg",
+     "m": "thumbs/m/stage11_godot__overview_wind_on.jpg",
+     "orig": "../development/checks/stage11_godot/overview_wind_on.png",
+     "anim": false,
+     "name": "overview_wind_on.png"
+    }
+   ]
   },
   {
    "id": "063",
@@ -1183,9 +1762,20 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE2.md"
+    "OBSERVATION_STAGE2.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE2.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage15_godot__grass_peak.jpg",
+     "m": "thumbs/m/stage15_godot__grass_peak.jpg",
+     "orig": "../development/checks/stage15_godot/grass_peak.png",
+     "anim": false,
+     "name": "grass_peak.png"
+    }
+   ]
   },
   {
    "id": "064",
@@ -1199,9 +1789,27 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE11.md"
+    "OBSERVATION_STAGE11.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE11.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage11_godot__wind_preview.jpg",
+     "m": "thumbs/m/stage11_godot__wind_preview.jpg",
+     "orig": "../development/checks/stage11_godot/wind_preview.gif",
+     "anim": true,
+     "name": "wind_preview.gif"
+    },
+    {
+     "s": "thumbs/s/stage11_godot__wind_near.jpg",
+     "m": "thumbs/m/stage11_godot__wind_near.jpg",
+     "orig": "../development/checks/stage11_godot/wind_near.png",
+     "anim": false,
+     "name": "wind_near.png"
+    }
+   ]
   },
   {
    "id": "065",
@@ -1217,9 +1825,27 @@ window.HUB_DATA = {
     "音の反応は音の再開待ち"
    ],
    "records": [
-    "../development/OBSERVATION_STAGE15.md"
+    "OBSERVATION_STAGE15.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE15.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage15_godot__gust_preview.jpg",
+     "m": "thumbs/m/stage15_godot__gust_preview.jpg",
+     "orig": "../development/checks/stage15_godot/gust_preview.gif",
+     "anim": true,
+     "name": "gust_preview.gif"
+    },
+    {
+     "s": "thumbs/s/stage15_godot__grass_comparison.jpg",
+     "m": "thumbs/m/stage15_godot__grass_comparison.jpg",
+     "orig": "../development/checks/stage15_godot/grass_comparison.png",
+     "anim": false,
+     "name": "grass_comparison.png"
+    }
+   ]
   },
   {
    "id": "066",
@@ -1233,10 +1859,29 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE6.md",
-    "../development/OBSERVATION_STAGE13.md"
+    "OBSERVATION_STAGE6.md",
+    "OBSERVATION_STAGE13.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE6.md",
+    "OBSERVATION_STAGE13.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage13_godot__overview_noon_tuned.jpg",
+     "m": "thumbs/m/stage13_godot__overview_noon_tuned.jpg",
+     "orig": "../development/checks/stage13_godot/overview_noon_tuned.png",
+     "anim": false,
+     "name": "overview_noon_tuned.png"
+    },
+    {
+     "s": "thumbs/s/stage13_godot__trunk_shadow_comparison.jpg",
+     "m": "thumbs/m/stage13_godot__trunk_shadow_comparison.jpg",
+     "orig": "../development/checks/stage13_godot/trunk_shadow_comparison.png",
+     "anim": false,
+     "name": "trunk_shadow_comparison.png"
+    }
+   ]
   },
   {
    "id": "067",
@@ -1250,7 +1895,23 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stage9_godot__new_ground_comparison.jpg",
+     "m": "thumbs/m/stage9_godot__new_ground_comparison.jpg",
+     "orig": "../development/checks/stage9_godot/new_ground_comparison.png",
+     "anim": false,
+     "name": "new_ground_comparison.png"
+    },
+    {
+     "s": "thumbs/s/stage9_godot__grass_new_noon.jpg",
+     "m": "thumbs/m/stage9_godot__grass_new_noon.jpg",
+     "orig": "../development/checks/stage9_godot/grass_new_noon.png",
+     "anim": false,
+     "name": "grass_new_noon.png"
+    }
+   ]
   },
   {
    "id": "068",
@@ -1264,7 +1925,23 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stages22_26__wing_pattern.jpg",
+     "m": "thumbs/m/stages22_26__wing_pattern.jpg",
+     "orig": "../development/checks/stages22_26/wing_pattern.png",
+     "anim": false,
+     "name": "wing_pattern.png"
+    },
+    {
+     "s": "thumbs/s/stages22_26__wing_plain.jpg",
+     "m": "thumbs/m/stages22_26__wing_plain.jpg",
+     "orig": "../development/checks/stages22_26/wing_plain.png",
+     "anim": false,
+     "name": "wing_plain.png"
+    }
+   ]
   },
   {
    "id": "069",
@@ -1278,9 +1955,27 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE8.md"
+    "OBSERVATION_STAGE8.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE8.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage8_godot__stump_new_noon.jpg",
+     "m": "thumbs/m/stage8_godot__stump_new_noon.jpg",
+     "orig": "../development/checks/stage8_godot/stump_new_noon.png",
+     "anim": false,
+     "name": "stump_new_noon.png"
+    },
+    {
+     "s": "thumbs/s/stage8_godot__stump_legacy_noon.jpg",
+     "m": "thumbs/m/stage8_godot__stump_legacy_noon.jpg",
+     "orig": "../development/checks/stage8_godot/stump_legacy_noon.png",
+     "anim": false,
+     "name": "stump_legacy_noon.png"
+    }
+   ]
   },
   {
    "id": "070",
@@ -1294,10 +1989,22 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE5.md",
-    "../development/OBSERVATION_STAGE6.md"
+    "OBSERVATION_STAGE5.md",
+    "OBSERVATION_STAGE6.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE5.md",
+    "OBSERVATION_STAGE6.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage13_godot__ui.jpg",
+     "m": "thumbs/m/stage13_godot__ui.jpg",
+     "orig": "../development/checks/stage13_godot/ui.png",
+     "anim": false,
+     "name": "ui.png"
+    }
+   ]
   },
   {
    "id": "071",
@@ -1311,7 +2018,16 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stage4_godot__compact_ui.jpg",
+     "m": "thumbs/m/stage4_godot__compact_ui.jpg",
+     "orig": "../development/checks/stage4_godot/compact_ui.png",
+     "anim": false,
+     "name": "compact_ui.png"
+    }
+   ]
   },
   {
    "id": "072",
@@ -1325,7 +2041,16 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stage16_godot__trunk_0.jpg",
+     "m": "thumbs/m/stage16_godot__trunk_0.jpg",
+     "orig": "../development/checks/stage16_godot/trunk_0.png",
+     "anim": false,
+     "name": "trunk_0.png"
+    }
+   ]
   },
   {
    "id": "073",
@@ -1339,7 +2064,16 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stage9_godot__ui.jpg",
+     "m": "thumbs/m/stage9_godot__ui.jpg",
+     "orig": "../development/checks/stage9_godot/ui.png",
+     "anim": false,
+     "name": "ui.png"
+    }
+   ]
   },
   {
    "id": "074",
@@ -1353,9 +2087,20 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE4.md"
+    "OBSERVATION_STAGE4.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE4.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stages17_21__journal_ui.jpg",
+     "m": "thumbs/m/stages17_21__journal_ui.jpg",
+     "orig": "../development/checks/stages17_21/journal_ui.png",
+     "anim": false,
+     "name": "journal_ui.png"
+    }
+   ]
   },
   {
    "id": "075",
@@ -1369,7 +2114,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "076",
@@ -1383,7 +2129,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "077",
@@ -1397,7 +2144,16 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stages22_26__ui_final__small_window.jpg",
+     "m": "thumbs/m/stages22_26__ui_final__small_window.jpg",
+     "orig": "../development/checks/stages22_26/ui_final/small_window.png",
+     "anim": false,
+     "name": "small_window.png"
+    }
+   ]
   },
   {
    "id": "078",
@@ -1413,10 +2169,22 @@ window.HUB_DATA = {
     "音量の保存は音の再開待ち"
    ],
    "records": [
-    "../development/OBSERVATION_STAGE5.md",
-    "../development/OBSERVATION_STAGE6.md"
+    "OBSERVATION_STAGE5.md",
+    "OBSERVATION_STAGE6.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE5.md",
+    "OBSERVATION_STAGE6.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stage16_godot__ui.jpg",
+     "m": "thumbs/m/stage16_godot__ui.jpg",
+     "orig": "../development/checks/stage16_godot/ui.png",
+     "anim": false,
+     "name": "ui.png"
+    }
+   ]
   },
   {
    "id": "079",
@@ -1430,9 +2198,20 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE4.md"
+    "OBSERVATION_STAGE4.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE4.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stages27_30__native__records.jpg",
+     "m": "thumbs/m/stages27_30__native__records.jpg",
+     "orig": "../development/checks/stages27_30/native/records.png",
+     "anim": false,
+     "name": "records.png"
+    }
+   ]
   },
   {
    "id": "080",
@@ -1446,7 +2225,16 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stage4_godot__reset_overview.jpg",
+     "m": "thumbs/m/stage4_godot__reset_overview.jpg",
+     "orig": "../development/checks/stage4_godot/reset_overview.png",
+     "anim": false,
+     "name": "reset_overview.png"
+    }
+   ]
   },
   {
    "id": "081",
@@ -1460,9 +2248,20 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE2.md"
+    "OBSERVATION_STAGE2.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE2.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stages17_21__quality_3_standard.jpg",
+     "m": "thumbs/m/stages17_21__quality_3_standard.jpg",
+     "orig": "../development/checks/stages17_21/quality_3_standard.png",
+     "anim": false,
+     "name": "quality_3_standard.png"
+    }
+   ]
   },
   {
    "id": "082",
@@ -1476,7 +2275,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "083",
@@ -1490,9 +2290,20 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "../development/OBSERVATION_STAGE2.md"
+    "OBSERVATION_STAGE2.md"
    ],
-   "extra_links": []
+   "records_auto": [
+    "OBSERVATION_STAGE2.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stages22_26__grass_overview_full.jpg",
+     "m": "thumbs/m/stages22_26__grass_overview_full.jpg",
+     "orig": "../development/checks/stages22_26/grass_overview_full.png",
+     "anim": false,
+     "name": "grass_overview_full.png"
+    }
+   ]
   },
   {
    "id": "084",
@@ -1506,7 +2317,23 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stages22_26__grass_grass_lod.jpg",
+     "m": "thumbs/m/stages22_26__grass_grass_lod.jpg",
+     "orig": "../development/checks/stages22_26/grass_grass_lod.png",
+     "anim": false,
+     "name": "grass_grass_lod.png"
+    },
+    {
+     "s": "thumbs/s/stages22_26__grass_grass_full.jpg",
+     "m": "thumbs/m/stages22_26__grass_grass_full.jpg",
+     "orig": "../development/checks/stages22_26/grass_grass_full.png",
+     "anim": false,
+     "name": "grass_grass_full.png"
+    }
+   ]
   },
   {
    "id": "085",
@@ -1520,7 +2347,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "086",
@@ -1534,7 +2362,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "087",
@@ -1548,7 +2377,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "088",
@@ -1562,7 +2392,23 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stages17_21__quality_1_high.jpg",
+     "m": "thumbs/m/stages17_21__quality_1_high.jpg",
+     "orig": "../development/checks/stages17_21/quality_1_high.png",
+     "anim": false,
+     "name": "quality_1_high.png"
+    },
+    {
+     "s": "thumbs/s/stages17_21__quality_1_low.jpg",
+     "m": "thumbs/m/stages17_21__quality_1_low.jpg",
+     "orig": "../development/checks/stages17_21/quality_1_low.png",
+     "anim": false,
+     "name": "quality_1_low.png"
+    }
+   ]
   },
   {
    "id": "089",
@@ -1576,7 +2422,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "090",
@@ -1590,7 +2437,16 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stages17_21__watch_end.jpg",
+     "m": "thumbs/m/stages17_21__watch_end.jpg",
+     "orig": "../development/checks/stages17_21/watch_end.png",
+     "anim": false,
+     "name": "watch_end.png"
+    }
+   ]
   },
   {
    "id": "091",
@@ -1604,7 +2460,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "092",
@@ -1618,7 +2475,16 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/viewer_baseline_v001__5_OnBack.jpg",
+     "m": "thumbs/m/viewer_baseline_v001__5_OnBack.jpg",
+     "orig": "../development/checks/viewer_baseline_v001/5_OnBack.png",
+     "anim": false,
+     "name": "5_OnBack.png"
+    }
+   ]
   },
   {
    "id": "093",
@@ -1632,7 +2498,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "094",
@@ -1646,7 +2513,16 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stage13_godot__stump_shadow_comparison.jpg",
+     "m": "thumbs/m/stage13_godot__stump_shadow_comparison.jpg",
+     "orig": "../development/checks/stage13_godot/stump_shadow_comparison.png",
+     "anim": false,
+     "name": "stump_shadow_comparison.png"
+    }
+   ]
   },
   {
    "id": "095",
@@ -1660,7 +2536,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "096",
@@ -1674,7 +2551,16 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stage11_godot__wind_time_comparison.jpg",
+     "m": "thumbs/m/stage11_godot__wind_time_comparison.jpg",
+     "orig": "../development/checks/stage11_godot/wind_time_comparison.png",
+     "anim": false,
+     "name": "wind_time_comparison.png"
+    }
+   ]
   },
   {
    "id": "097",
@@ -1688,7 +2574,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "098",
@@ -1702,7 +2589,16 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stages22_26__ui_final__watch_finished.jpg",
+     "m": "thumbs/m/stages22_26__ui_final__watch_finished.jpg",
+     "orig": "../development/checks/stages22_26/ui_final/watch_finished.png",
+     "anim": false,
+     "name": "watch_finished.png"
+    }
+   ]
   },
   {
    "id": "099",
@@ -1716,7 +2612,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "100",
@@ -1730,7 +2627,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "101",
@@ -1745,9 +2643,25 @@ window.HUB_DATA = {
    "prerequisites": [
     "遊びの採否は持ち主が試してから決める"
    ],
-   "records": [],
-   "extra_links": [
-    "../development/OBSERVATION_STAGE21.md"
+   "records": [
+    "OBSERVATION_STAGE21.md"
+   ],
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stages17_21__watch_150.jpg",
+     "m": "thumbs/m/stages17_21__watch_150.jpg",
+     "orig": "../development/checks/stages17_21/watch_150.png",
+     "anim": false,
+     "name": "watch_150.png"
+    },
+    {
+     "s": "thumbs/s/stages17_21__watch_end.jpg",
+     "m": "thumbs/m/stages17_21__watch_end.jpg",
+     "orig": "../development/checks/stages17_21/watch_end.png",
+     "anim": false,
+     "name": "watch_end.png"
+    }
    ]
   },
   {
@@ -1762,7 +2676,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "103",
@@ -1776,7 +2691,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "104",
@@ -1790,7 +2706,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "105",
@@ -1804,7 +2721,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "106",
@@ -1818,7 +2736,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "107",
@@ -1832,7 +2751,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "108",
@@ -1847,9 +2767,25 @@ window.HUB_DATA = {
    "prerequisites": [
     "遊びの採否は持ち主が試してから決める"
    ],
-   "records": [],
-   "extra_links": [
-    "../development/OBSERVATION_STAGE25.md"
+   "records": [
+    "OBSERVATION_STAGE25.md"
+   ],
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stages22_26__ui_final__keepsake_ui.jpg",
+     "m": "thumbs/m/stages22_26__ui_final__keepsake_ui.jpg",
+     "orig": "../development/checks/stages22_26/ui_final/keepsake_ui.png",
+     "anim": false,
+     "name": "keepsake_ui.png"
+    },
+    {
+     "s": "thumbs/s/stages27_30__native__memory.jpg",
+     "m": "thumbs/m/stages27_30__native__memory.jpg",
+     "orig": "../development/checks/stages27_30/native/memory.png",
+     "anim": false,
+     "name": "memory.png"
+    }
    ]
   },
   {
@@ -1864,7 +2800,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "110",
@@ -1878,7 +2815,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "111",
@@ -1891,9 +2829,25 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
-   "extra_links": [
-    "../development/OBSERVATION_STAGE27.md"
+   "records": [
+    "OBSERVATION_STAGE27.md"
+   ],
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stages27_30__native__litter_on.jpg",
+     "m": "thumbs/m/stages27_30__native__litter_on.jpg",
+     "orig": "../development/checks/stages27_30/native/litter_on.png",
+     "anim": false,
+     "name": "litter_on.png"
+    },
+    {
+     "s": "thumbs/s/stages27_30__native__litter_off.jpg",
+     "m": "thumbs/m/stages27_30__native__litter_off.jpg",
+     "orig": "../development/checks/stages27_30/native/litter_off.png",
+     "anim": false,
+     "name": "litter_off.png"
+    }
    ]
   },
   {
@@ -1907,9 +2861,25 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
-   "extra_links": [
-    "../development/OBSERVATION_STAGE28.md"
+   "records": [
+    "OBSERVATION_STAGE28.md"
+   ],
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stages27_30__native__exuvia.jpg",
+     "m": "thumbs/m/stages27_30__native__exuvia.jpg",
+     "orig": "../development/checks/stages27_30/native/exuvia.png",
+     "anim": false,
+     "name": "exuvia.png"
+    },
+    {
+     "s": "thumbs/s/stages27_30__native__shell_and_cicada.jpg",
+     "m": "thumbs/m/stages27_30__native__shell_and_cicada.jpg",
+     "orig": "../development/checks/stages27_30/native/shell_and_cicada.png",
+     "anim": false,
+     "name": "shell_and_cicada.png"
+    }
    ]
   },
   {
@@ -1924,7 +2894,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "114",
@@ -1938,7 +2909,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "115",
@@ -1951,9 +2923,25 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
-   "extra_links": [
-    "../development/OBSERVATION_STAGE29.md"
+   "records": [
+    "OBSERVATION_STAGE29.md"
+   ],
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stages27_30__native__shade_000.jpg",
+     "m": "thumbs/m/stages27_30__native__shade_000.jpg",
+     "orig": "../development/checks/stages27_30/native/shade_000.png",
+     "anim": false,
+     "name": "shade_000.png"
+    },
+    {
+     "s": "thumbs/s/stages27_30__native__shade_180.jpg",
+     "m": "thumbs/m/stages27_30__native__shade_180.jpg",
+     "orig": "../development/checks/stages27_30/native/shade_180.png",
+     "anim": false,
+     "name": "shade_180.png"
+    }
    ]
   },
   {
@@ -1968,7 +2956,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "117",
@@ -1982,7 +2971,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "118",
@@ -1996,7 +2986,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "119",
@@ -2010,7 +3001,8 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [],
-   "extra_links": []
+   "records_auto": [],
+   "media": []
   },
   {
    "id": "120",
@@ -2025,10 +3017,25 @@ window.HUB_DATA = {
    "prerequisites": [
     "作品の結末・本編の採用は未決定。持ち主の確認が必要"
    ],
-   "records": [],
-   "extra_links": [
-    "../development/OBSERVATION_STAGE30.md",
-    "../development/checks/stages27_30/native/title.png"
+   "records": [
+    "OBSERVATION_STAGE30.md"
+   ],
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stages27_30__native__title.jpg",
+     "m": "thumbs/m/stages27_30__native__title.jpg",
+     "orig": "../development/checks/stages27_30/native/title.png",
+     "anim": false,
+     "name": "title.png"
+    },
+    {
+     "s": "thumbs/s/stages27_30__native__ending.jpg",
+     "m": "thumbs/m/stages27_30__native__ending.jpg",
+     "orig": "../development/checks/stages27_30/native/ending.png",
+     "anim": false,
+     "name": "ending.png"
+    }
    ]
   }
  ],
@@ -2037,244 +3044,572 @@ window.HUB_DATA = {
    "file": "../development/OBSERVATION_STAGE1.md",
    "name": "OBSERVATION_STAGE1.md",
    "title": "第1段階：地面・切り株・蝉の観察試作 v001",
-   "image": null
+   "label": "第1段階",
+   "image": {
+    "s": "thumbs/s/godot_observation_v001__closeup.jpg",
+    "m": "thumbs/m/godot_observation_v001__closeup.jpg",
+    "orig": "../development/checks/godot_observation_v001/closeup.png",
+    "anim": false,
+    "name": "closeup.png"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE2.md",
    "name": "OBSERVATION_STAGE2.md",
    "title": "第2段階：草原・大木・草区画 v002",
-   "image": null
+   "label": "第2段階",
+   "image": {
+    "s": "thumbs/s/stage2_godot__04_tree_and_grass.jpg",
+    "m": "thumbs/m/stage2_godot__04_tree_and_grass.jpg",
+    "orig": "../development/checks/stage2_godot/04_tree_and_grass.png",
+    "anim": false,
+    "name": "04_tree_and_grass.png"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE3.md",
    "name": "OBSERVATION_STAGE3.md",
    "title": "第3段階：足場と移動の観察試作 v003",
-   "image": null
+   "label": "第3段階",
+   "image": {
+    "s": "thumbs/s/stage3_godot__flight_midpoint.jpg",
+    "m": "thumbs/m/stage3_godot__flight_midpoint.jpg",
+    "orig": "../development/checks/stage3_godot/flight_midpoint.png",
+    "anim": false,
+    "name": "flight_midpoint.png"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE4.md",
    "name": "OBSERVATION_STAGE4.md",
    "title": "第4段階：止めて眺める・写真を残す観察試作 v004",
-   "image": "../development/checks/stage4_godot/trunk_ui_free.png"
+   "label": "第4段階",
+   "image": {
+    "s": "thumbs/s/stage4_godot__trunk_ui_free.jpg",
+    "m": "thumbs/m/stage4_godot__trunk_ui_free.jpg",
+    "orig": "../development/checks/stage4_godot/trunk_ui_free.png",
+    "anim": false,
+    "name": "trunk_ui_free.png"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE5.md",
    "name": "OBSERVATION_STAGE5.md",
    "title": "第5段階：視点のしおりと表示設定の保存 v005",
-   "image": "../development/checks/stage5_godot/bookmarks_ui.png"
+   "label": "第5段階",
+   "image": {
+    "s": "thumbs/s/stage5_godot__bookmarks_ui.jpg",
+    "m": "thumbs/m/stage5_godot__bookmarks_ui.jpg",
+    "orig": "../development/checks/stage5_godot/bookmarks_ui.png",
+    "anim": false,
+    "name": "bookmarks_ui.png"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE6.md",
    "name": "OBSERVATION_STAGE6.md",
    "title": "第6段階：同じ構図で昼と夕方を比べる v006",
-   "image": "../development/checks/stage6_godot/light_comparison.png"
+   "label": "第6段階",
+   "image": {
+    "s": "thumbs/s/stage6_godot__light_comparison.jpg",
+    "m": "thumbs/m/stage6_godot__light_comparison.jpg",
+    "orig": "../development/checks/stage6_godot/light_comparison.png",
+    "anim": false,
+    "name": "light_comparison.png"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE7.md",
    "name": "OBSERVATION_STAGE7.md",
    "title": "第7段階：草3タイプと足元の配置を整える v007",
-   "image": "../development/checks/stage7_godot/03_mixed_foot.png"
+   "label": "第7段階",
+   "image": {
+    "s": "thumbs/s/stage7_godot__03_mixed_foot.jpg",
+    "m": "thumbs/m/stage7_godot__03_mixed_foot.jpg",
+    "orig": "../development/checks/stage7_godot/03_mixed_foot.png",
+    "anim": false,
+    "name": "03_mixed_foot.png"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE8.md",
    "name": "OBSERVATION_STAGE8.md",
    "title": "第8段階：木の部位と接写を比べる v008",
-   "image": "../development/checks/stage8_godot/new_lighting_comparison.png"
+   "label": "第8段階",
+   "image": {
+    "s": "thumbs/s/stage8_godot__new_lighting_comparison.jpg",
+    "m": "thumbs/m/stage8_godot__new_lighting_comparison.jpg",
+    "orig": "../development/checks/stage8_godot/new_lighting_comparison.png",
+    "anim": false,
+    "name": "new_lighting_comparison.png"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE9.md",
    "name": "OBSERVATION_STAGE9.md",
    "title": "第9段階：地面と小道をなじませる v009",
-   "image": "../development/checks/stage9_godot/new_ground_comparison.png"
+   "label": "第9段階",
+   "image": {
+    "s": "thumbs/s/stage9_godot__new_ground_comparison.jpg",
+    "m": "thumbs/m/stage9_godot__new_ground_comparison.jpg",
+    "orig": "../development/checks/stage9_godot/new_ground_comparison.png",
+    "anim": false,
+    "name": "new_ground_comparison.png"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE10.md",
    "name": "OBSERVATION_STAGE10.md",
    "title": "第10段階：木の距離表示 v010",
-   "image": "../development/checks/stage10_godot/overview_comparison.png"
+   "label": "第10段階",
+   "image": {
+    "s": "thumbs/s/stage10_godot__overview_comparison.jpg",
+    "m": "thumbs/m/stage10_godot__overview_comparison.jpg",
+    "orig": "../development/checks/stage10_godot/overview_comparison.png",
+    "anim": false,
+    "name": "overview_comparison.png"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE11.md",
    "name": "OBSERVATION_STAGE11.md",
    "title": "第11段階：葉と細枝を風で揺らす v011",
-   "image": "../development/checks/stage11_godot/wind_preview.gif"
+   "label": "第11段階",
+   "image": {
+    "s": "thumbs/s/stage11_godot__wind_preview.jpg",
+    "m": "thumbs/m/stage11_godot__wind_preview.jpg",
+    "orig": "../development/checks/stage11_godot/wind_preview.gif",
+    "anim": true,
+    "name": "wind_preview.gif"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE12.md",
    "name": "OBSERVATION_STAGE12.md",
    "title": "第12段階：木を近くで見る（観察 v012）",
-   "image": null
+   "label": "第12段階",
+   "image": {
+    "s": "thumbs/s/stage12_godot__trunk_comparison.jpg",
+    "m": "thumbs/m/stage12_godot__trunk_comparison.jpg",
+    "orig": "../development/checks/stage12_godot/trunk_comparison.png",
+    "anim": false,
+    "name": "trunk_comparison.png"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE13.md",
    "name": "OBSERVATION_STAGE13.md",
    "title": "第13段階：接写の光と影（観察 v013）",
-   "image": null
+   "label": "第13段階",
+   "image": {
+    "s": "thumbs/s/stage13_godot__overview_noon_tuned.jpg",
+    "m": "thumbs/m/stage13_godot__overview_noon_tuned.jpg",
+    "orig": "../development/checks/stage13_godot/overview_noon_tuned.png",
+    "anim": false,
+    "name": "overview_noon_tuned.png"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE14.md",
    "name": "OBSERVATION_STAGE14.md",
    "title": "第14段階：時折、葉が落ちる（観察 v014）",
-   "image": "../development/checks/stage14_godot/falling_leaf_preview.gif"
+   "label": "第14段階",
+   "image": {
+    "s": "thumbs/s/stage14_godot__falling_leaf_preview.jpg",
+    "m": "thumbs/m/stage14_godot__falling_leaf_preview.jpg",
+    "orig": "../development/checks/stage14_godot/falling_leaf_preview.gif",
+    "anim": true,
+    "name": "falling_leaf_preview.gif"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE15.md",
    "name": "OBSERVATION_STAGE15.md",
    "title": "第15段階：風にゆらぎを加える（観察 v015）",
-   "image": "../development/checks/stage15_godot/gust_preview.gif"
+   "label": "第15段階",
+   "image": {
+    "s": "thumbs/s/stage15_godot__gust_preview.jpg",
+    "m": "thumbs/m/stage15_godot__gust_preview.jpg",
+    "orig": "../development/checks/stage15_godot/gust_preview.gif",
+    "anim": true,
+    "name": "gust_preview.gif"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE16.md",
    "name": "OBSERVATION_STAGE16.md",
    "title": "第16段階：木の部品化と複数配置（観察 v016）",
-   "image": "../development/checks/stage16_godot/three_noon.png"
+   "label": "第16段階",
+   "image": {
+    "s": "thumbs/s/stage16_godot__three_noon.jpg",
+    "m": "thumbs/m/stage16_godot__three_noon.jpg",
+    "orig": "../development/checks/stage16_godot/three_noon.png",
+    "anim": false,
+    "name": "three_noon.png"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE17.md",
    "name": "OBSERVATION_STAGE17.md",
    "title": "第17段階：観察画面を整理する（v017）",
-   "image": null
+   "label": "第17段階",
+   "image": {
+    "s": "thumbs/s/stages17_21__organized_ui.jpg",
+    "m": "thumbs/m/stages17_21__organized_ui.jpg",
+    "orig": "../development/checks/stages17_21/organized_ui.png",
+    "anim": false,
+    "name": "organized_ui.png"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE18.md",
    "name": "OBSERVATION_STAGE18.md",
    "title": "第18段階：木1本／3本と画質を比べる（v018）",
-   "image": null
+   "label": "第18段階",
+   "image": {
+    "s": "thumbs/s/stages17_21__quality_3_standard.jpg",
+    "m": "thumbs/m/stages17_21__quality_3_standard.jpg",
+    "orig": "../development/checks/stages17_21/quality_3_standard.png",
+    "anim": false,
+    "name": "quality_3_standard.png"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE19.md",
    "name": "OBSERVATION_STAGE19.md",
    "title": "第19段階：蝉の待機と足先を整える（v019）",
-   "image": null
+   "label": "第19段階",
+   "image": {
+    "s": "thumbs/s/stages17_21__contact_trunk.jpg",
+    "m": "thumbs/m/stages17_21__contact_trunk.jpg",
+    "orig": "../development/checks/stages17_21/contact_trunk.png",
+    "anim": false,
+    "name": "contact_trunk.png"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE20.md",
    "name": "OBSERVATION_STAGE20.md",
    "title": "第20段階：写真と観察メモ（v020）",
-   "image": null
+   "label": "第20段階",
+   "image": {
+    "s": "thumbs/s/stages17_21__journal_ui.jpg",
+    "m": "thumbs/m/stages17_21__journal_ui.jpg",
+    "orig": "../development/checks/stages17_21/journal_ui.png",
+    "anim": false,
+    "name": "journal_ui.png"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE21.md",
    "name": "OBSERVATION_STAGE21.md",
    "title": "第21段階：3分の見守り（v021）",
-   "image": null
+   "label": "第21段階",
+   "image": {
+    "s": "thumbs/s/stages17_21__watch_150.jpg",
+    "m": "thumbs/m/stages17_21__watch_150.jpg",
+    "orig": "../development/checks/stages17_21/watch_150.png",
+    "anim": false,
+    "name": "watch_150.png"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE22.md",
    "name": "OBSERVATION_STAGE22.md",
    "title": "第22段階：設定保存と小さな画面（v022）",
-   "image": null
+   "label": "第22段階",
+   "image": {
+    "s": "thumbs/s/stages22_26__ui_final__small_window.jpg",
+    "m": "thumbs/m/stages22_26__ui_final__small_window.jpg",
+    "orig": "../development/checks/stages22_26/ui_final/small_window.png",
+    "anim": false,
+    "name": "small_window.png"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE23.md",
    "name": "OBSERVATION_STAGE23.md",
    "title": "第23段階：翅のまだら模様（v023）",
-   "image": null
+   "label": "第23段階",
+   "image": {
+    "s": "thumbs/s/stages22_26__wing_pattern.jpg",
+    "m": "thumbs/m/stages22_26__wing_pattern.jpg",
+    "orig": "../development/checks/stages22_26/wing_pattern.png",
+    "anim": false,
+    "name": "wing_pattern.png"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE24.md",
    "name": "OBSERVATION_STAGE24.md",
    "title": "第24段階：遠景の草を段階的に減らす（v024）",
-   "image": null
+   "label": "第24段階",
+   "image": {
+    "s": "thumbs/s/stages22_26__grass_grass_lod.jpg",
+    "m": "thumbs/m/stages22_26__grass_grass_lod.jpg",
+    "orig": "../development/checks/stages22_26/grass_grass_lod.png",
+    "anim": false,
+    "name": "grass_grass_lod.png"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE25.md",
    "name": "OBSERVATION_STAGE25.md",
    "title": "第25段階：思い出の1枚を選ぶ（v025）",
-   "image": null
+   "label": "第25段階",
+   "image": {
+    "s": "thumbs/s/stages22_26__ui_final__keepsake_ui.jpg",
+    "m": "thumbs/m/stages22_26__ui_final__keepsake_ui.jpg",
+    "orig": "../development/checks/stages22_26/ui_final/keepsake_ui.png",
+    "anim": false,
+    "name": "keepsake_ui.png"
+   }
   },
   {
    "file": "../development/OBSERVATION_STAGE26.md",
    "name": "OBSERVATION_STAGE26.md",
    "title": "第26段階：Mac用の観察試作アプリ（v026）",
-   "image": null
-  },
-  {
-   "file": "../development/OBSERVATION_STAGE27.md",
-   "name": "OBSERVATION_STAGE27.md",
-   "title": "第27段階：根元と道端の小物（v027）",
-   "image": "../development/checks/stages27_30/native/litter_on.png"
-  },
-  {
-   "file": "../development/OBSERVATION_STAGE28.md",
-   "name": "OBSERVATION_STAGE28.md",
-   "title": "第28段階：幹の抜け殻（v028）",
-   "image": "../development/checks/stages27_30/native/exuvia.png"
-  },
-  {
-   "file": "../development/OBSERVATION_STAGE29.md",
-   "name": "OBSERVATION_STAGE29.md",
-   "title": "第29段階：ゆっくり移る木漏れ日（v029）",
-   "image": null
-  },
-  {
-   "file": "../development/OBSERVATION_STAGE30.md",
-   "name": "OBSERVATION_STAGE30.md",
-   "title": "第30段階：タイトルと終わりの一枚（v030）",
-   "image": "../development/checks/stages27_30/native/title.png"
-  },
-  {
-   "file": "../development/OBSERVATION_STAGE35.md",
-   "name": "OBSERVATION_STAGE35.md",
-   "title": "第31〜35段階：川辺の観察 v035",
-   "image": "../development/checks/stages31_35/native_final/river_bank_v002.png"
+   "label": "第26段階",
+   "image": {
+    "s": "thumbs/s/stages22_26__ui_final__watch_finished.jpg",
+    "m": "thumbs/m/stages22_26__ui_final__watch_finished.jpg",
+    "orig": "../development/checks/stages22_26/ui_final/watch_finished.png",
+    "anim": false,
+    "name": "watch_finished.png"
+   }
   },
   {
    "file": "../development/RIVER_PROTOTYPE.md",
    "name": "RIVER_PROTOTYPE.md",
    "title": "小川の試作と、これからの作り方",
-   "image": "../development/checks/river_v001/godot_refined/river_bank.png"
+   "label": "小川の試作",
+   "image": {
+    "s": "thumbs/s/river_v001__godot_refined__river_bank.jpg",
+    "m": "thumbs/m/river_v001__godot_refined__river_bank.jpg",
+    "orig": "../development/checks/river_v001/godot_refined/river_bank.png",
+    "anim": false,
+    "name": "river_bank.png"
+   }
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE27.md",
+   "name": "OBSERVATION_STAGE27.md",
+   "title": "第27段階：根元と道端の小物（v027）",
+   "label": "第27段階",
+   "image": {
+    "s": "thumbs/s/stages27_30__native__litter_on.jpg",
+    "m": "thumbs/m/stages27_30__native__litter_on.jpg",
+    "orig": "../development/checks/stages27_30/native/litter_on.png",
+    "anim": false,
+    "name": "litter_on.png"
+   }
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE28.md",
+   "name": "OBSERVATION_STAGE28.md",
+   "title": "第28段階：幹の抜け殻（v028）",
+   "label": "第28段階",
+   "image": {
+    "s": "thumbs/s/stages27_30__native__exuvia.jpg",
+    "m": "thumbs/m/stages27_30__native__exuvia.jpg",
+    "orig": "../development/checks/stages27_30/native/exuvia.png",
+    "anim": false,
+    "name": "exuvia.png"
+   }
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE29.md",
+   "name": "OBSERVATION_STAGE29.md",
+   "title": "第29段階：ゆっくり移る木漏れ日（v029）",
+   "label": "第29段階",
+   "image": {
+    "s": "thumbs/s/stages27_30__native__shade_000.jpg",
+    "m": "thumbs/m/stages27_30__native__shade_000.jpg",
+    "orig": "../development/checks/stages27_30/native/shade_000.png",
+    "anim": false,
+    "name": "shade_000.png"
+   }
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE30.md",
+   "name": "OBSERVATION_STAGE30.md",
+   "title": "第30段階：タイトルと終わりの一枚（v030）",
+   "label": "第30段階",
+   "image": {
+    "s": "thumbs/s/stages27_30__native__title.jpg",
+    "m": "thumbs/m/stages27_30__native__title.jpg",
+    "orig": "../development/checks/stages27_30/native/title.png",
+    "anim": false,
+    "name": "title.png"
+   }
   },
   {
    "file": "../development/CAMERA_PAN.md",
    "name": "CAMERA_PAN.md",
    "title": "v030：Shiftで視点を平行移動",
-   "image": null
+   "label": "平行移動",
+   "image": {
+    "s": "thumbs/s/camera_pan__native__title.jpg",
+    "m": "thumbs/m/camera_pan__native__title.jpg",
+    "orig": "../development/checks/camera_pan/native/title.png",
+    "anim": false,
+    "name": "title.png"
+   }
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE35.md",
+   "name": "OBSERVATION_STAGE35.md",
+   "title": "第31〜35段階：川辺の観察 v035",
+   "label": "第31〜35段階",
+   "image": {
+    "s": "thumbs/s/stages31_35__native_final__river_bank_v002.jpg",
+    "m": "thumbs/m/stages31_35__native_final__river_bank_v002.jpg",
+    "orig": "../development/checks/stages31_35/native_final/river_bank_v002.png",
+    "anim": false,
+    "name": "river_bank_v002.png"
+   }
+  }
+ ],
+ "owner_turn": [
+  {
+   "key": "pilot",
+   "title": "仮操作（v035）を触って、感触を確かめる",
+   "how": "v035のアプリ→詳細→観察の下の方「蝉を操作する（小さな試作）」をON。WASD／矢印で移動、Jで離陸・着地、E／Qで上下",
+   "image": {
+    "s": "thumbs/s/stages31_35__native_final__pilot_ui.jpg",
+    "m": "thumbs/m/stages31_35__native_final__pilot_ui.jpg",
+    "orig": "../development/checks/stages31_35/native_final/pilot_ui.png",
+    "anim": false,
+    "name": "pilot_ui.png"
+   },
+   "record": "OBSERVATION_STAGE35.md"
+  },
+  {
+   "key": "101",
+   "id": "101",
+   "title": "3分ほど見守るだけの場面",
+   "how": "詳細→観察→「3分の見守りを始める」。Spaceで停止・再開",
+   "image": {
+    "s": "thumbs/s/stages17_21__watch_150.jpg",
+    "m": "thumbs/m/stages17_21__watch_150.jpg",
+    "orig": "../development/checks/stages17_21/watch_150.png",
+    "anim": false,
+    "name": "watch_150.png"
+   },
+   "record": "OBSERVATION_STAGE21.md",
+   "status": "review"
+  },
+  {
+   "key": "108",
+   "id": "108",
+   "title": "一枚の写真を持ち帰る",
+   "how": "記録タブで写真を一枚選び、観察→「今日はここまで」",
+   "image": {
+    "s": "thumbs/s/stages22_26__ui_final__keepsake_ui.jpg",
+    "m": "thumbs/m/stages22_26__ui_final__keepsake_ui.jpg",
+    "orig": "../development/checks/stages22_26/ui_final/keepsake_ui.png",
+    "anim": false,
+    "name": "keepsake_ui.png"
+   },
+   "record": "OBSERVATION_STAGE25.md",
+   "status": "review"
+  },
+  {
+   "key": "120",
+   "id": "120",
+   "title": "タイトルと終わりの一枚を試す",
+   "how": "タイトル→観察をはじめる→観察→「今日はここまで」で終了画面へ",
+   "image": {
+    "s": "thumbs/s/stages27_30__native__title.jpg",
+    "m": "thumbs/m/stages27_30__native__title.jpg",
+    "orig": "../development/checks/stages27_30/native/title.png",
+    "anim": false,
+    "name": "title.png"
+   },
+   "record": "OBSERVATION_STAGE30.md",
+   "status": "done"
+  }
+ ],
+ "hero": [
+  {
+   "s": "thumbs/s/stages31_35__native_final__cicada_by_river.jpg",
+   "m": "thumbs/m/stages31_35__native_final__cicada_by_river.jpg",
+   "orig": "../development/checks/stages31_35/native_final/cicada_by_river.png",
+   "anim": false,
+   "name": "cicada_by_river.png"
+  },
+  {
+   "s": "thumbs/s/stages31_35__native_final__river_bank_v002.jpg",
+   "m": "thumbs/m/stages31_35__native_final__river_bank_v002.jpg",
+   "orig": "../development/checks/stages31_35/native_final/river_bank_v002.png",
+   "anim": false,
+   "name": "river_bank_v002.png"
+  },
+  {
+   "s": "thumbs/s/stages31_35__native_final__player_flight.jpg",
+   "m": "thumbs/m/stages31_35__native_final__player_flight.jpg",
+   "orig": "../development/checks/stages31_35/native_final/player_flight.png",
+   "anim": false,
+   "name": "player_flight.png"
+  },
+  {
+   "s": "thumbs/s/stages31_35__native_final__river_along_v002.jpg",
+   "m": "thumbs/m/stages31_35__native_final__river_along_v002.jpg",
+   "orig": "../development/checks/stages31_35/native_final/river_along_v002.png",
+   "anim": false,
+   "name": "river_along_v002.png"
+  },
+  {
+   "s": "thumbs/s/stages31_35__native_final__river_evening.jpg",
+   "m": "thumbs/m/stages31_35__native_final__river_evening.jpg",
+   "orig": "../development/checks/stages31_35/native_final/river_evening.png",
+   "anim": false,
+   "name": "river_evening.png"
   }
  ],
  "git": {
-  "commit": "2b20f65",
+  "commit": "0a5b9c9",
   "branch": "claude/happy-newton-enz45f",
   "recent": [
    {
     "date": "2026-10-31",
+    "hash": "0a5b9c9",
+    "subject": "docs: Gitの図解READMEを2つの図が同じ形で並ぶよう整理"
+   },
+   {
+    "date": "2026-10-31",
+    "hash": "7d3d8d7",
+    "subject": "docs: Branchの解説図をGit資料へ追加"
+   },
+   {
+    "date": "2026-10-31",
+    "hash": "5e984c4",
+    "subject": "docs: Gitの図解をまとめ進捗画面の本体統合を記録"
+   },
+   {
+    "date": "2026-10-31",
+    "hash": "d31aa9b",
+    "subject": "Merge pull request #1 from mizumori-24522/claude/happy-newton-enz45f"
+   },
+   {
+    "date": "2026-10-31",
+    "hash": "e603bfd",
+    "subject": "docs: 進捗画面PRの確認メモを既存記録の末尾へ配置"
+   },
+   {
+    "date": "2026-10-31",
+    "hash": "40285a7",
+    "subject": "docs: 元の制作入口資料を保存しClaudeの進捗画面PRの確認先を記録"
+   },
+   {
+    "date": "2026-10-31",
+    "hash": "2fa52d5",
+    "subject": "docs: 進捗画面「蝉Final 制作の地図（仮題）」の最初の雛型を追加"
+   },
+   {
+    "date": "2026-10-31",
     "hash": "2b20f65",
     "subject": "docs: Claudeクラウド用の進捗画面資料の準備を引き継ぎに記録"
-   },
-   {
-    "date": "2026-10-31",
-    "hash": "c416dbe",
-    "subject": "docs: Claudeクラウドへ進捗HTML雛型を頼む依頼文とデザイン参考を追加"
-   },
-   {
-    "date": "2026-10-31",
-    "hash": "912ea53",
-    "subject": "docs: 川辺の観察v035の統合と通常作業先の検証を記録"
-   },
-   {
-    "date": "2026-10-31",
-    "hash": "c552818",
-    "subject": "feat: 川辺の観察v035へ川v002と限定的な蝉操作を追加"
-   },
-   {
-    "date": "2026-10-31",
-    "hash": "b845032",
-    "subject": "docs: 蝉の直接操作を最終目標に加える方針へ更新"
-   },
-   {
-    "date": "2026-10-31",
-    "hash": "c427107",
-    "subject": "docs: 観察アプリの重複起動を避け確認後に終了する運用を記録"
-   },
-   {
-    "date": "2026-10-31",
-    "hash": "381efee",
-    "subject": "docs: 平行移動対応版の統合と検証を記録"
-   },
-   {
-    "date": "2026-10-31",
-    "hash": "2f0bacc",
-    "subject": "feat: Shiftで視点を平行移動し第31〜35段階の計画を記録"
    }
   ]
  }
