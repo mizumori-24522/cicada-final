@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "native_start_return": true,
+    "physical_w_moves": true,
+    "physical_space_pauses": true,
+    "physical_j_and_e_fly": true,
+    "physical_j_lands": true,
+    "foreground_cap_60": true,
+    "background_cap_12": true,
+    "macbook_screen_1": true,
+    "no_runtime_errors": true
+  },
+  "count": 9,
+  "notes": "CUAでタイトルのReturn、操作欄のクリック、W600ms、Space、J、E600ms、Jを入力。最小化ボタン後はCUAの状態取得がtimeoutしたため、ネイティブmode=1/復帰は合格扱いにしない。前面60・背面12を記録。試験用appは通常終了シグナルで終了。"
+}

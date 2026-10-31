@@ -1,6 +1,6 @@
 {
   "date": "2026-10-31",
-  "milestone": "観察 v030（地面の小物・抜け殻・移る木漏れ日・タイトルと終わりの一枚）",
+  "milestone": "川辺の観察 v035（川の統合・岸・水深・風と、限定範囲の仮操作）",
   "status": "verified",
   "completed": [
     "003",
@@ -91,27 +91,24 @@
     "096"
   ],
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
-  "details": "OBSERVATION_STAGE30.md",
-  "next": "直接操作を目指す方針へ更新。小さな操作試作と、川中心の第31〜35段階案の優先順を見直す。実装は未着手。音は保留。",
+  "details": "OBSERVATION_STAGE35.md",
+  "next": "仮操作の感触を確認し、歩行アニメ・飛行中のカメラ・操作範囲を育てる候補。音は保留。",
   "verification": {
-    "presentation_checks": 58,
-    "journey_regression_checks": 39,
-    "source_input_checks": 13,
-    "exported_input_checks": 13,
-    "source_presentation_checks": 5,
-    "exported_presentation_checks": 5,
-    "automated_native_launches": 2,
-    "failed_native_launches": 0,
-    "normal_launch_screen": 1,
-    "mac_app_exported": true,
-    "codesign_verified": true,
-    "native_return_key_verified": true,
-    "performance_comparison_measured": false,
-    "errors": [],
-    "source_models_unchanged": true
+    "pilot_checks": 40,
+    "riverside_checks": 60,
+    "presentation_regression_checks": 58,
+    "camera_pan_regression_checks": 21,
+    "native_input_checks": 17,
+    "native_flow_checks": 7,
+    "manual_checks": 9,
+    "screen": 1,
+    "bones": 33,
+    "actions": 7,
+    "native_minimization_full_cycle_verified": false,
+    "runtime_errors": []
   },
-  "main_integrated": true,
-  "canonical_launcher_verified": true,
+  "main_integrated": false,
+  "canonical_launcher_verified": false,
   "scope_notes": {
     "011": "v008で幹・太枝/細枝・葉柄/葉/原型の樹皮片を切替、12条件を同一全景で計測。",
     "016": "v007で短草・長草・広葉の草株の3形状を実装。",
@@ -170,6 +167,22 @@
         "canonical_import_and_validate": true
       },
       "implementation_commit": "10246dd"
+    },
+    {
+      "id": "riverside_v035",
+      "stages": [
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "status": "verified",
+      "details": "OBSERVATION_STAGE35.md",
+      "app": "/Users/mizumori/SemiFinal/builds/macOS/v035-r1/SemiFinal_Observation_v035_r1.app",
+      "river_version": "v002",
+      "direct_control": "limited_prototype",
+      "audio": "deferred"
     }
   ],
   "stage16_status": "実装・検証済み。第17〜21段階とまとめてmainへ統合。",
@@ -209,7 +222,7 @@
     "raw_download_directory": "/Users/mizumori/SemiFinal/audio_sources/downloads/",
     "own_recording_directory": "/Users/mizumori/SemiFinal/audio_sources/recordings/"
   },
-  "milestone_implementation_commit": "75652c7",
+  "milestone_implementation_commit": "pending",
   "camera_pan": {
     "status": "verified",
     "details": "CAMERA_PAN.md",
@@ -224,13 +237,13 @@
   "game_direction": {
     "updated": "2026-10-31",
     "owner_intent": "最終的には蝉を直接操作できるゲームにする。翅と既存の動作を活かしたい。",
-    "direct_control_status": "not_implemented",
+    "direct_control_status": "limited_prototype_verified",
     "undecided": [
-      "操作方式とキー割当",
-      "飛行・着地の仕組み",
-      "本編の目的と結末",
-      "観察モードとの切替"
+      "操作キー・速度の本採用",
+      "歩行専用アニメ",
+      "幹を登る動き",
+      "本編の目的と結末"
     ],
-    "next_candidate": "川の細部改良に先立ち、小さな操作試作を検討。未着手。"
+    "next_candidate": "仮操作を触って感触を確認。歩行アニメ・飛行中カメラ・操作範囲の改善。"
   }
 }

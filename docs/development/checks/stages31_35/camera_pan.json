@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "body_not_moved": true,
+    "bookmark_keeps_pan": true,
+    "distance_scales_pan": true,
+    "gesture_duplicate_once": true,
+    "gesture_over_ui_ignored": true,
+    "horizontal_screen_axis": true,
+    "no_errors": true,
+    "orientation_preserved": true,
+    "pan_releases_leaf_follow": true,
+    "plain_mouse_still_orbits": true,
+    "rejects_infinity": true,
+    "rejects_nan": true,
+    "release_ends_drag": true,
+    "reset_clears_pan": true,
+    "retina_normalization": true,
+    "shift_gesture_routes_pan": true,
+    "shift_mouse_routes_pan": true,
+    "title_blocks_pan": true,
+    "vertical_screen_axis": true,
+    "view_button_resets_pan": true,
+    "zoom_preserved": true
+  },
+  "count": 21,
+  "failed": []
+}

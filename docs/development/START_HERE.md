@@ -1,19 +1,23 @@
 # 蝉Final：まず観察してみる
 
 
-このMacで、いま出来ている風景と蝉を試すための案内です。遊び方を決める前の観察試作で、蝉を直接操縦するゲームにはしていません。
+このMacで、風景と蝉の動きを試すための案内です。観察に加え、小さな直接操作の試作を選べます。
 
 ## いま開くもの：Macアプリ
 
-Finderで **SemiFinal_Observation_v030_pan.app** をダブルクリックします。
+Finderで **SemiFinal_Observation_v035_r1.app** をダブルクリック。
 
-`/Users/mizumori/SemiFinal/builds/macOS/v030-pan/SemiFinal_Observation_v030_pan.app`
+`/Users/mizumori/SemiFinal/builds/macOS/v035-r1/SemiFinal_Observation_v035_r1.app`
 
-タイトルの「観察をはじめる」から木陰へ進みます。GodotエディタやBlenderを先に開く必要はありません。ソースからは `/Users/mizumori/cicada-final/godot/observation/蝉Finalのタイトルから開く.command`。[第27〜30段階・画像・使い方](OBSERVATION_STAGE30.md)。以前のv026と平行移動追加前のv030も残しています。
+タイトル→**観察をはじめる**。GodotエディタやBlenderを先に開く必要はありません。ソースは `/Users/mizumori/cicada-final/godot/observation/川辺の観察v035を開く.command`。[第31〜35段階・画像・検証](OBSERVATION_STAGE35.md)。旧appも残しています。
 
-## 追加の小川を見たいとき
+## 川を見る／蝉を動かす
 
-`/Users/mizumori/cicada-final/godot/observation/小川の比較を開く.command` をダブルクリック。詳細→**川**で岸辺・流れ方向・真上を選び、「小川を表示」のON/OFFで元の草原と比較できます。Spaceで水面も停止／再開。[画像・Blenderファイル・次の改良計画](RIVER_PROTOTYPE.md)。通常のv026アプリとは別の試作です。
+**詳細→川**で岸辺・流れ方向・真上・川辺の蝉。川ON/OFFとv001/v002を見比べられます。Spaceで水面や風も停止します。
+
+**詳細→観察**の下の方へスクロールして **蝉を操作する（小さな試作）** をON。WASD／矢印で移動、Jで離陸・着地、E/Qで上下。OFFで元の足場へ戻ります。歩行アニメは仮で、操作できる範囲も限定しています。
+
+前面は最大60fps、背面は12fpsへ抑制します。観察appは一度に1個にし、終えたら閉じてください。
 
 ## 最初の小さな練習
 

@@ -1,0 +1,7 @@
+Godot Engine v4.6.2.stable.official.71f334935 - https://godotengine.org
+Metal 4.0 - Forward Mobile - Using Device #0: Apple - Apple M2 (Apple8)
+
+WINDOW_PROBE { "before": 0, "flags": false, "focus": true }
+WINDOW_PROBE { "after": 0, "mode": 0, "display": 0, "focused": false }
+WINDOW_PROBE { "after": 1, "mode": 0, "display": 0, "focused": false }
+WINDOW_PROBE { "after": 2, "mode": 0, "display": 0, "focused": false }

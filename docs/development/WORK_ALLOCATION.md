@@ -1,5 +1,7 @@
 # 作業担当と引き継ぎ
 
+2026-10-31：第31〜35段階を `codex/observation-stages31-35` で実装・検証。中断前はCodex内で素材・操作・統合レビューを分担し、再開後は仕上げを直列で実施。Claudeへの追加依頼なし。[結果・使い方](OBSERVATION_STAGE35.md)。旧版と原本を保持し、確認用appは終了。最新版は `/Users/mizumori/SemiFinal/builds/macOS/v035-r1/SemiFinal_Observation_v035_r1.app`。音は保留。
+
 2026-10-31：Codexが `codex/camera-pan-v030` でShift平行移動を追加。共通カメラ入力、画面内の案内、Mac版の改訂指定、検証と記録を変更。v030の旧appを保持し、v030-panへ保存。第31〜35段階は計画のみ。Claudeへの追加依頼なし。
 
 2026-10-31：持ち主の依頼で第27〜30段階をCodexが `codex/observation-stages27-30` で実装・検証。地面の小物・抜け殻は新しいBlender/GLB、光とタイトル/終了画面は新規の継承シーンで追加。Mac用v030を書き出し、実装 `75652c7` をmainへ統合。普段の作業先でも取り込み・構造検証済み。[使い方・画像・結果](OBSERVATION_STAGE30.md)。新規58・既存39項目、MacBookでソースとappを確認。Claudeへの追加依頼は行っていない。小川v001と元のモデル・旧シーン・旧appを保持。音の導入は保留。
@@ -37,7 +39,7 @@
 ## 正とする場所
 
 - リポジトリ：`/Users/mizumori/cicada-final`、GitHubの `mizumori-24522/cicada-final` のmain。
-- 最新の起動口：`godot/observation/蝉Finalのタイトルから開く.command`。Mac appは `/Users/mizumori/SemiFinal/builds/macOS/v030/SemiFinal_Observation_v030.app`。
+- 最新の起動口：`godot/observation/川辺の観察v035を開く.command`。Mac appは `/Users/mizumori/SemiFinal/builds/macOS/v035-r1/SemiFinal_Observation_v035_r1.app`。
 - [最初の案内](START_HERE.md)／[現在の進捗](PROGRESS.json)／[第27〜30段階の画像と検証](OBSERVATION_STAGE30.md)。
 - 別フォルダの `cicada-final-worktrees/observation-stageN` は制作ブランチの作業用コピー。次の作業は最新mainから始める。
 

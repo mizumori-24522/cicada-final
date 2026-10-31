@@ -1,0 +1,14 @@
+{
+  "stage": 35,
+  "revision": "r1",
+  "scene": "res://observation/riverside_v035.tscn",
+  "app": "/Users/mizumori/SemiFinal/builds/macOS/v035-r1/SemiFinal_Observation_v035_r1.app",
+  "binary": "/Users/mizumori/SemiFinal/builds/macOS/v035-r1/SemiFinal_Observation_v035_r1.app/Contents/MacOS/SemiFinalObservation",
+  "source_root": "/Users/mizumori/cicada-final-worktrees/observation-stages31-35",
+  "binary_sha256": "d8a6e4f0d2765ea0f57a0073a4be267263f9e8ee721f5999ab8698c427790348",
+  "template_sha256": "bf4bc195bb4dbe5edf7067582c5b1c428de70eaf552b9c284dd533a8c3d70717",
+  "signing": "macOS codesign ad-hoc for local testing",
+  "notarized": false,
+  "audio": "deferred, not connected",
+  "original_project_unchanged": true
+}

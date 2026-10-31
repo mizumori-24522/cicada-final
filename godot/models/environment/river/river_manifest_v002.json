@@ -1,0 +1,168 @@
+{
+  "version": "river_v002",
+  "source": "blender/environment/Meadow_Observation_v004.blend",
+  "source_sha256": "86f57b30fc5880bd0e77ec6fbcabe705b869df35b58ca8e9fb55e678b38cad03",
+  "blend": "blender/environment/River_Prototype_v002.blend",
+  "glb": "godot/models/environment/river/river_landscape_v002.glb",
+  "length_z_m": 36,
+  "water_width_m": [
+    1.5403662019631106,
+    2.1612904749795545
+  ],
+  "water_drop_m": 0.108,
+  "center_depth_m": [
+    0.2288303833007812,
+    0.328576416015625
+  ],
+  "ground_vertices_changed": 1143,
+  "ground_outside_unchanged": true,
+  "east_tree_base_unchanged": true,
+  "pebbles": 96,
+  "underwater_pebbles": 26,
+  "end_boulders": 6,
+  "bank_grass_clumps": 245,
+  "bank_grass_root_vertices": 2686,
+  "color_channels": {
+    "RiverGround": "R=bank,G=wet,B=unused,A=1",
+    "RiverWater": "R=actual depth / 0.5m,G/B=unused,A=1",
+    "RiverBankGrass": "R=palette,G=bend weight,B=phase,A=1"
+  },
+  "provenance": "authored geometry, existing authored ground texture; no downloaded imagery",
+  "mesh_stats": {
+    "RiverGround": {
+      "vertices": 10201,
+      "triangles": 20000
+    },
+    "RiverWater": {
+      "vertices": 1885,
+      "triangles": 3456
+    },
+    "RiverPebbles": {
+      "vertices": 1152,
+      "triangles": 1920
+    },
+    "RiverBankGrass": {
+      "vertices": 4029,
+      "triangles": 1343
+    }
+  },
+  "samples": [
+    {
+      "z": -18,
+      "center_x": 12.169821621655322,
+      "left_width": 1.0211560710761154,
+      "right_width": 0.7568432307310348,
+      "water_y": -0.20600000000000002,
+      "bed_y": -0.534576416015625,
+      "analytic_bed_y": -0.5378088483444416
+    },
+    {
+      "z": -12,
+      "center_x": 12.03241858172921,
+      "left_width": 0.737991856959254,
+      "right_width": 0.8091049254289951,
+      "water_y": -0.224,
+      "bed_y": -0.5044212341308594,
+      "analytic_bed_y": -0.516534959622134
+    },
+    {
+      "z": -7,
+      "center_x": 12.295992716014982,
+      "left_width": 0.7979360554436736,
+      "right_width": 0.9665131917824049,
+      "water_y": -0.23900000000000002,
+      "bed_y": -0.5627269744873047,
+      "analytic_bed_y": -0.5684873087527099
+    },
+    {
+      "z": 0,
+      "center_x": 13.379425538604202,
+      "left_width": 0.9078137063113085,
+      "right_width": 1.1272354486978073,
+      "water_y": -0.26,
+      "bed_y": -0.5297508239746094,
+      "analytic_bed_y": -0.5350386090827246
+    },
+    {
+      "z": 5,
+      "center_x": 14.032247495440645,
+      "left_width": 1.0203860244923533,
+      "right_width": 1.0816839903135769,
+      "water_y": -0.275,
+      "bed_y": -0.5193996429443359,
+      "analytic_bed_y": -0.5191269849595674
+    },
+    {
+      "z": 10,
+      "center_x": 13.48851328715549,
+      "left_width": 0.9636350950208354,
+      "right_width": 0.9289089127487599,
+      "water_y": -0.29000000000000004,
+      "bed_y": -0.5786514282226562,
+      "analytic_bed_y": -0.5849255481370939
+    },
+    {
+      "z": 14,
+      "center_x": 13.222963997595683,
+      "left_width": 0.907111239758429,
+      "right_width": 0.8065922051411469,
+      "water_y": -0.30200000000000005,
+      "bed_y": -0.5308303833007812,
+      "analytic_bed_y": -0.5348712225316812
+    }
+  ],
+  "cameras": {
+    "River_Overview": {
+      "eye": [
+        3,
+        8,
+        13
+      ],
+      "target": [
+        5,
+        2,
+        -4
+      ],
+      "blender_lens_mm": 40
+    },
+    "River_Bank": {
+      "eye": [
+        16.3,
+        1.7,
+        6
+      ],
+      "target": [
+        12.8,
+        -0.1,
+        1
+      ],
+      "blender_lens_mm": 45
+    },
+    "River_Along": {
+      "eye": [
+        13.7,
+        1.6,
+        13
+      ],
+      "target": [
+        12.5,
+        -0.1,
+        -7
+      ],
+      "blender_lens_mm": 42
+    },
+    "River_Plan": {
+      "eye": [
+        12.8,
+        29,
+        2
+      ],
+      "target": [
+        12.8,
+        0,
+        0
+      ],
+      "blender_lens_mm": 36
+    }
+  }
+}

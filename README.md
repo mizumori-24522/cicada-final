@@ -1,11 +1,8 @@
 # 蝉Final（cicada-final）
 
-**最新は平行移動対応の観察 v030です。** このMacでは `/Users/mizumori/SemiFinal/builds/macOS/v030-pan/SemiFinal_Observation_v030_pan.app` をFinderでダブルクリック。
-Shift＋右ドラッグ／Shift＋2本指で視点の平行移動ができます。枯れ葉・小枝・小石、幹の抜け殻、ゆっくり移る木漏れ日を追加。タイトルから木陰の観察へ入り、選んだ写真を振り返って区切れます。以前のv026も保存。
-[最初の案内](docs/development/START_HERE.md)、[第27〜30段階・確認画像・検証](docs/development/OBSERVATION_STAGE30.md)、[現在の状況](HANDOFF.md)。ソースからは `godot/observation/蝉Finalのタイトルから開く.command`。音の導入は一旦保留。[再開メモ・素材配置パス・ClaudeとCodexの分担](docs/audio/README.md)。
-
-
-**追加試作：小川 v001。** `godot/observation/小川の比較を開く.command` で、4視点と元の草原との切替を試せます。Blenderは `blender/environment/River_Prototype_v001.blend`。[画像・操作・今後の改良計画](docs/development/RIVER_PROTOTYPE.md)。川は専用シーンで、上記v026のappには未収録。
+**最新は川辺の観察 v035です。** このMacでは `/Users/mizumori/SemiFinal/builds/macOS/v035-r1/SemiFinal_Observation_v035_r1.app` をFinderで開きます。
+詳細→川で、川・岸・浅瀬・草を眺め、元の草原や川v001とも比較できます。詳細→観察の下の方では、WASDとJなどで蝉を動かす仮の試作も選べます。右ドラッグ・2本指で回転、Shiftを加えると平行移動、Pで写真。
+[最初の案内](docs/development/START_HERE.md)／[第31〜35段階・画像・検証](docs/development/OBSERVATION_STAGE35.md)／[現在の状況](HANDOFF.md)。ソースは `godot/observation/川辺の観察v035を開く.command`。以前のv030-pan、草原・川・蝉の原本を保持。音は保留。[音の再開メモ](docs/audio/README.md)。
 
 蝉（アブラゼミ）の最期を描く PC ゲームの制作リポジトリ。タイトルは「セミファイナル」＝仰向けで死んだふりをして、近づくと暴れる蝉との掛け言葉。
 
