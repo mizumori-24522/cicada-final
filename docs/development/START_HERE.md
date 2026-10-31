@@ -3,13 +3,13 @@
 
 このMacで、いま出来ている風景と蝉を試すための案内です。遊び方を決める前の観察試作で、蝉を直接操縦するゲームにはしていません。
 
-## いま開くもの
+## いま開くもの：Macアプリ
 
-Finderで **SemiFinal_Observation_v026.app** をダブルクリックします。Godotエディタを開かずに観察できます。
+Finderで **SemiFinal_Observation_v030.app** をダブルクリックします。
 
-`/Users/mizumori/SemiFinal/builds/macOS/v026/SemiFinal_Observation_v026.app`
+`/Users/mizumori/SemiFinal/builds/macOS/v030/SemiFinal_Observation_v030.app`
 
-Blenderを前面に出しておく必要はありません。ソースから確認する場合は `/Users/mizumori/cicada-final/godot/observation/蝉Finalの観察試作を開く.command` を使えます。[第22〜26段階と確認画像](OBSERVATION_STAGE26.md)。
+タイトルの「観察をはじめる」から木陰へ進みます。GodotエディタやBlenderを先に開く必要はありません。ソースからは `/Users/mizumori/cicada-final/godot/observation/蝉Finalのタイトルから開く.command`。[第27〜30段階・画像・使い方](OBSERVATION_STAGE30.md)。以前のv026アプリも残しています。
 
 ## 追加の小川を見たいとき
 
@@ -17,12 +17,12 @@ Blenderを前面に出しておく必要はありません。ソースから確�
 
 ## 最初の小さな練習
 
-1. 詳細を開き、**観察→3分の見守りを始める**。蝉の小さな変化から夕方の区切りまで、写真を撮りながら見られます。
+1. タイトルで**観察をはじめる**。**詳細→観察**から、地面の小物、幹の抜け殻、生体との比較、木陰の地面を順に見ます。
 2. **Space**で停止／再開。右ドラッグ・2本指で回転、**P**でUIなしの写真を保存します。
-3. **記録**タブで写真を選び、**この写真を思い出の1枚にする**で選択を保存できます。文字入力を終えるときはEsc。
-4. **木と風**で画質・翅のまだら模様・遠くの草を切り替えて比べられます。これらの設定は次回にも残ります。
-4. **木と風**で木別の効果・基準風量・画質3段階を比較します。細かな旧版比較は**点検**へ。
-5. 通常の観察では蝉を左クリックして接写へ。**O**で全景、T/Bは従来通り。見守りの途中は「途中で終える」で通常の観察へ戻れます。
+3. **記録**タブで写真を選び、**この写真を思い出の1枚にする**。文字入力を終えるときはEsc。
+4. **観察→今日はここまで**で、選んだ写真とメモを振り返ります。写真がなくても区切れます。「写真を選ぶ」「観察を続ける」で戻れます。
+5. **木と風**で小物・抜け殻・移る光をON/OFFして比較します。**光だけ2分進めて比べる**は、蝉や風を進めずに光だけを進める確認です。
+6. **3分の見守り**も使えます。最後に同じ終了画面へ進みます。次回のタイトルから、前に選んだ一枚を見られます。
 
 このMacの通常サイズでは2880×1800pxで保存できました。画像の大きさはウィンドウの描画サイズに合わせて変わります。
 
@@ -62,7 +62,7 @@ Spaceで止めている間もカメラと写真は使えます。動作や足場
 
 `/Users/mizumori/Library/Application Support/Godot/app_userdata/蝉Final ビューア/screenshots`
 
-木・草の全体表示、風の強さ、詳細欄、しおりは同じアプリ用フォルダの設定ファイルへ保存します。蝉の姿勢や一時停止状態は次回に持ち越しません。毎回「昼」「混合の草」「新版の地面と木・全パーツ・樹皮の凹凸ON」「距離表示は自動」「木の風揺れON」「新版の樹皮」「接写の影ON」「落ち葉ON」「風のゆらぎON」から始まります。画質と見守りの進行は次回へ保存しません。写真とメモの履歴は observation_journal.json に残ります。今回より前の写真は履歴へ自動取込みしません。
+木・草の全体表示、風の強さ、詳細欄、しおりは同じアプリ用フォルダの設定ファイルへ保存します。蝉の姿勢や一時停止状態は次回に持ち越しません。毎回「昼」「混合の草」「新版の地面と木・全パーツ・樹皮の凹凸ON」「距離表示は自動」「木の風揺れON」「新版の樹皮」「接写の影ON」「落ち葉ON」「風のゆらぎON」から始まります。画質は保存し、見守りの進行は次回へ保存しません。今回の小物・抜け殻・移る光は毎回ON、光の時計は0から始まります。写真とメモの履歴は observation_journal.json に残ります。今回より前の写真は履歴へ自動取込みしません。
 
 ## Blenderで形を見たいとき
 
@@ -70,7 +70,9 @@ Spaceで止めている間もカメラと写真は使えます。動作や足場
 
 `/Users/mizumori/SemiFinal/assets/meadow/SemiFinal_Meadow_Kusunoki_v003.blend`
 
-Godot向けに整理した最新の環境素材は `/Users/mizumori/cicada-final/blender/environment/Meadow_Observation_v004.blend` にあります。幹と薄い樹皮片だけの部品ファイルは `Tree_Bark_Closeup_v001.blend` です。全体の新しい版ではありません。旧版も保存しています。Godotの写真や視点を変えても、Blenderの形が自動で変更されるわけではありません。
+小物と抜け殻の素材は `/Users/mizumori/cicada-final/blender/environment/Meadow_Details_v001.blend`。見本の抜け殻は3倍表示で、非表示のExport_Detailsに縮尺1の素材があります。
+
+Godot向けに整理した地面・大木の環境素材は `/Users/mizumori/cicada-final/blender/environment/Meadow_Observation_v004.blend` にあります。幹と薄い樹皮片だけの部品ファイルは `Tree_Bark_Closeup_v001.blend` です。全体の新しい版ではありません。旧版も保存しています。Godotの写真や視点を変えても、Blenderの形が自動で変更されるわけではありません。
 
 ## まだ作っていないもの
 

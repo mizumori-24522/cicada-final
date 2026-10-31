@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "provenance": "authored procedural geometry and solid colors; no downloaded textures",
+  "exuvia_body_length_m": 0.03,
+  "assets": {
+    "DryLeaf_A": {
+      "triangles": 84,
+      "vertices": 63
+    },
+    "DryLeaf_B": {
+      "triangles": 84,
+      "vertices": 63
+    },
+    "Twig_A": {
+      "triangles": 72,
+      "vertices": 42
+    },
+    "Twig_B": {
+      "triangles": 72,
+      "vertices": 42
+    },
+    "Pebble_A": {
+      "triangles": 20,
+      "vertices": 12
+    },
+    "Pebble_B": {
+      "triangles": 20,
+      "vertices": 12
+    },
+    "Exuvia": {
+      "triangles": 1508,
+      "vertices": 892
+    }
+  }
+}

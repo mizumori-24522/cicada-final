@@ -1,8 +1,8 @@
 # 蝉Final（cicada-final）
 
-**最新は観察 v026です。** このMacでは `/Users/mizumori/SemiFinal/builds/macOS/v026/SemiFinal_Observation_v026.app` をFinderでダブルクリック。
-画質などの設定保存、翅のまだら模様、遠景の草の削減、思い出の写真選択まで使えるMac用の観察試作です。3分の見守りも継続。
-[最初の案内](docs/development/START_HERE.md)、[第22〜26段階の変更と検証](docs/development/OBSERVATION_STAGE26.md)、[現在の状況](HANDOFF.md)。ソースからは `godot/observation/蝉Finalの観察試作を開く.command`。音の導入は一旦保留。[再開メモ・素材配置パス・ClaudeとCodexの分担](docs/audio/README.md)。
+**最新は観察 v030です。** このMacでは `/Users/mizumori/SemiFinal/builds/macOS/v030/SemiFinal_Observation_v030.app` をFinderでダブルクリック。
+枯れ葉・小枝・小石、幹の抜け殻、ゆっくり移る木漏れ日を追加。タイトルから木陰の観察へ入り、選んだ写真を振り返って区切れます。以前のv026も保存。
+[最初の案内](docs/development/START_HERE.md)、[第27〜30段階・確認画像・検証](docs/development/OBSERVATION_STAGE30.md)、[現在の状況](HANDOFF.md)。ソースからは `godot/observation/蝉Finalのタイトルから開く.command`。音の導入は一旦保留。[再開メモ・素材配置パス・ClaudeとCodexの分担](docs/audio/README.md)。
 
 
 **追加試作：小川 v001。** `godot/observation/小川の比較を開く.command` で、4視点と元の草原との切替を試せます。Blenderは `blender/environment/River_Prototype_v001.blend`。[画像・操作・今後の改良計画](docs/development/RIVER_PROTOTYPE.md)。川は専用シーンで、上記v026のappには未収録。

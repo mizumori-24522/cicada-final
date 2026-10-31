@@ -1,3 +1,9 @@
+> **最新：第27〜30段階／観察 v030（2026-10-31）**
+> 地面の小物80個、実寸30mmの抜け殻、ゆっくり移る木漏れ日、タイトルと選んだ写真の終了画面を追加。[4段階・画像・操作・検証](docs/development/OBSERVATION_STAGE30.md)。
+> このMacで開く：`/Users/mizumori/SemiFinal/builds/macOS/v030/SemiFinal_Observation_v030.app`。ソース：`godot/observation/蝉Finalのタイトルから開く.command`。タイトル→観察→詳細から各部へ。記録で一枚を選び、観察→今日はここまで。3分の見守りの最後も終了画面へ進む。
+> 新規58項目・既存v026の39項目、appの33骨7動作と構造、ソース/appのMacBook screen 1表示を確認。各表示で入力13・新しい流れ5項目。appではReturn実入力も確認し、最後は試験用引数を外した通常保存先へ戻した。追加の性能比較は未計測。小物5,224三角形、抜け殻1,508三角形。写真・設定は既存の保存場所を継続。
+> Blender素材：`blender/environment/Meadow_Details_v001.blend`（原寸素材と見本）。MCPで表示確認。元の草原・環境v004・蝉v7・既存のGLB・旧シーンとv026appは保持。川v001は別の比較版のまま。今回もCodexが `codex/observation-stages27-30` で担当し、Claudeへは依頼していない。音の保留は継続。
+
 > **追加試作：小川 v001（2026-10-30〜31）**
 > 実装保存コミット：`10246dd`。mainへ統合し、普段の作業先でも取り込み・構造検証済み。
 > 持ち主の依頼で、草原右側へ小川を別シーン・別blendで試作。幅約1.6〜2.2m、中心水深約25cm、薄い水面・川床・岸の小石と草。4視点、川のON/OFF、停止と水面の流れを比較できる。[画像・使い方・次の改良計画](docs/development/RIVER_PROTOTYPE.md)。

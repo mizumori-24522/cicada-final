@@ -1,6 +1,6 @@
 {
   "date": "2026-10-31",
-  "milestone": "観察 v026（設定保存・翅の模様・遠景の草・写真選択・Macアプリ）",
+  "milestone": "観察 v030（地面の小物・抜け殻・移る木漏れ日・タイトルと終わりの一枚）",
   "status": "verified",
   "completed": [
     "003",
@@ -54,7 +54,11 @@
     "091",
     "093",
     "097",
-    "098"
+    "098",
+    "111",
+    "112",
+    "115",
+    "120"
   ],
   "partial": [
     "001",
@@ -87,24 +91,27 @@
     "096"
   ],
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
-  "details": "OBSERVATION_STAGE26.md",
-  "next": "追加の小川v001を持ち主が試す。次の改良候補は岸の非対称な形と石・草のまとまり。通常の観察はv026を維持。音の導入は保留。",
+  "details": "OBSERVATION_STAGE30.md",
+  "next": "Mac用v030を持ち主が試し、小物・抜け殻・移る光と、写真を選んで区切る流れの感想から調整する。小川v002の岸の改良は別計画。音の導入は保留。",
   "verification": {
-    "journey_checks": 39,
-    "experience_regression_checks": 55,
-    "input_checks": 13,
-    "native_journey_checks": 4,
-    "grass_benchmark_cases": 4,
-    "successful_visible_launches": 2,
-    "failed_visible_launches": 1,
+    "presentation_checks": 58,
+    "journey_regression_checks": 39,
+    "source_input_checks": 13,
+    "exported_input_checks": 13,
+    "source_presentation_checks": 5,
+    "exported_presentation_checks": 5,
+    "automated_native_launches": 2,
+    "failed_native_launches": 0,
+    "normal_launch_screen": 1,
     "mac_app_exported": true,
     "codesign_verified": true,
-    "launchservices_verified": true,
+    "native_return_key_verified": true,
+    "performance_comparison_measured": false,
     "errors": [],
     "source_models_unchanged": true
   },
-  "main_integrated": true,
-  "canonical_launcher_verified": true,
+  "main_integrated": false,
+  "canonical_launcher_verified": false,
   "scope_notes": {
     "011": "v008で幹・太枝/細枝・葉柄/葉/原型の樹皮片を切替、12条件を同一全景で計測。",
     "016": "v007で短草・長草・広葉の草株の3形状を実装。",
@@ -128,7 +135,11 @@
     "068": "v023で翅の膜・色面6surfaceに写真を使わない局所座標のまだら模様。翅脈4surfaceと原本形状を維持し比較。",
     "084": "v024で10〜28mの距離表示。草の根を保ち、縮小とMultiMesh送出数の制限を組み合わせる。全景2055→891本、速度向上は未確認。",
     "078": "v022で画質・木の本数・草の種類、v023/024で翅の模様と草の距離表示を保存。音量は音導入保留で未対応。",
-    "098": "v026を公式macOSテンプレートからappへ書き出し、内部名を英数字に揃えてad-hoc署名・検証。LaunchServicesと実表示、写真/設定保存をこのMacで確認。公証と他Mac検証は未実施。"
+    "098": "v026を公式macOSテンプレートからappへ書き出し、内部名を英数字に揃えてad-hoc署名・検証。LaunchServicesと実表示、写真/設定保存をこのMacで確認。公証と他Mac検証は未実施。",
+    "111": "v027で枯れ葉・小枝・小石を各2種類。根元と道端の6か所へ80個、seed固定、地面レイで配置。6MultiMesh、衝突追加なし。",
+    "112": "v028で体長30mm・6脚・背中の開口・腹節の自作抜け殻を主木へ配置し、生体と比較。種の識別用の微細形状は省略。",
+    "115": "v029で既存の太陽光1灯を最大1.25/5度・12分周期で往復。Space/OFF/Rと昼夕の見守りに連動。",
+    "120": "v030でタイトル・前に選んだ一枚・終了画面・記録への復帰を比較できるMac版を作成。作品の結末や本編の採用決定は未実施。"
   },
   "audio_status": "2026-10-30：持ち主の依頼で一旦保留。候補調査と再生部品（44項目確認）は保存済み。取得・試聴・採用と観察画面への接続は未実施。再開依頼まで音の取得・加工・組み込みは進めない。再開手順・素材配置パス・Claude/Codexの分担はdocs/audio/README.md。",
   "additional_features": [
@@ -175,12 +186,19 @@
       "stage": 25,
       "status": "prototype_tested",
       "adoption": "未決定",
-      "scope": "写真一覧から1枚を選び、再起動後も選択を保存。点数・自動選定なし。"
+      "scope": "v025の1枚選択・再読込に加え、v030のタイトルと終了画面で同じ写真とメモを表示。点数・自動選定なし。"
+    },
+    {
+      "id": "120",
+      "stage": 30,
+      "status": "prototype_tested",
+      "adoption": "未決定",
+      "scope": "木陰のタイトルから観察へ入り、選んだ一枚で静かに区切る比較版。蝉の最期や本編ルールは確定していない。"
     }
   ],
   "audio_preparation": {
     "status": "component_verified_unconnected",
-    "scene_stage_remains": 26,
+    "scene_stage_remains": 30,
     "details": "../audio/README.md",
     "checks": 44,
     "existing_observation_regression_checks": 55,
@@ -190,6 +208,5 @@
     "resume_status": "deferred_by_owner",
     "raw_download_directory": "/Users/mizumori/SemiFinal/audio_sources/downloads/",
     "own_recording_directory": "/Users/mizumori/SemiFinal/audio_sources/recordings/"
-  },
-  "milestone_implementation_commit": "f7ad61a6f06eadc327eeb48c0558c98ac816ff9b"
+  }
 }

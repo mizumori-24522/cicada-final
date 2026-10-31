@@ -1,0 +1,7 @@
+{
+  "app": "/Users/mizumori/SemiFinal/builds/macOS/v030/SemiFinal_Observation_v030.app",
+  "native_return_key_opens_observation": true,
+  "source_and_exported_tests_screen": 1,
+  "normal_launch": "open -n app --args --screen 1",
+  "test_preferences_restored_to_normal_launch": true
+}

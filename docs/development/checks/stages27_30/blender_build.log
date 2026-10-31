@@ -1,0 +1,30 @@
+/Users/mizumori/cicada-final-worktrees/observation-stages27-30/blender/scripts/build_meadow_details.py:19: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(name);m.diffuse_color=(*color,1);m.use_nodes=True
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+INFO Draco mesh compression is available, use library at /Applications/Blender.app/Contents/Resources/5.0/scripts/addons_core/io_scene_gltf2/libextern_draco.dylib
+09:38:46 | INFO: Starting glTF 2.0 export
+09:38:46 | INFO: Extracting primitive: DryLeaf_A
+09:38:46 | INFO: Primitives created: 2
+09:38:46 | INFO: Extracting primitive: DryLeaf_B
+09:38:46 | INFO: Primitives created: 2
+09:38:46 | INFO: Extracting primitive: Twig_A
+09:38:46 | INFO: Primitives created: 2
+09:38:46 | INFO: Extracting primitive: Twig_B
+09:38:46 | INFO: Primitives created: 2
+09:38:46 | INFO: Extracting primitive: ICO球
+09:38:46 | INFO: Primitives created: 1
+09:38:46 | INFO: Extracting primitive: ICO球.001
+09:38:46 | INFO: Primitives created: 1
+09:38:46 | INFO: Extracting primitive: Exuvia
+09:38:46 | INFO: Primitives created: 3
+09:38:46 | INFO: Finished glTF 2.0 export in 0.01714491844177246 s
+/Users/mizumori/cicada-final-worktrees/observation-stages27-30/blender/scripts/build_meadow_details.py:19: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(name);m.diffuse_color=(*color,1);m.use_nodes=True
+00:18.866  render           | Saved: '/Users/mizumori/cicada-final-worktrees/observation-stages27-30/docs/development/checks/stages27_30/blender_details.png'
+
+情報: 「Meadow_Details_v001.blend」で保存しました
+DETAILS_ASSETS {"version": 1, "provenance": "authored procedural geometry and solid colors; no downloaded textures", "exuvia_body_length_m": 0.03, "assets": {"DryLeaf_A": {"triangles": 84, "vertices": 63}, "DryLeaf_B": {"triangles": 84, "vertices": 63}, "Twig_A": {"triangles": 72, "vertices": 42}, "Twig_B": {"triangles": 72, "vertices": 42}, "Pebble_A": {"triangles": 20, "vertices": 12}, "Pebble_B": {"triangles": 20, "vertices": 12}, "Exuvia": {"triangles": 1508, "vertices": 892}}}
+Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:51:40)
+
+Blender quit
