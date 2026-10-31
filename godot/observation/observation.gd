@@ -268,7 +268,9 @@ func _input(event: InputEvent) -> void:
 		_drag_button = MOUSE_BUTTON_NONE
 		get_viewport().set_input_as_handled()
 	elif event is InputEventMouseMotion:
-		_orbit(event.screen_relative / _ui_scale)
+		var moved: Vector2 = event.screen_relative / _ui_scale
+		if event.shift_pressed: _pan_view(moved)
+		else: _orbit(moved)
 		get_viewport().set_input_as_handled()
 
 
@@ -291,7 +293,8 @@ func _window_gesture_input(event: InputEvent) -> void:
 	if event is InputEventMagnifyGesture:
 		_distance_goal = clampf(_distance_goal / maxf(event.factor, 0.01), 0.08, max_orbit_distance)
 	else:
-		_orbit(-event.delta / 0.03)
+		if event.shift_pressed: _pan_view(-event.delta / 0.03)
+		else: _orbit(-event.delta / 0.03)
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -330,6 +333,17 @@ func _unhandled_input(event: InputEvent) -> void:
 func _orbit(moved: Vector2) -> void:
 	_yaw_goal -= moved.x * deg_to_rad(_orbit_speed)
 	_pitch_goal = clampf(_pitch_goal + moved.y * deg_to_rad(_orbit_speed), deg_to_rad(-85 if _view_name == "upward" else 6), deg_to_rad(85))
+
+
+func _pan_view(moved: Vector2) -> void:
+	if not moved.is_finite() or not is_instance_valid(_camera): return
+	# 画面を掴んで動かす。距離・画角・Retinaの論理画面高に倍率を合わせる。
+	var height := maxf(1.0, get_viewport().get_visible_rect().size.y)
+	var units := 2.0 * _distance * tan(deg_to_rad(_camera.fov) * 0.5) / height
+	var offset := (-_camera.global_basis.x * moved.x + _camera.global_basis.y * moved.y) * units
+	if not offset.is_finite(): return
+	_target += offset
+	if _view_name in ["tree_falling_leaf", "falling_leaf"]: _view_name = "bookmark"
 
 
 func _process(delta: float) -> void:
@@ -622,6 +636,21 @@ func _input_smoke() -> void:
 	_record_input_check("dead_does_not_loop", dead_loop == Animation.LOOP_NONE, dead_loop, Animation.LOOP_NONE)
 	await _inject_key(KEY_1)
 	_record_input_check("idle_key", _state_index == 0, _state_index, 0)
+	_set_view("overview")
+	var pan_target := _target
+	var pan_yaw := _yaw_goal
+	press.position = outside; press.pressed = true; press.shift_pressed = true
+	_parse_test_input(press); await get_tree().process_frame
+	motion.position = inside; motion.shift_pressed = true; motion.screen_relative = Vector2(20, 10) * _ui_scale
+	_parse_test_input(motion); await get_tree().process_frame
+	_record_input_check("shift_right_drag_moves_target", _target.distance_to(pan_target)>0.001, _target.distance_to(pan_target), ">0.001")
+	_record_input_check("shift_right_drag_keeps_yaw", is_equal_approx(_yaw_goal,pan_yaw), _yaw_goal, pan_yaw)
+	release.shift_pressed = true; _parse_test_input(release); await get_tree().process_frame
+	pan_target = _target; pan_yaw = _yaw_goal
+	var shifted := InputEventPanGesture.new(); shifted.position = outside; shifted.delta = Vector2(.3,.15); shifted.shift_pressed = true
+	_parse_test_input(shifted); await get_tree().process_frame
+	_record_input_check("shift_two_fingers_moves_target", _target.distance_to(pan_target)>0.001, _target.distance_to(pan_target), ">0.001")
+	_record_input_check("shift_two_fingers_keeps_yaw", is_equal_approx(_yaw_goal,pan_yaw), _yaw_goal, pan_yaw)
 	_set_view("overview")
 	_end_input_smoke()
 	print("OBSERVATION_INPUT_CHECK " + JSON.stringify(_input_checks))

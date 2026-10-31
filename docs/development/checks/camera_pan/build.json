@@ -1,0 +1,14 @@
+{
+  "stage": 30,
+  "revision": "pan",
+  "scene": "res://observation/presentation_observation.tscn",
+  "app": "/Users/mizumori/SemiFinal/builds/macOS/v030-pan/SemiFinal_Observation_v030_pan.app",
+  "binary": "/Users/mizumori/SemiFinal/builds/macOS/v030-pan/SemiFinal_Observation_v030_pan.app/Contents/MacOS/SemiFinalObservation",
+  "source_root": "/Users/mizumori/cicada-final-worktrees/camera-pan-v030",
+  "binary_sha256": "8258a3e3aa1ad8c1c485d589b5437025fb5823b464a9557f308750fc5a64dd33",
+  "template_sha256": "bf4bc195bb4dbe5edf7067582c5b1c428de70eaf552b9c284dd533a8c3d70717",
+  "signing": "macOS codesign ad-hoc for local testing",
+  "notarized": false,
+  "audio": "deferred, not connected",
+  "original_project_unchanged": true
+}

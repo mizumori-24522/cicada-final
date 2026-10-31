@@ -1,3 +1,8 @@
+> **v030の操作追加：平行移動（2026-10-31）**
+> 持ち主の依頼でShift＋右ドラッグ／Shift＋2本指を平行移動へ追加。Shiftなしの回転とズームを維持。距離・画角・Retinaに合わせた移動量で、接写追従としおりにも対応。視点ボタンやRで元の構図へ戻る。
+> 起動：`/Users/mizumori/SemiFinal/builds/macOS/v030-pan/SemiFinal_Observation_v030_pan.app`。以前のv030は残した。ソースの各観察シーンにも反映。音は保留。
+> [操作と検証](docs/development/CAMERA_PAN.md)。[第31〜35段階の提案](docs/development/NEXT_STAGES.md)は川の統合→岸→水深→周囲→検証・Mac版の順。計画のみで、未着手。平行移動は第31段階として数えない。
+
 > **最新：第27〜30段階／観察 v030（2026-10-31）**
 > 実装保存コミット：`75652c7`。mainへ統合し、普段の作業先で取り込み・構造検証済み。
 > 地面の小物80個、実寸30mmの抜け殻、ゆっくり移る木漏れ日、タイトルと選んだ写真の終了画面を追加。[4段階・画像・操作・検証](docs/development/OBSERVATION_STAGE30.md)。

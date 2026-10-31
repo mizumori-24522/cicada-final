@@ -78,7 +78,7 @@ func _show_presentation(mode:String) -> void:
 	_cover_records.visible=mode=="ending"; _cover_home.visible=mode!="title"
 	if mode=="title":
 		_cover_title.text="蝉Final"; _cover_caption.text="夏の木陰に、しばらく。"
-		_cover_primary.text="観察をはじめる"; _cover_note.text="前に選んだ一枚も、ここから眺められます。" if has_photo else "右ドラッグ・2本指で視点を動かし、Pで写真を残せます。"
+		_cover_primary.text="観察をはじめる"; _cover_note.text="前に選んだ一枚も、ここから眺められます。" if has_photo else "右ドラッグ・2本指で回転。Shiftで平行移動、Pで写真を残せます。"
 	elif mode=="memory":
 		_cover_title.text="思い出の一枚"; _cover_caption.text="あの木陰を、もう一度。"; _cover_primary.text="タイトルへ"
 		_cover_note.text=str(_keepsake.selected.get("note","")).left(160) if has_photo else "写真が見つかりません。観察は続けられます。"

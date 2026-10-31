@@ -21,7 +21,7 @@ func _build_ui()->void:
 	for info in [["蝉へ寄る",_set_view.bind("closeup")],["切り株へ",_place.bind("stump")],["地面へ",_place.bind("ground")],["とまる",_set_state.bind(0)],["鳴く",_set_state.bind(1)]]:
 		var button:=_button(info[0],info[1]);_observe_box.add_child(button)
 		if info[0] not in ["蝉へ寄る"]:_buttons.append(button)
-	var hint:=Label.new();hint.text="蝉を左クリックしても接写できます。\n右ドラッグ／2本指で回転、Pで撮影。";hint.add_theme_font_size_override("font_size",12);_observe_box.add_child(hint)
+	var hint:=Label.new();hint.text="蝉を左クリックしても接写できます。\n右ドラッグ／2本指で回転。\nShiftを添えると平行移動、Pで撮影。";hint.add_theme_font_size_override("font_size",12);_observe_box.add_child(hint)
 	var chosen:=Label.new();chosen.text="対象の木（下の操作・木と風に適用）";chosen.add_theme_font_size_override("font_size",12)
 	_header.add_child(chosen);_header.move_child(chosen,_tree_selector.get_index())
 

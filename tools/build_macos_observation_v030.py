@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 import plistlib
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -14,11 +15,16 @@ GODOT = Path('/Applications/Godot.app/Contents/MacOS/Godot')
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--output', type=Path, default=Path('/Users/mizumori/SemiFinal/builds/macOS/v030'))
+    parser.add_argument('--output', type=Path)
+    parser.add_argument('--revision', default='')
     args = parser.parse_args()
-    output = args.output.expanduser().resolve()
+    if args.revision and not re.fullmatch(r'[a-z0-9][a-z0-9-]{0,23}', args.revision):
+        parser.error('revisionは英小文字・数字・ハイフンで指定してください')
+    revision = args.revision
+    label = '蝉Final 観察 v030' + ('・平行移動' if revision == 'pan' else (' ' + revision if revision else ''))
+    output = (args.output or Path('/Users/mizumori/SemiFinal/builds/macOS/v030' + ('-' + revision if revision else ''))).expanduser().resolve()
     output.mkdir(parents=True, exist_ok=True)
-    app = output / 'SemiFinal_Observation_v030.app'
+    app = output / ('SemiFinal_Observation_v030' + ('_' + revision if revision else '') + '.app')
     if app.exists():
         parser.error(f'既存のアプリを残すため、別の出力フォルダを指定してください: {app}')
     template = Path.home() / 'Library/Application Support/Godot/export_templates/4.6.2.stable/macos.zip'
@@ -54,6 +60,8 @@ codesign/codesign=3
 codesign/identity="-"
 notarization/notarization=0
 '''
+        preset = preset.replace('application/app_name="蝉Final 観察 v030"', 'application/app_name="' + label + '"')
+        if revision: preset = preset.replace('com.mizumori.semifinal.observation.v030"', 'com.mizumori.semifinal.observation.v030.' + revision + '"')
         (staged / 'export_presets.cfg').write_text(preset)
         for name, command in [
             ('import.log', [str(GODOT), '--headless', '--editor', '--path', str(staged), '--import']),
@@ -77,12 +85,12 @@ notarization/notarization=0
     executable = executable.rename(app / 'Contents/MacOS/SemiFinalObservation')
     (app / 'Contents/Resources' / (original + '.pck')).rename(app / 'Contents/Resources/SemiFinalObservation.pck')
     info['CFBundleExecutable'] = 'SemiFinalObservation'
-    info['CFBundleName'] = '蝉Final 観察 v030'
-    info['CFBundleDisplayName'] = '蝉Final 観察 v030'
+    info['CFBundleName'] = label
+    info['CFBundleDisplayName'] = label
     info_path.write_bytes(plistlib.dumps(info))
     subprocess.run(['codesign', '--force', '--deep', '--sign', '-', '--timestamp=none', str(app)], check=True)
     subprocess.run(['codesign', '--verify', '--deep', '--strict', str(app)], check=True)
-    record = {'stage': 30, 'scene': 'res://observation/presentation_observation.tscn',
+    record = {'stage': 30, 'revision': revision, 'scene': 'res://observation/presentation_observation.tscn',
               'app': str(app), 'binary': str(executable), 'source_root': str(REPO),
               'binary_sha256': hashlib.sha256(executable.read_bytes()).hexdigest(),
               'template_sha256': hashlib.sha256(template.read_bytes()).hexdigest(),

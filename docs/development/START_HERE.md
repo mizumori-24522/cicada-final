@@ -5,11 +5,11 @@
 
 ## いま開くもの：Macアプリ
 
-Finderで **SemiFinal_Observation_v030.app** をダブルクリックします。
+Finderで **SemiFinal_Observation_v030_pan.app** をダブルクリックします。
 
-`/Users/mizumori/SemiFinal/builds/macOS/v030/SemiFinal_Observation_v030.app`
+`/Users/mizumori/SemiFinal/builds/macOS/v030-pan/SemiFinal_Observation_v030_pan.app`
 
-タイトルの「観察をはじめる」から木陰へ進みます。GodotエディタやBlenderを先に開く必要はありません。ソースからは `/Users/mizumori/cicada-final/godot/observation/蝉Finalのタイトルから開く.command`。[第27〜30段階・画像・使い方](OBSERVATION_STAGE30.md)。以前のv026アプリも残しています。
+タイトルの「観察をはじめる」から木陰へ進みます。GodotエディタやBlenderを先に開く必要はありません。ソースからは `/Users/mizumori/cicada-final/godot/observation/蝉Finalのタイトルから開く.command`。[第27〜30段階・画像・使い方](OBSERVATION_STAGE30.md)。以前のv026と平行移動追加前のv030も残しています。
 
 ## 追加の小川を見たいとき
 
@@ -31,6 +31,7 @@ Finderで **SemiFinal_Observation_v030.app** をダブルクリックします�
 | 操作 | できること |
 |---|---|
 | 右ボタンを押しながらドラッグ／2本指 | 視点を回す |
+| Shift＋右ドラッグ／Shift＋2本指 | 視点を画面の上下左右へ平行移動する |
 | 左クリック・左ドラッグ | ボタンやスライダーを操作する |
 | O／C／U／G／L | 全景／蝉の接写／木を見上げる／足元の草／枝葉 |
 | T／B | 蝉を幹／切り株へ置いて接写する。停止中は再開してから使う |

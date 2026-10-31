@@ -92,7 +92,7 @@
   ],
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
   "details": "OBSERVATION_STAGE30.md",
-  "next": "Mac用v030を持ち主が試し、小物・抜け殻・移る光と、写真を選んで区切る流れの感想から調整する。小川v002の岸の改良は別計画。音の導入は保留。",
+  "next": "第31〜35段階はNEXT_STAGES.mdの提案。川の通常観察への統合から順に検討する。まだ未着手。音の導入は保留。",
   "verification": {
     "presentation_checks": 58,
     "journey_regression_checks": 39,
@@ -209,5 +209,15 @@
     "raw_download_directory": "/Users/mizumori/SemiFinal/audio_sources/downloads/",
     "own_recording_directory": "/Users/mizumori/SemiFinal/audio_sources/recordings/"
   },
-  "milestone_implementation_commit": "75652c7"
+  "milestone_implementation_commit": "75652c7",
+  "camera_pan": {
+    "status": "verified",
+    "details": "CAMERA_PAN.md",
+    "app": "/Users/mizumori/SemiFinal/builds/macOS/v030-pan/SemiFinal_Observation_v030_pan.app",
+    "unit_checks": 21,
+    "presentation_regression_checks": 58,
+    "main_integrated": false,
+    "native_input_checks": 17,
+    "native_screen": 1
+  }
 }
