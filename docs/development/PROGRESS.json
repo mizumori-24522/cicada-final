@@ -92,7 +92,7 @@
   ],
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
   "details": "OBSERVATION_STAGE30.md",
-  "next": "第31〜35段階はNEXT_STAGES.mdの提案。川の通常観察への統合から順に検討する。まだ未着手。音の導入は保留。",
+  "next": "直接操作を目指す方針へ更新。小さな操作試作と、川中心の第31〜35段階案の優先順を見直す。実装は未着手。音は保留。",
   "verification": {
     "presentation_checks": 58,
     "journey_regression_checks": 39,
@@ -220,5 +220,17 @@
     "native_input_checks": 17,
     "native_screen": 1,
     "implementation_commit": "2f0bacc"
+  },
+  "game_direction": {
+    "updated": "2026-10-31",
+    "owner_intent": "最終的には蝉を直接操作できるゲームにする。翅と既存の動作を活かしたい。",
+    "direct_control_status": "not_implemented",
+    "undecided": [
+      "操作方式とキー割当",
+      "飛行・着地の仕組み",
+      "本編の目的と結末",
+      "観察モードとの切替"
+    ],
+    "next_candidate": "川の細部改良に先立ち、小さな操作試作を検討。未着手。"
   }
 }
