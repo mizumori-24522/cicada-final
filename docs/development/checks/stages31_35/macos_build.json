@@ -10,5 +10,8 @@
   "signing": "macOS codesign ad-hoc for local testing",
   "notarized": false,
   "audio": "deferred, not connected",
-  "original_project_unchanged": true
+  "original_project_unchanged": true,
+  "source_implementation_commit": "c552818",
+  "native_display_verified": true,
+  "native_screen": 1
 }

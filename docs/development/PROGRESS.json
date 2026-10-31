@@ -107,8 +107,8 @@
     "native_minimization_full_cycle_verified": false,
     "runtime_errors": []
   },
-  "main_integrated": false,
-  "canonical_launcher_verified": false,
+  "main_integrated": true,
+  "canonical_launcher_verified": true,
   "scope_notes": {
     "011": "v008で幹・太枝/細枝・葉柄/葉/原型の樹皮片を切替、12条件を同一全景で計測。",
     "016": "v007で短草・長草・広葉の草株の3形状を実装。",
@@ -222,7 +222,7 @@
     "raw_download_directory": "/Users/mizumori/SemiFinal/audio_sources/downloads/",
     "own_recording_directory": "/Users/mizumori/SemiFinal/audio_sources/recordings/"
   },
-  "milestone_implementation_commit": "pending",
+  "milestone_implementation_commit": "c552818",
   "camera_pan": {
     "status": "verified",
     "details": "CAMERA_PAN.md",

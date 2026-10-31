@@ -1,5 +1,5 @@
 > **最新：第31〜35段階／川辺の観察 v035（2026-10-31）**
-> 中断から再開し、川の統合・岸v002・水深の色・岸草の風・川辺の蝉・Mac版まで実装・検証。[使い方・画像・検証・残る点](docs/development/OBSERVATION_STAGE35.md)。
+> 実装 `c552818` をmainへ統合し、普段の作業先で取り込み・構造を確認。中断から再開し、川の統合・岸v002・水深の色・岸草の風・川辺の蝉・Mac版まで実装・検証。[使い方・画像・検証・残る点](docs/development/OBSERVATION_STAGE35.md)。
 > 起動：`/Users/mizumori/SemiFinal/builds/macOS/v035-r1/SemiFinal_Observation_v035_r1.app`。詳細→川で比較。詳細→観察の下の方のチェックから、仮の蝉操作も試せる（WASD/矢印、J離着陸、E/Q上下）。歩行アニメは仮、限定範囲で、本編のルールは未確定。
 > 操作40・統合60・既存58・平行移動21項目、33骨7動作、appのMacBook screen1表示と実キーを確認。前面60／背面12fpsへ抑制。macOSの最小化判定と復帰の全工程は未確認、記録へ明記。試験appは終了。旧版・原本は保持、音は保留。ブランチ `codex/observation-stages31-35`。
 
