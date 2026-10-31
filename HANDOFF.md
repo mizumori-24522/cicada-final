@@ -1,4 +1,5 @@
 > **v030の操作追加：平行移動（2026-10-31）**
+> 実装 `2f0bacc` をmainへ統合。平行移動21・既存58項目、MacBook appの17入力と通常作業先の読み込み確認を実施。
 > 持ち主の依頼でShift＋右ドラッグ／Shift＋2本指を平行移動へ追加。Shiftなしの回転とズームを維持。距離・画角・Retinaに合わせた移動量で、接写追従としおりにも対応。視点ボタンやRで元の構図へ戻る。
 > 起動：`/Users/mizumori/SemiFinal/builds/macOS/v030-pan/SemiFinal_Observation_v030_pan.app`。以前のv030は残した。ソースの各観察シーンにも反映。音は保留。
 > [操作と検証](docs/development/CAMERA_PAN.md)。[第31〜35段階の提案](docs/development/NEXT_STAGES.md)は川の統合→岸→水深→周囲→検証・Mac版の順。計画のみで、未着手。平行移動は第31段階として数えない。

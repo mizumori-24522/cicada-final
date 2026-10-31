@@ -216,8 +216,9 @@
     "app": "/Users/mizumori/SemiFinal/builds/macOS/v030-pan/SemiFinal_Observation_v030_pan.app",
     "unit_checks": 21,
     "presentation_regression_checks": 58,
-    "main_integrated": false,
+    "main_integrated": true,
     "native_input_checks": 17,
-    "native_screen": 1
+    "native_screen": 1,
+    "implementation_commit": "2f0bacc"
   }
 }
