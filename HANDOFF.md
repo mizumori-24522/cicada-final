@@ -1,3 +1,6 @@
+> **進捗画面を本体へ統合（2026-10-31）**
+> 持ち主の依頼でClaudeのPR #1をmainへ統合。開く場所は `docs/progress_hub/index.html`。Gitの図解は `docs/guides/git/`。ホームの確認用エイリアスは本体へ付け替える。データ整合性は確認済み、Macブラウザの表示操作は未確認。
+
 > **最新：第31〜35段階／川辺の観察 v035（2026-10-31）**
 > 実装 `c552818` をmainへ統合し、普段の作業先で取り込み・構造を確認。中断から再開し、川の統合・岸v002・水深の色・岸草の風・川辺の蝉・Mac版まで実装・検証。[使い方・画像・検証・残る点](docs/development/OBSERVATION_STAGE35.md)。
 > 起動：`/Users/mizumori/SemiFinal/builds/macOS/v035-r1/SemiFinal_Observation_v035_r1.app`。詳細→川で比較。詳細→観察の下の方のチェックから、仮の蝉操作も試せる（WASD/矢印、J離着陸、E/Q上下）。歩行アニメは仮、限定範囲で、本編のルールは未確定。
