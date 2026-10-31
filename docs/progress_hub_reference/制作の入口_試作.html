@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蝉Final 制作の入口（試作）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@400;500;700&family=JetBrains+Mono:wght@400;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap">
+<style>
+/* 夏の昼：空色・入道雲の白・アブラゼミの茶 */
+:root{
+  --paper:#EEF4F9; --surface:#FFFFFF; --surface-2:#E3EDF5; --ink:#2A231C; --ink-strong:#17110B; --muted:#5E6872;
+  --line:rgba(30,50,70,.16); --accent:#1C7CC4; --accent-strong:#0E5A94; --accent-soft:rgba(28,124,196,.12);
+  --semi:#7A4E25; --semi-soft:rgba(122,78,37,.12);
+  --ok:#2E8B57; --ok-soft:rgba(46,139,87,.13); --wip:#D9860B; --wip-soft:rgba(217,134,11,.15);
+  --rv:#1C7CC4; --rv-soft:rgba(28,124,196,.13); --no:#9AA6B1;
+  --me:#1C7CC4; --claude:#C8642E; --codex:#2E8B57; --cloud:#7B5CC4;
+  --f-display:'Zen Kaku Gothic New','Hiragino Sans',system-ui,sans-serif;
+  --f-body:'IBM Plex Sans JP','Hiragino Sans',system-ui,sans-serif;
+  --f-mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ color-scheme:dark;
+  --paper:#0E1622; --surface:#152131; --surface-2:#1B2A3D; --ink:#E6EDF3; --ink-strong:#FFFFFF; --muted:#9DB0C2;
+  --line:rgba(220,235,250,.15); --accent:#6CB8F0; --accent-strong:#A3D3F7; --accent-soft:rgba(108,184,240,.15);
+  --semi:#D9A877; --semi-soft:rgba(217,168,119,.14); --ok:#6FD39A; --ok-soft:rgba(111,211,154,.13);
+  --wip:#F2B04E; --wip-soft:rgba(242,176,78,.15); --rv:#6CB8F0; --rv-soft:rgba(108,184,240,.15); --no:#5F7183;
+  --me:#6CB8F0; --claude:#F0956A; --codex:#6FD39A; --cloud:#B9A3F5; } }
+:root[data-theme="dark"]{ color-scheme:dark;
+  --paper:#0E1622; --surface:#152131; --surface-2:#1B2A3D; --ink:#E6EDF3; --ink-strong:#FFFFFF; --muted:#9DB0C2;
+  --line:rgba(220,235,250,.15); --accent:#6CB8F0; --accent-strong:#A3D3F7; --accent-soft:rgba(108,184,240,.15);
+  --semi:#D9A877; --semi-soft:rgba(217,168,119,.14); --ok:#6FD39A; --ok-soft:rgba(111,211,154,.13);
+  --wip:#F2B04E; --wip-soft:rgba(242,176,78,.15); --rv:#6CB8F0; --rv-soft:rgba(108,184,240,.15); --no:#5F7183;
+  --me:#6CB8F0; --claude:#F0956A; --codex:#6FD39A; --cloud:#B9A3F5; }
+
+*{box-sizing:border-box}
+body{margin:0; background:var(--paper); color:var(--ink); font:15.5px/1.7 var(--f-body)}
+a{color:var(--accent-strong); text-underline-offset:3px}
+code{font-family:var(--f-mono); font-size:.86em; background:var(--surface-2); padding:.05em .4em; border-radius:4px}
+h1,h2,h3{font-family:var(--f-display); color:var(--ink-strong); margin:0; line-height:1.35}
+.app{display:grid; grid-template-columns:250px minmax(0,1fr); min-height:100vh}
+
+/* 左の目次 */
+.side{position:sticky; top:0; height:100vh; overflow:auto; background:var(--surface); border-right:1px solid var(--line); padding:20px 14px; display:flex; flex-direction:column; gap:4px}
+.brand{display:flex; gap:10px; align-items:center; padding:0 6px 14px; margin-bottom:6px; border-bottom:1px solid var(--line)}
+.brand b{display:block; font:900 1.25rem/1.2 var(--f-display); color:var(--ink-strong)}
+.brand small{color:var(--muted); font-size:.8rem}
+.nav a{white-space:nowrap; display:flex; align-items:center; gap:10px; padding:8px 10px; border-radius:10px; text-decoration:none; color:var(--ink); font-size:.95rem}
+.nav a:hover{background:var(--surface-2)}
+.nav a.on{background:var(--accent); color:#fff; font-weight:700}
+.nav a .em{width:1.4em; text-align:center}
+.nav a .soon{margin-left:auto; font:500 .66rem var(--f-mono); color:var(--muted); border:1px dashed var(--line); border-radius:999px; padding:0 6px}
+.nav a.on .soon{color:#fff; border-color:rgba(255,255,255,.5)}
+.side .foot{margin-top:auto; font-size:.76rem; color:var(--muted); padding:10px 6px 0; border-top:1px solid var(--line)}
+.side .foot button{font:inherit; color:var(--accent-strong); background:none; border:1px solid var(--line); border-radius:999px; padding:2px 10px; cursor:pointer; margin-top:6px}
+
+.main{padding:26px clamp(18px,2.4vw,40px) 70px; min-width:0}
+.top{display:flex; align-items:flex-end; justify-content:space-between; gap:16px; flex-wrap:wrap; margin-bottom:6px}
+.top h1{font-size:clamp(1.7rem,2.6vw,2.3rem); font-weight:900}
+.top .meta{color:var(--muted); font-size:.85rem}
+.proto{display:inline-block; font:700 .72rem var(--f-mono); background:var(--wip); color:#2a1d00; border-radius:999px; padding:2px 10px; vertical-align:middle; margin-left:8px}
+.what{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:14px 0 22px}
+.what div{background:var(--surface); border:1px solid var(--line); border-left:5px solid var(--accent); border-radius:0; padding:10px 14px; font-size:.92rem}
+.what div::before{content:attr(data-n); display:block; font:700 .72rem var(--f-mono); color:var(--muted)}
+
+section{margin-top:22px}
+section > h2{font-size:1.12rem; display:flex; align-items:center; gap:10px; margin-bottom:10px}
+section > h2 small{font:500 .78rem var(--f-body); color:var(--muted)}
+.panel{background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:16px 18px; min-width:0}
+.panel > h3{font-size:1.02rem; display:flex; align-items:center; gap:8px; margin-bottom:8px}
+.panel > h3 .n{font:700 .74rem var(--f-mono); background:var(--rv); color:#fff; border-radius:999px; padding:0 8px}
+.g3{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px}
+.g2{display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:16px}
+.g4{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px}
+.muted{color:var(--muted)}
+.small{font-size:.84rem}
+
+/* 状態の印 */
+.d{display:inline-block; width:12px; height:12px; border-radius:50%; flex:none; vertical-align:-1px}
+.d.ok{background:var(--ok)} .d.wip{background:var(--wip)} .d.rv{background:var(--rv)} .d.no{border:2px solid var(--no)}
+.legend{display:flex; gap:14px; flex-wrap:wrap; font-size:.82rem; color:var(--muted); align-items:center}
+.legend span{display:inline-flex; gap:5px; align-items:center}
+
+/* 担当 */
+.who{display:inline-flex; align-items:center; gap:4px; font:700 .72rem var(--f-body); border-radius:999px; padding:1px 9px; white-space:nowrap; border:1.5px solid currentColor}
+.who.me{color:var(--me)} .who.claude{color:var(--claude)} .who.codex{color:var(--codex)} .who.cloud{color:var(--cloud)}
+.lab{font:700 .7rem var(--f-body); border-radius:4px; padding:1px 7px; white-space:nowrap}
+.lab.must{background:var(--semi); color:#fff} .lab.want{background:var(--semi-soft); color:var(--semi)} .lab.maybe{border:1px dashed var(--muted); color:var(--muted)}
+.due{font:700 .7rem var(--f-mono); color:#fff; background:#C0392B; border-radius:999px; padding:1px 8px}
+
+/* 用語（押すと説明） */
+.term{border-bottom:1.5px dotted var(--accent); cursor:help; position:relative}
+.term:hover::after, .term:focus::after{content:attr(data-tip); position:absolute; left:0; top:calc(100% + 6px); z-index:50; width:max-content; max-width:300px; background:var(--ink-strong); color:var(--paper); font:500 .8rem/1.55 var(--f-body); padding:8px 11px; border-radius:8px; white-space:normal}
+
+/* 道のり（小） */
+.road{list-style:none; margin:0; padding:0}
+.road li{display:flex; gap:10px; align-items:flex-start; padding:4px 0; position:relative}
+.road li:not(:last-child)::before{content:""; position:absolute; left:5px; top:20px; bottom:-6px; width:2px; background:var(--line)}
+.road li .d{margin-top:6px}
+.road li.now b{color:var(--wip)}
+.road .pro{font:500 .72rem var(--f-mono); color:var(--muted)}
+.bar{height:7px; border-radius:4px; background:var(--surface-2); margin:6px 0 2px; overflow:hidden}
+.bar i{display:block; height:100%; background:var(--wip); border-radius:4px}
+
+/* 一覧の行 */
+.rows{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px}
+.rows li{display:flex; gap:10px; align-items:center; padding:9px 12px; border:1px solid var(--line); border-radius:10px; background:var(--surface); cursor:pointer}
+.rows li:hover{border-color:var(--accent); background:var(--accent-soft)}
+.rows li .t{flex:1; min-width:0}
+.rows li .rowmeta{display:flex; gap:5px; flex-wrap:wrap; margin-top:4px}
+.rows li .num{font:700 .8rem var(--f-mono); color:var(--muted); width:1.2em}
+
+/* 3D */
+.viewer{position:relative; background:linear-gradient(180deg,#CFE6F7,#F4F8FB 70%); border-radius:12px; border:1px solid var(--line); overflow:hidden}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .viewer{background:linear-gradient(180deg,#1E3550,#101A27 75%)} }
+:root[data-theme="dark"] .viewer{background:linear-gradient(180deg,#1E3550,#101A27 75%)}
+.viewer model-viewer{width:100%; height:100%; --poster-color:transparent; background:transparent}
+.viewer .fallback{position:absolute; inset:0; display:none; align-items:center; justify-content:center; flex-direction:column; gap:6px; color:var(--muted); font-size:.85rem; text-align:center; padding:10px}
+.viewer .fallback img{max-height:70%; border-radius:8px}
+.viewer.off .fallback{display:flex}
+.viewer .hint{position:absolute; left:10px; bottom:8px; font-size:.75rem; color:var(--muted); background:var(--surface); border-radius:999px; padding:1px 10px; opacity:.9}
+.acts{display:flex; flex-wrap:wrap; gap:6px; margin-top:10px}
+.acts button{font:700 .84rem var(--f-display); border:1.5px solid var(--line); background:var(--surface); color:var(--ink); border-radius:999px; padding:5px 13px; cursor:pointer}
+.acts button:hover{border-color:var(--accent)}
+.acts button.on{background:var(--accent); border-color:var(--accent); color:#fff}
+.actnote{margin-top:8px; font-size:.86rem; min-height:2.8em}
+.strip{display:flex; gap:6px; margin-top:12px; flex-wrap:wrap; align-items:center}
+.strip a{display:flex; flex-direction:column; align-items:center; gap:2px; text-decoration:none; color:var(--ink); font:700 .72rem var(--f-mono)}
+.strip img{width:58px; height:58px; object-fit:cover; border-radius:8px; border:1.5px solid var(--line); background:var(--surface-2)}
+.strip a.latest img{border:2.5px solid var(--accent)}
+
+/* 工程表 */
+.mx{width:100%; border-collapse:separate; border-spacing:0; font-size:.9rem}
+.mx th{font:500 .78rem var(--f-body); color:var(--muted); text-align:center; padding:6px 6px 8px; border-bottom:1px solid var(--line); vertical-align:bottom}
+.mx th:first-child{text-align:left}
+.mx th .cond{display:block; font-size:.68rem; color:var(--muted); font-weight:400; line-height:1.4; max-width:9.5em; margin:2px auto 0}
+.mx td{text-align:center; padding:9px 6px; border-bottom:1px solid var(--line)}
+.mx td:first-child{text-align:left; font-weight:700; white-space:nowrap}
+.mx td small{display:block; font-weight:400; font-size:.72rem; color:var(--muted)}
+.mx tbody tr{cursor:pointer}
+.mx tbody tr:hover td{background:var(--accent-soft)}
+.mx tbody tr.sel td{background:var(--accent-soft)}
+.mx td .cell{display:inline-flex; flex-direction:column; align-items:center; gap:1px; font-size:.7rem; color:var(--muted)}
+.mx td .na{color:var(--line)}
+
+/* カード（読みもの） */
+.card{position:relative; background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:14px 16px; display:flex; flex-direction:column; gap:6px; transition:border-color .15s, box-shadow .15s, transform .15s}
+.card:hover{border-color:var(--accent); box-shadow:0 8px 20px rgba(0,0,0,.10); transform:translateY(-2px)}
+.card.prep{border-style:dashed}
+.card h3{font-size:1rem}
+.card h3 a{color:inherit; text-decoration:none}
+.card h3 a::after{content:""; position:absolute; inset:0}
+.card p{margin:0; font-size:.86rem; line-height:1.6}
+.card .shot{height:110px; border-radius:8px; overflow:hidden; background:var(--surface-2); border:1px solid var(--line)}
+.card .shot img{width:100%; height:100%; object-fit:cover; display:block}
+.card .path{font:.7rem var(--f-mono); color:var(--muted); margin-top:auto; overflow-wrap:anywhere}
+.tag{display:inline-block; font:700 .68rem var(--f-mono); padding:1px 7px; border-radius:3px; background:var(--accent-soft); color:var(--accent-strong); margin-right:4px}
+.tag.new{background:var(--wip); color:#2a1d00} .tag.prep{background:transparent; border:1px dashed var(--muted); color:var(--muted)}
+.open{align-self:flex-start; display:inline-flex; gap:8px; align-items:center; margin-top:4px; padding:4px 14px; border-radius:999px; background:var(--accent); color:#fff; font:700 .8rem var(--f-display)}
+.open small{font:500 .7rem var(--f-body); opacity:.85}
+
+/* 最近の作業 */
+.log{list-style:none; margin:0; padding:0}
+.log li{display:grid; grid-template-columns:5.2em minmax(0,1fr) auto; gap:12px; align-items:center; padding:7px 0; border-bottom:1px solid var(--line); font-size:.9rem}
+.log li:last-child{border-bottom:0}
+.log .dt{font:700 .8rem var(--f-mono); color:var(--muted)}
+
+/* かんばん */
+.filters{display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-bottom:12px; font-size:.86rem}
+.filters button{font:700 .8rem var(--f-body); border:1.5px solid var(--line); background:var(--surface); color:var(--ink); border-radius:999px; padding:3px 12px; cursor:pointer}
+.filters button.on{border-color:var(--accent); background:var(--accent-soft); color:var(--accent-strong)}
+.board{display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:12px; align-items:start}
+.col{background:var(--surface-2); border-radius:14px; padding:10px; min-width:0}
+.col h3{font-size:.95rem; display:flex; flex-wrap:wrap; gap:0 8px; align-items:baseline; padding:2px 4px 8px}
+.col h3 small{order:3; flex-basis:100%; font:500 .72rem var(--f-body); color:var(--muted)}
+.col h3 .cnt{margin-left:auto; font:700 .74rem var(--f-mono); color:var(--muted)}
+.col.rv{background:var(--rv-soft); outline:2px solid var(--rv); outline-offset:-2px}
+.tk{background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:9px 11px; margin-bottom:8px; cursor:pointer; font-size:.88rem; line-height:1.5}
+.tk:hover{border-color:var(--accent)}
+.tk.sel{border:2px solid var(--accent)}
+.tk .meta{display:flex; flex-wrap:wrap; gap:5px; margin-top:6px; align-items:center}
+.tk .why{display:block; color:var(--muted); font-size:.78rem; margin-top:3px}
+.empty{color:var(--muted); font-size:.8rem; padding:6px 4px}
+
+/* くわしく（右の欄） */
+.withdetail{display:grid; grid-template-columns:minmax(0,1fr) 330px; gap:16px; align-items:start}
+.detail{position:sticky; top:16px; background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:16px 18px; max-height:calc(100vh - 32px); overflow:auto}
+.detail h3{font-size:1.08rem; margin-bottom:6px}
+.detail dl{display:grid; grid-template-columns:5.5em minmax(0,1fr); gap:6px 10px; margin:10px 0 0; font-size:.88rem}
+.detail dt{color:var(--muted)}
+.detail dd{margin:0}
+.detail ol{margin:6px 0 0; padding-left:1.3em; font-size:.88rem}
+.detail .ph{color:var(--muted); font-size:.88rem}
+.detail img{width:100%; border-radius:8px; border:1px solid var(--line); margin-top:8px}
+.cmd{display:flex; gap:6px; align-items:center; margin-top:6px}
+.cmd code{flex:1; overflow-x:auto; white-space:nowrap; padding:5px 8px}
+.cmd button{font:700 .74rem var(--f-body); border:1px solid var(--line); background:var(--surface-2); color:var(--ink); border-radius:6px; padding:3px 8px; cursor:pointer}
+
+/* できたもの */
+.vers{display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:10px}
+.ver{background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:8px; display:flex; flex-direction:column; gap:4px; cursor:pointer; font-size:.8rem; line-height:1.5}
+.ver:hover{border-color:var(--accent)}
+.ver.latest{border:2.5px solid var(--accent)}
+.ver.pick{outline:3px solid var(--wip); outline-offset:-1px}
+.ver img{width:100%; aspect-ratio:1; object-fit:cover; border-radius:8px; background:var(--surface-2)}
+.ver b{font:900 1rem var(--f-display)}
+.ver .who{align-self:flex-start}
+.star{color:var(--wip); font-weight:700}
+.cmp{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px}
+.cmp figure{margin:0; background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:10px}
+.cmp .views{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px}
+.cmp img{width:100%; aspect-ratio:1; object-fit:cover; border-radius:6px; background:var(--surface-2)}
+.cmp figcaption{font-size:.86rem; margin-bottom:6px}
+.shots7{display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:8px}
+.shots7 figure{margin:0; font-size:.76rem; text-align:center; color:var(--muted)}
+.shots7 img{width:100%; border-radius:8px; border:1px solid var(--line)}
+.wide img{width:100%; border-radius:10px; border:1px solid var(--line); display:block}
+
+/* 準備中のページ */
+.stub{border:2px dashed var(--line); border-radius:16px; padding:22px 26px; background:var(--surface)}
+.stub ul{margin:8px 0 0; padding-left:1.3em}
+
+@media (max-width:1250px){ .board{grid-template-columns:repeat(3,minmax(0,1fr))} .vers{grid-template-columns:repeat(4,minmax(0,1fr))} .shots7{grid-template-columns:repeat(4,minmax(0,1fr))} .g4{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:1000px){ .app{grid-template-columns:1fr} .side{position:static; height:auto} .g3,.g2,.what,.withdetail{grid-template-columns:1fr} .detail{position:static} }
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand"><svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="14" rx="11" ry="7" fill="#4A3320"/><circle cx="22" cy="13" r="4" fill="#2A1C10"/><circle cx="42" cy="13" r="4" fill="#2A1C10"/><path d="M32 20 C18 22 12 44 22 58 L32 50 L42 58 C52 44 46 22 32 20Z" fill="#7A4E25"/><path d="M32 22 C26 30 24 44 26 56 M32 22 C38 30 40 44 38 56" stroke="#E7D3B5" stroke-width="1.6" fill="none"/></svg><div><b>蝉Final</b><small>制作の入口</small></div></div>
+    <nav class="nav" id="nav"></nav>
+    <div class="foot">試作（2026-10-28）<br>中身は 10/28 時点の本物。カードを押すと右に詳しく出ます。<br><button id="themeBtn" type="button">明るい／暗い を切り替え</button></div>
+  </aside>
+  <main class="main" id="main"></main>
+</div>
+
+<script src="model_v7.js"></script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+<script>
+/* ======== 中身（本番では docs/hub/data/ の文字ファイルから作る） ======== */
+const PAGES = [
+  {id:'home',   em:'🏠', name:'入口'},
+  {id:'road',   em:'🗺️', name:'道のり', soon:true},
+  {id:'board',  em:'✅', name:'やること'},
+  {id:'assets', em:'🧩', name:'作るもの'},
+  {id:'gallery',em:'🖼️', name:'できたもの'},
+  {id:'design', em:'🎮', name:'ゲームの設計', soon:true},
+  {id:'refs',   em:'📚', name:'資料', soon:true},
+  {id:'ai',     em:'🤖', name:'AI と引き継ぎ', soon:true},
+  {id:'words',  em:'📖', name:'用語集', soon:true},
+];
+
+const WHO = {me:'自分', claude:'Claude', codex:'Codex', cloud:'クラウド'};
+const LAB = {must:'必ず', want:'できれば', maybe:'余裕があれば'};
+
+const TERMS = {
+  'リグ':'骨組みのこと。3Dの体の中に骨を入れて、骨を動かすと体が動くようにしたもの。',
+  '骨組み':'3Dの体の中に入れる骨。骨を動かすと、くっついた部品がいっしょに動く（リグとも言う）。',
+  'アクション':'Blender での「動き1本」。とまる・鳴く・飛ぶ…の7本がある。Godot では「アニメーション」と呼ぶ。',
+  '.glb':'3Dの形・色・骨・動きを1つにまとめたファイル。Blender で作って Godot に渡す（.blend は Blender 専用の作業ファイル）。',
+  'ビューア':'作った蝉を Godot で回して見るための小さなアプリ。ゲーム本体ではない。',
+  'ローポリ':'少ない面で作った、角ばった3D。軽くて、絵本のような雰囲気になる。',
+  'テクスチャ':'3Dの表面に貼る絵（模様）。翅のまだら模様はこれで描く予定。',
+  '版':'モデルを直すたびに付ける番号（v1〜v7）。前の版は上書きせずに残す。',
+  'ライセンス':'写真や音を「どう使ってよいか」の決まり。CC0 は自由、CC BY は作者名の表示が必要。',
+};
+const T = (w, shown) => `<span class="term" tabindex="0" data-tip="${TERMS[w]}">${shown||w}</span>`;
+
+const MILESTONES = [
+  {id:'M0', name:'準備', pro:'セットアップ', st:'ok', goal:'作業場所・ルール・AI チーム・クラウド環境'},
+  {id:'M1', name:'素材づくり', pro:'プリプロダクション', st:'wip', goal:'蝉の形・骨組み・7つの動き・鳴き声・翅の模様'},
+  {id:'M2', name:'遊びの試作', pro:'プロトタイプ', st:'no', goal:'アイデア A〜D を仮の見た目で試して、1つに決める'},
+  {id:'M3', name:'1場面の見本', pro:'バーティカルスライス', st:'no', goal:'夏の坂道で、セミファイナルの1場面を完成品の見た目と音で'},
+  {id:'M4', name:'全部入り', pro:'アルファ', st:'no', goal:'最初から最後まで遊べる'},
+  {id:'M5', name:'仕上げ', pro:'ベータ', st:'no', goal:'直し・調整・虫が苦手な人への配慮'},
+  {id:'M6', name:'完成', pro:'リリース', st:'no', goal:'公開'},
+];
+const M1_PARTS = [['形',true],['骨組み',true],['7つの動き',true],['鳴き声',false],['翅の模様',false]];
+
+const VIEWER_CMD = '/Applications/Godot.app/Contents/MacOS/Godot --path ~/cicada-final/godot';
+
+const TASKS = [
+  {id:1, col:'rv', who:['me'], lab:'must', ms:'M1', asset:'abz', t:'7つの動きを見て、直したいところを決める',
+   why:'蝉Final は「動きが見えること」が主役。直す場所が決まると、Claude が数値を変えて作り直せる。',
+   steps:['下のコマンドをターミナルに貼って Enter（ビューアが開く）','左のボタンで7つの動きを順に見る','気になったところを「鳴くとき、お腹の震えが速すぎる」のように一言ずつメモ','メモを Claude に渡す'], cmd:VIEWER_CMD,
+   done:'7つそれぞれに「このままでよい」か「直したいところ」が書けたら'},
+  {id:2, col:'rv', who:['me'], lab:'must', ms:'M1', asset:'abz', t:'v7 の形で進めるか決める',
+   why:'形を決めないと、模様や細かい動きを作っても、あとで作り直しになる。',
+   steps:['「できたもの」で v2 と v7、v7 と写真を見比べる','気になりそうな点：脚が細め（v2 の太い前脚はない）、上から見ると脚が体に隠れる','「v7 で進める」か「v8 で〇〇を直す」かを決める'],
+   done:'どちらかに決まり、HANDOFF.md に書かれたら'},
+  {id:3, col:'next', who:['cloud'], lab:'must', ms:'M1', asset:'abz', due:'11/5', t:'v7 と参考写真の比較画像を作る',
+   why:'v6・v7 はまだ写真と並べていない。比べる画像があると、形の判断（No.2）がしやすい。11/5 まではクラウドの無料枠が使える。',
+   steps:['claude.ai/code で環境 cicada-final を選ぶ','手順書（docs/クラウドで作業する手順.md）の「初回に送った指示」を送る','終わったら Mac で git pull'], done:'blender/renders/v7/ に比較画像があり、気になる点の報告が届いたら'},
+  {id:4, col:'next', who:['me','claude'], lab:'must', ms:'M1', asset:'voice', t:'鳴き声の素材を探す（使ってよいか確認）',
+   why:'鳴き声は動きと並ぶ主役。ゲームで鳴らすので、参考写真と違って「ゲームに使ってよい」ものが必要。',
+   steps:['Claude に候補を集めてもらう（CC0 か CC BY のもの）','自分で聞いて選ぶ','godot/sounds/sing.ogg に置くと、ビューアの「鳴く」で流れる'], done:'ビューアで鳴き声が流れ、出典とライセンスが記録されたら'},
+  {id:5, col:'next', who:['codex'], lab:'want', ms:'M1', asset:'abz', t:'翅のまだら模様（テクスチャ）',
+   why:'アブラゼミの翅の茶色に、クリーム色のまだらがある。今は無地。', steps:['形が決まってから（No.2 のあと）'], done:'写真と並べて自分が OK したら'},
+  {id:6, col:'wip', who:['claude'], lab:'want', ms:'M0', t:'制作の入口（このページ）の試作',
+   why:'やること・できたもの・資料を1か所で見られるようにする。', steps:['試作を見てもらう','Go が出たら本番（全ページ・データのファイル・まとめスクリプト）'], done:'本番が動き、AI が更新できるようになったら'},
+  {id:7, col:'later', who:['me'], lab:'must', ms:'M2', t:'カメラの距離と絵柄を決める',
+   why:'遠くから見るなら今の作り込みで足りる。接写なら翅の模様や脚の太さまで要る。作業量が大きく変わる。', steps:['ゲームの設計ページで、アイデアごとのカメラを比べる'], done:'「遠景／中くらい／接写」と「リアル／アニメ調」が決まったら'},
+  {id:8, col:'later', who:['me','claude'], lab:'must', ms:'M2', t:'アイデア A〜D を仮の見た目で試す',
+   why:'作り込む前に「どこが面白いか」を確かめる（プロのやり方）。', steps:['Godot で、箱と今の蝉だけの小さな試作を作る'], done:'1つ（か組み合わせ）に決まったら'},
+  {id:9, col:'later', who:['claude'], lab:'want', ms:'M1', asset:'refs', t:'参考資料フォルダをリポジトリへ引っ越す',
+   why:'今は ~/cicada-references-claude にある。リポジトリに入れると、クラウドや iPad からも見られる。', steps:['references/cicadas/ へ移して push'], done:'リポジトリから資料ページで見られたら'},
+  {id:10, col:'later', who:['me'], lab:'want', ms:'M5', t:'虫が苦手な人への配慮を考える', why:'公開するなら、苦手な人が困らない工夫があるとよい。', steps:['例：最初に注意を出す、ぼかす設定'], done:'やり方が決まったら'},
+  {id:11, col:'later', who:['codex','claude'], lab:'maybe', ms:'M4', asset:'others', t:'ミンミンゼミ・ツクツクボウシ・ヒグラシ', why:'アイデア D（一夏の図鑑）を選んだときに要る。', steps:['アブラゼミと同じ手順で'], done:'—'},
+  {id:12, col:'done', who:['claude'], ms:'M0', date:'10/28', t:'参考写真25点・動画9件を集めた', why:'形を実物と比べるため。すべて写真ごとに CC0 か CC BY を確認。', steps:[], done:''},
+  {id:13, col:'done', who:['claude'], ms:'M0', date:'10/28', t:'クラウド環境と手順書（🔰）', why:'Mac を使わずにクラウドの Claude へ作業を頼めるようにした。', steps:[], done:''},
+  {id:14, col:'done', who:['claude'], ms:'M0', date:'10/28', t:'3か所の作業をリポジトリにまとめた（GitHub 非公開）', why:'Codex と Claude が同じものを見て、交代で作業するため。', steps:[], done:''},
+  {id:15, col:'done', who:['claude'], ms:'M1', date:'10/13', asset:'abz', t:'Godot のビューアをなめらかに回るようにした', why:'Retina の大きさで描くと遅くなっていた。Metal に切り替え。', steps:[], done:''},
+  {id:16, col:'done', who:['claude'], ms:'M1', date:'10/13', asset:'abz', t:'v2 の体＋v4 の脚で v6、骨組みを入れて v7', why:'「v2 はかなり出来が良かった」を受けて測り直した結果。', steps:[], done:''},
+  {id:17, col:'done', who:['claude'], ms:'M1', date:'10/12', asset:'abz', t:'骨組みと7つの動き（v5）', why:'形を直しても、スクリプト1本で骨と動きを入れ直せる。', steps:[], done:''},
+];
+const COLS = [
+  {id:'later', name:'いつか', sub:'アイデア・あとで'},
+  {id:'next',  name:'次にやる', sub:'上から順に'},
+  {id:'wip',   name:'作業中', sub:''},
+  {id:'rv',    name:'確認待ち', sub:'あなたの番'},
+  {id:'done',  name:'できた', sub:''},
+];
+
+const STAGES = [
+  {k:'ref',   name:'資料',   cond:'必要な方向の写真があり、出典と使い方の決まりが記録済み'},
+  {k:'shape', name:'形',     cond:'4方向の画像と写真の比較を出し、自分が OK'},
+  {k:'rig',   name:'骨組み', cond:'スクリプトで入れ直せて、全部品が骨に付いている'},
+  {k:'anim',  name:'動き',   cond:'ビューアで見て自分が OK'},
+  {k:'look',  name:'色・模様', cond:'写真と並べて自分が OK'},
+  {k:'game',  name:'ゲームに入れる', cond:'Godot で表示・再生でき、なめらか（60fps）'},
+];
+const ASSETS = [
+  {id:'abz', name:'アブラゼミ', sub:'主役の蝉・いまの版 v7', st:{ref:['ok','写真25'], shape:['rv','v7'], rig:['ok','骨33本'], anim:['rv','7本'], look:['wip','まだら未'], game:['wip','ビューア']},
+   about:'主役。v2 の体と翅＋v4 の脚に、骨組みと7つの動きを入れた v7 が最新。', img:'img/v7_three_quarter.jpg'},
+  {id:'voice', name:'鳴き声', sub:'ジージー', st:{ref:['no','未'], shape:null, rig:null, anim:null, look:null, game:['no','置き場あり']},
+   about:'ゲームで鳴らす音。ゲームに使ってよい（ライセンスの合う）素材が必要。godot/sounds/sing.ogg に置くとビューアで鳴る。'},
+  {id:'bg', name:'背景', sub:'夏の坂道・電柱・入道雲', st:{ref:['no',''], shape:['no',''], rig:null, anim:null, look:['no',''], game:['no','']},
+   about:'雰囲気の参考：日本の夏の坂道、電柱、入道雲、自転車（アニメ調）。カメラの距離が決まってから。'},
+  {id:'tree', name:'木・幹', sub:'とまる場所', st:{ref:['no',''], shape:['no',''], rig:null, anim:null, look:['no',''], game:['no','']},
+   about:'蝉がとまる幹。参考写真の「木にとまる姿」も使える。'},
+  {id:'others', name:'ほかの蝉', sub:'ミンミン・ツクツク・ヒグラシ', st:{ref:['no',''], shape:['no',''], rig:['no',''], anim:['no',''], look:['no',''], game:['no','']},
+   about:'アイデア D（一夏の図鑑）を選んだときに作る。骨組みのスクリプトは使い回せる見込み。'},
+];
+
+const VERSIONS = [
+  {v:1, who:'codex', t:'素材なしで作った最初の形。蜂っぽい'},
+  {v:2, who:'codex', t:'写真を参照。翅をたたみ、色を直した', star:'「かなり出来が良い」'},
+  {v:3, who:'codex', t:'体を平たく縮めた。脚を腹側の中央へ。頭が箱に'},
+  {v:4, who:'codex', t:'頭と胸を写真の輪郭から作り直し'},
+  {v:5, who:'claude', t:'v4 に骨組みと7つの動きを追加'},
+  {v:6, who:'claude', t:'v2 の体と翅に、v4 の脚を合わせた'},
+  {v:7, who:'claude', t:'v6 に骨組みと7つの動き。いまの最新', latest:true},
+];
+
+const ACTIONS = [
+  {k:'Idle', name:'とまる', note:'4秒・くり返し。お腹がゆっくり呼吸し、ときどき脚がぴくっと動く。'},
+  {k:'Sing', name:'鳴く', note:'3秒・くり返し。お腹を下げて震わせ、腹弁が開く。音は翅ではなくお腹から出る。'},
+  {k:'Fly', name:'飛ぶ', note:'0.4秒・くり返し。翅を広げて1周に6回羽ばたく。脚はたたむ。'},
+  {k:'Fall', name:'落ちる', note:'1秒・くり返し。体が回りながら、左右ばらばらに羽ばたいてもがく。'},
+  {k:'OnBack', name:'仰向け', note:'4秒・くり返し。生きている仰向け。脚を開いたまま、ゆっくり動く。'},
+  {k:'Final', name:'セミファイナル', note:'2秒・くり返し。仰向けで回りながら、翅を地面に打ちつけて暴れる。'},
+  {k:'Dead', name:'死', note:'1秒・最後で止まる。脚を縮めて閉じ、動かない（脚が閉じていれば死んでいる）。'},
+];
+
+const DOCS = [
+  {t:'クラウドの Claude に作業を頼む手順', tags:['🔰','画面写真つき'], p:'環境の作り方と、毎回の頼み方。11/5 まで無料枠あり。', path:'docs/クラウドで作業する手順.md', href:'../クラウドで作業する手順.md', img:'../images/cloud-setup/07_choose_repository.jpg'},
+  {t:'蝉の参考資料（アブラゼミ）', tags:['新','資料'], p:'写真25点（CC0・CC BY）、リンクのみ35点、動画9件。足りない方向の一覧つき。', path:'~/cicada-references-claude/aburazemi/', href:'../../../cicada-references-claude/aburazemi/README.md', img:'img/ref_contact_sheet.jpg'},
+  {t:'引き継ぎメモ（HANDOFF.md）', tags:['AI'], p:'これまでの経緯・モデルの現状・次にやること。新しい AI はまずこれを読む。', path:'HANDOFF.md', href:'../../HANDOFF.md', img:'img/v7_actions_side.jpg'},
+  {t:'骨組みと動きのしくみ', tags:['🔰','これから'], p:'骨・重み・アクションを、動く図で。スクリプトの数値を変えると何が変わるか。', path:'本番で作る図解', prep:true},
+];
+
+const LOG = [
+  {d:'10/28', t:'参考写真25点・動画9件を集めた', who:'claude'},
+  {d:'10/28', t:'クラウドの Claude に作業を頼む手順書（画面写真つき）を追加', who:'claude'},
+  {d:'10/28', t:'3か所の作業をリポジトリ cicada-final にまとめた', who:'claude'},
+  {d:'10/13', t:'v7：v6 に骨組みと7つの動き。ビューアをなめらかに', who:'claude'},
+  {d:'10/13', t:'v6：v2 の体と翅＋v4 の脚', who:'claude'},
+];
+
+/* ======== 表示 ======== */
+const $ = s => document.querySelector(s);
+const who = ws => ws.map(w => `<span class="who ${w}">${WHO[w]}</span>`).join(' ');
+const lab = l => l ? `<span class="lab ${l}">${LAB[l]}</span>` : '';
+const due = d => d ? `<span class="due">${d} まで</span>` : '';
+const dot = st => `<span class="d ${st}"></span>`;
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+let selTask = null, selAsset = 'abz', whoFilter = 'all', pick = [2,7];
+
+function header(title, items){
+  return `<div class="top"><h1>${title}<span class="proto">試作</span></h1><span class="meta">最終更新 2026-10-28 ・ いまの版 v7</span></div>
+  <div class="what">${items.map((x,i)=>`<div data-n="このページで分かること ${i+1}">${x}</div>`).join('')}</div>`;
+}
+
+function roadMini(){
+  const done = M1_PARTS.filter(p=>p[1]).length;
+  return `<ul class="road">${MILESTONES.map(m=>{
+    const now = m.st==='wip';
+    return `<li class="${now?'now':''}">${dot(m.st)}<div><b>${m.name}</b> <span class="pro">${m.pro}</span>${now?` <span class="small muted">← いまここ</span>
+      <div class="bar"><i style="width:${done/M1_PARTS.length*100}%"></i></div>
+      <div class="small muted">${M1_PARTS.map(p=>(p[1]?'✓':'・')+p[0]).join('　')}（${M1_PARTS.length}つ中${done}つ）</div>`:''}</div></li>`;}).join('')}</ul>`;
+}
+
+function taskRows(list, numbered){
+  return `<ul class="rows">${list.map((k,i)=>`<li onclick="go('board',${k.id})">${numbered?`<span class="num">${i+1}</span>`:dot(k.col==='rv'?'rv':'no')}<span class="t">${esc(k.t)}<span class="rowmeta">${who(k.who)} ${due(k.due)}</span></span></li>`).join('')}</ul>`;
+}
+
+function viewerBlock(h){
+  return `<div class="viewer" id="viewerBox" style="height:${h}px">
+      <model-viewer id="mv" camera-controls touch-action="pan-y" autoplay animation-name="Idle" camera-orbit="35deg 70deg auto" shadow-intensity="0.8" exposure="1.05" interaction-prompt="none" alt="3Dのアブラゼミ v7"></model-viewer>
+      <div class="fallback"><img src="img/v7_three_quarter.jpg" alt="v7 の斜めからの画像"><span>3D はネットにつながっているときに出ます（今は画像を表示）</span></div>
+      <span class="hint">ドラッグで回す・ホイールで寄る</span></div>
+    <div class="acts" id="acts">${ACTIONS.map((a,i)=>`<button type="button" data-k="${a.k}" class="${i?'':'on'}">${a.name}</button>`).join('')}</div>
+    <div class="actnote" id="actnote">${ACTIONS[0].note}</div>`;
+}
+
+function matrix(compact){
+  return `<table class="mx"><thead><tr><th>作るもの</th>${STAGES.map(s=>`<th style="${compact?'white-space:nowrap':''}">${compact&&s.k==='game'?'ゲーム':compact&&s.k==='look'?'模様':s.name}${compact?'':`<span class="cond">できた＝${s.cond}</span>`}</th>`).join('')}</tr></thead>
+  <tbody>${ASSETS.map(a=>`<tr class="${!compact&&a.id===selAsset?'sel':''}" onclick="go('assets','${a.id}')"><td>${a.name}<small>${a.sub}</small></td>${STAGES.map(s=>{
+     const c=a.st[s.k]; return `<td>${c?`<span class="cell">${dot(c[0])}${compact?'':esc(c[1])}</span>`:'<span class="na">—</span>'}</td>`;}).join('')}</tr>`).join('')}</tbody></table>
+  <div class="legend" style="margin-top:10px"><span>${dot('ok')}できた</span><span>${dot('wip')}作業中</span><span>${dot('rv')}確認待ち（あなたの番）</span><span>${dot('no')}まだ</span><span>— この工程はない</span></div>`;
+}
+
+const VIEWS = {
+home(){
+  const rv = TASKS.filter(k=>k.col==='rv'), nx = TASKS.filter(k=>k.col==='next');
+  return header('蝉Final 制作の入口', ['いま全体の<b>どの段階</b>にいて、何が残っているか','<b>あなたの番</b>（確認・決めること）と、AI に任せている<b>次にやること</b>','<b>できたもの</b>（3Dの蝉）と、資料・最近の作業'])
+  + `<div class="g3">
+      <div class="panel"><h3>🗺️ いまどこ</h3>${roadMini()}<div class="small" style="margin-top:6px"><a href="#road">道のりを見る ›</a></div></div>
+      <div class="panel" style="border:2px solid var(--rv)"><h3>👀 あなたの番 <span class="n">${rv.length}</span></h3>${taskRows(rv)}
+        <p class="small muted" style="margin:10px 0 0">ここが空なら、AI に任せておけます。押すと手順が出ます。</p></div>
+      <div class="panel"><h3>▶ 次にやる</h3>${taskRows(nx,true)}<div class="small" style="margin-top:8px"><a href="#board">やることボードを見る ›</a></div></div>
+    </div>
+    <section><h2>🖼️ できたもの <small>いまの版 v7。3Dの蝉を回して、7つの動きを切り替えられる</small></h2>
+      <div class="g2">
+        <div class="panel">${viewerBlock(330)}
+          <div class="strip"><span class="small muted">歩み</span>${VERSIONS.map(v=>`<a href="#gallery" class="${v.latest?'latest':''}"><img src="img/v${v.v}_three_quarter.jpg" alt="v${v.v}">v${v.v}</a>`).join('')}</div></div>
+        <div class="panel"><h3>🧩 作るもの × 工程 <span class="small muted" style="font-weight:400;font-family:var(--f-body)">行を押すと詳しく</span></h3>${matrix(true)}</div>
+      </div></section>
+    <section><h2>📚 読みもの <small>手順書・資料・図解（押すと開く）</small></h2>
+      <div class="g4">${DOCS.map(d=>`<div class="card ${d.prep?'prep':''}"><span>${d.tags.map(t=>`<span class="tag ${t==='新'?'new':t==='これから'?'prep':''}">${t}</span>`).join('')}</span>
+        <div class="shot">${d.img?`<img src="${d.img}" alt="">`:''}</div>
+        <h3>${d.href?`<a href="${d.href}">${d.t}</a>`:d.t}</h3><p>${d.p}</p>
+        ${d.href?`<span class="open">開く ›<small>${/\.md$/.test(d.href)?'メモ':'ページ'}</small></span>`:''}<span class="path">${d.path}</span></div>`).join('')}</div></section>
+    <section><h2>🕘 最近の作業 <small>本番では git の記録から自動で並ぶ</small></h2>
+      <div class="panel"><ul class="log">${LOG.map(l=>`<li><span class="dt">${l.d}</span><span>${l.t}</span>${who([l.who])}</li>`).join('')}</ul></div></section>`;
+},
+
+board(){
+  const list = TASKS.filter(k => whoFilter==='all' || k.who.includes(whoFilter));
+  const k = TASKS.find(x=>x.id===selTask) || TASKS.find(x=>x.col==='rv');
+  selTask = k.id;
+  return header('やること', ['作業が「いつか → 次にやる → 作業中 → 確認待ち → できた」と右へ進む','<b>確認待ち＝あなたの番</b>。AI の作業が終わって、あなたの判断を待っているもの',`カードを押すと「なぜやるか・手順・できたの条件」。印：${lab('must')} ${lab('want')} ${lab('maybe')}（作りすぎを防ぐ）`])
+  + `<div class="filters"><span class="muted">担当で絞る：</span>${['all','me','claude','codex','cloud'].map(w=>`<button type="button" class="${whoFilter===w?'on':''}" onclick="whoFilter='${w}';render()">${w==='all'?'全部':WHO[w]}</button>`).join('')}</div>
+  <div class="withdetail"><div class="board">${COLS.map(c=>{const ks=list.filter(x=>x.col===c.id);
+    return `<div class="col ${c.id==='rv'?'rv':''}"><h3>${c.id==='rv'?'👀 ':''}${c.name} <small>${c.sub}</small><span class="cnt">${ks.length}</span></h3>
+    ${ks.map(x=>`<div class="tk ${x.id===selTask?'sel':''}" onclick="selTask=${x.id};render()">${esc(x.t)}<div class="meta">${who(x.who)} ${lab(x.lab)} ${due(x.due)} ${x.date?`<span class="small muted">${x.date}</span>`:''}</div></div>`).join('') || '<div class="empty">なし</div>'}</div>`;}).join('')}</div>
+  <aside class="detail"><span class="small muted">No.${k.id} ・ ${COLS.find(c=>c.id===k.col).name} ・ ${MILESTONES.find(m=>m.id===k.ms).name}</span>
+    <h3>${esc(k.t)}</h3><div>${who(k.who)} ${lab(k.lab)} ${due(k.due)}</div>
+    <dl><dt>なぜやる</dt><dd>${esc(k.why)}</dd>
+    ${k.steps.length?`<dt>手順</dt><dd><ol>${k.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>${k.cmd?`<div class="cmd"><code>${k.cmd}</code><button type="button" onclick="navigator.clipboard.writeText('${k.cmd}');this.textContent='写した'">写す</button></div>`:''}</dd>`:''}
+    ${k.done?`<dt>できたの<br>条件</dt><dd>${esc(k.done)}</dd>`:''}
+    ${k.asset?`<dt>作るもの</dt><dd><a href="#assets/${k.asset}">${ASSETS.find(a=>a.id===k.asset)?.name||'参考資料'} ›</a></dd>`:''}
+    </dl>
+    <p class="ph" style="margin-top:14px">動かしたいときは AI に「No.${k.id} を『できた』にして」と言えば、ページも直ります。</p></aside></div>`;
+},
+
+assets(){
+  const a = ASSETS.find(x=>x.id===selAsset) || ASSETS[0];
+  const rel = TASKS.filter(k=>k.asset===a.id);
+  return header('作るもの', ['ゲームに要る<b>素材ごと</b>に、どの<b>工程</b>まで進んだか','各工程の「<b>できた</b>」の条件（AI の「できました」を自分で判定する目安）',`行を押すと、その素材の今の${T('版')}・画像・関係するやること`])
+  + `<div class="withdetail"><div class="panel">${matrix(false)}
+     <p class="small muted" style="margin:12px 0 0">工程の意味：${T('骨組み')}＝体の中の骨、動き＝${T('アクション')}、色・模様＝${T('テクスチャ')}、ゲームに入れる＝${T('.glb')} を Godot で表示（今は${T('ビューア')}だけ）。</p></div>
+   <aside class="detail"><h3>${a.name}</h3><span class="small muted">${a.sub}</span>
+     ${a.img?`<img src="${a.img}" alt="${a.name}">`:''}
+     <p style="font-size:.9rem">${a.about}</p>
+     <dl>${STAGES.map(s=>{const c=a.st[s.k]; return `<dt>${s.name}</dt><dd>${c?`${dot(c[0])} ${esc(c[1]||({ok:'できた',wip:'作業中',rv:'確認待ち',no:'まだ'})[c[0]])}`:'<span class="muted">—</span>'}</dd>`;}).join('')}</dl>
+     ${rel.length?`<h3 style="margin-top:14px;font-size:.95rem">関係するやること</h3>${taskRows(rel)}`:''}
+     ${a.id==='abz'?`<p class="small" style="margin-top:10px"><a href="#gallery">版の歩みと3Dを見る ›</a></p>`:''}</aside></div>`;
+},
+
+gallery(){
+  const [a,b] = pick.map(n=>VERSIONS.find(v=>v.v===n));
+  return header('できたもの', ['いまの版 v7 を<b>3Dで回し</b>、7つの動きを見る（ビューアを起動しなくてよい）',`v1〜v7 の<b>歩み</b>：だれが何を変えたか（${T('版')}の記録）`,'<b>2つの版を並べて見比べる</b>：版の枠を押して選ぶ'])
+  + `<div class="g2"><div class="panel">${viewerBlock(430)}</div>
+     <div class="panel"><h3>動きの一覧（横から・時間は左→右）</h3><div class="wide"><img src="img/v7_actions_side.jpg" alt="7つの動きを時間順に並べた画像"></div>
+     <p class="small muted" style="margin:8px 0 0">行が動き、列が時間。Blender で書き出した確認画像（renders/v7/actions_side.png）。</p></div></div>
+   <section><h2>🪜 版の歩み <small>押すと下の見比べに入る（オレンジの枠が選んでいる2つ）</small></h2>
+     <div class="vers">${VERSIONS.map(v=>`<div class="ver ${v.latest?'latest':''} ${pick.includes(v.v)?'pick':''}" onclick="pickVer(${v.v})"><img src="img/v${v.v}_three_quarter.jpg" alt="v${v.v}"><b>v${v.v}</b>${who([v.who])}<span>${v.t}</span>${v.star?`<span class="star">★ ${v.star}</span>`:''}</div>`).join('')}</div></section>
+   <section><h2>👀 見比べ <small>v${a.v} と v${b.v}（斜め・真上・真横）</small></h2>
+     <div class="cmp">${[a,b].map(v=>`<figure><figcaption><b>v${v.v}</b> ${who([v.who])} ${v.t}</figcaption><div class="views">${['three_quarter','top','side'].map(k=>`<img src="img/v${v.v}_${k}.jpg" alt="v${v.v} ${k}">`).join('')}</div></figure>`).join('')}</div></section>
+   <section><h2>🎮 ビューアの画面 <small>Godot で7つの動きを表示したところ</small></h2>
+     <div class="shots7">${ACTIONS.map((x,i)=>`<figure><img src="img/viewer_${i+1}_${x.k}.jpg" alt="${x.name}">${x.name}</figure>`).join('')}</div></section>`;
+},
+
+road(){ return stub('道のり', ['準備 → 素材づくり → 遊びの試作 → 1場面の見本 → 全部入り → 仕上げ → 完成 の7段階（下）','段階ごとの「ここまでできたら次へ」と、終わったときの振り返り（KPT：よかった・困った・次に試す）','締め切りのあるもの（クラウドの無料枠 11/5 など）'],
+  `<ul class="road" style="margin-top:14px">${MILESTONES.map(m=>`<li>${dot(m.st)}<div><b>${m.name}</b> <span class="pro">${m.pro}</span><br><span class="small muted">${m.goal}</span></div></li>`).join('')}</ul>`); },
+design(){ return stub('ゲームの設計', ['ゲームの柱：大事にすること3つ（例：動きが主役／蝉は直接操作しない／夏の終わりの空気）','アイデア A〜D の比較：何をするゲームか・カメラの距離・要る素材・よい所と心配な所','決めたこと（日付と理由）、まだ決めていないこと、見た目の決まり（アートバイブル）']); },
+refs(){ return stub('資料', ['参考写真25点の一覧（向き・雌雄・生き死に・ライセンス）と、足りない方向','動画9件：参考になる時間位置','ゲームに使ってよいかの台帳（参考専用／ゲームに使える／確認中）。鳴き声もここで管理']); },
+ai(){ return stub('AI と引き継ぎ', ['役割：自分＝監督（決める・確かめる）、Claude＝骨組み・動き・書き出し・チェック、Codex＝形づくり','頼み方のひな形（コピーして使う）と、AGENTS.md・引き継ぎメモ・クラウド手順を読みやすくしたページ','このページを AI が更新する約束（作業の最後にカードを動かし、作り直して commit・push）']); },
+words(){ return stub('用語集', ['リグ・アクション・.glb・ローポリなどを、ひとことで','まちがえやすいもの：.blend と .glb／版とコミット／参考写真とテクスチャ／ビューアとゲーム本体','ほかのページの点線の言葉は、押すと説明が出る（このページの中身から自動で）'],
+  `<div class="panel" style="margin-top:14px"><dl style="display:grid;grid-template-columns:7em minmax(0,1fr);gap:8px 14px;margin:0">${Object.entries(TERMS).map(([k,v])=>`<dt><b>${k}</b></dt><dd style="margin:0">${v}</dd>`).join('')}</dl></div>`); },
+};
+
+function stub(title, items, extra){
+  return header(title, items) + `<div class="stub"><b>このページは本番で作ります。</b><span class="muted">（試作では見出しだけ）</span><ul>${items.map(x=>`<li>${x}</li>`).join('')}</ul>${extra||''}</div>`;
+}
+
+function pickVer(n){ if(pick.includes(n)) return; pick=[pick[1],n].sort((x,y)=>x-y); render(); }
+
+function go(page, sel){
+  if(page==='board' && sel) selTask=sel;
+  if(page==='assets' && sel) selAsset=sel;
+  location.hash = page + (page==='assets'&&sel?'/'+sel:'');
+  if(page==='board') render();
+}
+
+function render(){
+  const [page, sub] = (location.hash.slice(1)||'home').split('/');
+  if(page==='assets' && sub) selAsset = sub;
+  const view = VIEWS[page] ? page : 'home';
+  $('#nav').innerHTML = PAGES.map(p=>`<a href="#${p.id}" class="${p.id===view?'on':''}"><span class="em">${p.em}</span>${p.name}${p.soon?'<span class="soon">本番で</span>':''}</a>`).join('');
+  $('#main').innerHTML = VIEWS[view]();
+  setupViewer();
+}
+
+function setupViewer(){
+  const mv = $('#mv'), box = $('#viewerBox');
+  if(!mv) return;
+  if(window.MODEL_V7) mv.src = window.MODEL_V7;
+  // model-viewer が読めない（ネットなし）ときは画像に切り替える
+  let loaded=false; mv.addEventListener('load', ()=>{ loaded=true; box.classList.remove('off'); });
+  setTimeout(()=>{ if(!loaded) box.classList.add('off'); }, 12000);
+  mv.addEventListener('error', ()=>box.classList.add('off'));
+  $('#acts').addEventListener('click', e=>{
+    const b = e.target.closest('button'); if(!b) return;
+    document.querySelectorAll('#acts button').forEach(x=>x.classList.toggle('on', x===b));
+    const a = ACTIONS.find(x=>x.k===b.dataset.k);
+    mv.animationName = a.k; mv.currentTime = 0; mv.play();
+    $('#actnote').textContent = a.note;
+  });
+}
+
+$('#themeBtn').addEventListener('click', ()=>{
+  const r=document.documentElement, dark = r.dataset.theme ? r.dataset.theme==='dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  r.dataset.theme = dark ? 'light' : 'dark';
+});
+window.addEventListener('hashchange', render);
+render();
+</script>
+</body>
+</html>

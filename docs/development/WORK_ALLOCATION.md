@@ -1,5 +1,7 @@
 # 作業担当と引き継ぎ
 
+2026-10-31：持ち主は進捗HTMLの最初の雛型をClaudeの手動クラウドセッションへ依頼予定。Codexは `docs/development/requests/PROGRESS_HUB_CLOUD.md` と `docs/progress_hub_reference/` を準備。120案と作業段階1〜35を区別し、最新PROGRESSとSTAGE35を基準にする。名前は未決定（仮題：蝉Final 制作の地図）。この時点で雛型は未実装、クラウドへの依頼の送信も未実施。Claude担当は新しい `docs/progress_hub/` の画面と更新方法で、Godot・Blenderの実装とは分ける。
+
 2026-10-31：第31〜35段階を `codex/observation-stages31-35` で実装・検証。`c552818` をmainへ統合し、普段の作業先の取り込み・構造を確認。中断前はCodex内で素材・操作・統合レビューを分担し、再開後は仕上げを直列で実施。Claudeへの追加依頼なし。[結果・使い方](OBSERVATION_STAGE35.md)。旧版と原本を保持し、確認用appは終了。最新版は `/Users/mizumori/SemiFinal/builds/macOS/v035-r1/SemiFinal_Observation_v035_r1.app`。音は保留。
 
 2026-10-31：Codexが `codex/camera-pan-v030` でShift平行移動を追加。共通カメラ入力、画面内の案内、Mac版の改訂指定、検証と記録を変更。v030の旧appを保持し、v030-panへ保存。第31〜35段階は計画のみ。Claudeへの追加依頼なし。
