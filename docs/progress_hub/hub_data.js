@@ -2,7 +2,7 @@
 // 作り直し: python3 docs/progress_hub/build_hub_data.py
 window.HUB_DATA = {
  "fingerprint": "0996ebf7bb5ee92d",
- "generated_at": "2026-11-01T22:17+09:00",
+ "generated_at": "2026-11-01T22:18+09:00",
  "thumbnail_mode": "sips",
  "settings": {
   "title": "蝉Final 制作の地図",
@@ -3891,9 +3891,14 @@ window.HUB_DATA = {
   }
  ],
  "git": {
-  "commit": "98f1c50",
+  "commit": "c10e00f",
   "branch": "claude/progress-hub-next",
   "recent": [
+   {
+    "date": "2026-11-01",
+    "hash": "c10e00f",
+    "subject": "feat: 進捗画面の選択・決定をJSONへ書き出し、decisions/ から読み込む仕組み"
+   },
    {
     "date": "2026-11-01",
     "hash": "98f1c50",
@@ -3928,11 +3933,6 @@ window.HUB_DATA = {
     "date": "2026-10-31",
     "hash": "7d3d8d7",
     "subject": "docs: Branchの解説図をGit資料へ追加"
-   },
-   {
-    "date": "2026-10-31",
-    "hash": "5e984c4",
-    "subject": "docs: Gitの図解をまとめ進捗画面の本体統合を記録"
    }
   ]
  }
