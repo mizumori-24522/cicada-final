@@ -259,6 +259,25 @@
       "docs/development/checks/stage37_flight/3_startled.jpg",
       "docs/development/checks/stage37_flight/4_tired.jpg",
       "docs/development/checks/stage37_flight/5_landing.jpg"
+    ],
+    "123": [
+      "docs/development/checks/stage39_follow/2_follow_turning.jpg",
+      "docs/development/checks/stage39_follow/1_follow_straight.jpg",
+      "docs/development/checks/stage39_follow/3_follow_startled.jpg"
+    ],
+    "124": [
+      "docs/development/checks/stage40_final/2_semi_final.jpg",
+      "docs/development/checks/stage40_final/1_on_back.jpg",
+      "docs/development/checks/stage40_final/3_burst.jpg"
+    ],
+    "126": [
+      "docs/development/checks/stage38_flowers/1_sunflowers.jpg",
+      "docs/development/checks/stage38_flowers/2_meadow_himejoon.jpg",
+      "docs/development/checks/stage38_flowers/3_bank_tsuyukusa.jpg",
+      "docs/development/checks/stage38_flowers/4_sunflowers_wilt.jpg"
+    ],
+    "127": [
+      "blender/renders/flowers_v001/flowers_sheet.png"
     ]
   },
   "records": {

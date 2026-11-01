@@ -1,8 +1,8 @@
 // 自動生成ファイル。手で編集しない。
 // 作り直し: python3 docs/progress_hub/build_hub_data.py
 window.HUB_DATA = {
- "fingerprint": "e82ab4444526999c",
- "generated_at": "2026-11-01T23:41+09:00",
+ "fingerprint": "4822e19304655bd2",
+ "generated_at": "2026-11-02T00:01+09:00",
  "thumbnail_mode": "sips",
  "settings": {
   "title": "蝉Final 制作の地図",
@@ -31,11 +31,11 @@ window.HUB_DATA = {
   ]
  },
  "progress": {
-  "date": "2026-11-01",
-  "milestone": "歩く・登る（v036）と飛び方の型（v037）",
+  "date": "2026-11-02",
+  "milestone": "第38〜40段階：夏の花・飛行中のカメラ・セミファイナル（v040）",
   "status": "verified",
-  "details": "OBSERVATION_STAGE37.md",
-  "next": "夏の花を足す（126、作る道具方式）。その後、飛行中のカメラ・驚きのきっかけ・季節の型・広いステージの負荷試験。音は保留。",
+  "details": "OBSERVATION_STAGE40.md",
+  "next": "「動かなくなる」を入れるか決める。近づかれたら驚くきっかけ（124の残り）、素材集の色合わせ（128）、季節の型（129）、広いステージの負荷試験（130）。音は保留。",
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
   "audio_status": "2026-10-30：持ち主の依頼で一旦保留。候補調査と再生部品（44項目確認）は保存済み。取得・試聴・採用と観察画面への接続は未実施。再開依頼まで音の取得・加工・組み込みは進めない。再開手順・素材配置パス・Claude/Codexの分担はdocs/audio/README.md。",
   "additional_features": [
@@ -104,6 +104,36 @@ window.HUB_DATA = {
     "checks": {
      "flight": 46
     }
+   },
+   {
+    "id": "summer_flowers",
+    "stage": 38,
+    "status": "verified",
+    "details": "OBSERVATION_STAGE38.md",
+    "scope": "案126。",
+    "checks": {
+     "flower": 25
+    }
+   },
+   {
+    "id": "flight_follow_camera",
+    "stage": 39,
+    "status": "verified",
+    "details": "OBSERVATION_STAGE39.md",
+    "scope": "案123。",
+    "checks": {
+     "follow": 14
+    }
+   },
+   {
+    "id": "semi_final",
+    "stage": 40,
+    "status": "verified",
+    "details": "OBSERVATION_STAGE40.md",
+    "scope": "案124（一部）。",
+    "checks": {
+     "final": 28
+    }
    }
   ],
   "experiments": [
@@ -138,7 +168,7 @@ window.HUB_DATA = {
     "本編の目的と結末",
     "飛び方の型の数値（参考動画で確認）"
    ],
-   "next_candidate": "夏の花（126）を作る道具方式で。飛行中のカメラ（123）。"
+   "next_candidate": "「動かなくなる」の採否。近づかれたら驚く。季節の型。"
   },
   "verification": {
    "pilot_checks": 40,
@@ -156,7 +186,7 @@ window.HUB_DATA = {
   },
   "main_integrated": true
  },
- "progress_details": "OBSERVATION_STAGE37.md",
+ "progress_details": "OBSERVATION_STAGE40.md",
  "sections": [
   {
    "key": "A",
@@ -3477,9 +3507,9 @@ window.HUB_DATA = {
    "title": "飛行中のカメラ",
    "done_when": "飛んでいる蝉を後ろから追い、急な旋回でも見失わない。観察の視点へ戻せる",
    "section": "M",
-   "status": "unsorted",
-   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
-   "scope": null,
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v039：飛んでいる間だけ観察カメラを蝉の後ろへ寄せる（距離0.34m）。視点を動かすと1.6秒休む。ON/OFF。",
    "remaining": null,
    "remaining_source": null,
    "adoption": null,
@@ -3487,16 +3517,38 @@ window.HUB_DATA = {
    "prerequisites": [],
    "records": [],
    "records_auto": [],
-   "media": []
+   "media": [
+    {
+     "s": "thumbs/s/stage39_follow__2_follow_turning.jpg",
+     "m": "thumbs/m/stage39_follow__2_follow_turning.jpg",
+     "orig": "../development/checks/stage39_follow/2_follow_turning.jpg",
+     "anim": false,
+     "name": "2_follow_turning.jpg"
+    },
+    {
+     "s": "thumbs/s/stage39_follow__1_follow_straight.jpg",
+     "m": "thumbs/m/stage39_follow__1_follow_straight.jpg",
+     "orig": "../development/checks/stage39_follow/1_follow_straight.jpg",
+     "anim": false,
+     "name": "1_follow_straight.jpg"
+    },
+    {
+     "s": "thumbs/s/stage39_follow__3_follow_startled.jpg",
+     "m": "thumbs/m/stage39_follow__3_follow_startled.jpg",
+     "orig": "../development/checks/stage39_follow/3_follow_startled.jpg",
+     "anim": false,
+     "name": "3_follow_startled.jpg"
+    }
+   ]
   },
   {
    "id": "124",
    "title": "驚き・疲れへ切り替わるきっかけ",
    "done_when": "近づかれた・セミファイナルなどで自動的に「驚き」の型になり、体力で「疲れ」へ移る流れを確かめられる",
    "section": "M",
-   "status": "unsorted",
-   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
-   "scope": null,
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": "v040：疲れて力尽きる→仰向け→Jでセミファイナル（Final）→最後の力（FlyFast・体力8秒）→また疲れる。仰向けのまま25秒で動かなくなる（仮・OFF可）。残り：近づかれたら驚くきっかけ。",
    "remaining": null,
    "remaining_source": null,
    "adoption": null,
@@ -3504,7 +3556,29 @@ window.HUB_DATA = {
    "prerequisites": [],
    "records": [],
    "records_auto": [],
-   "media": []
+   "media": [
+    {
+     "s": "thumbs/s/stage40_final__2_semi_final.jpg",
+     "m": "thumbs/m/stage40_final__2_semi_final.jpg",
+     "orig": "../development/checks/stage40_final/2_semi_final.jpg",
+     "anim": false,
+     "name": "2_semi_final.jpg"
+    },
+    {
+     "s": "thumbs/s/stage40_final__1_on_back.jpg",
+     "m": "thumbs/m/stage40_final__1_on_back.jpg",
+     "orig": "../development/checks/stage40_final/1_on_back.jpg",
+     "anim": false,
+     "name": "1_on_back.jpg"
+    },
+    {
+     "s": "thumbs/s/stage40_final__3_burst.jpg",
+     "m": "thumbs/m/stage40_final__3_burst.jpg",
+     "orig": "../development/checks/stage40_final/3_burst.jpg",
+     "anim": false,
+     "name": "3_burst.jpg"
+    }
+   ]
   },
   {
    "id": "125",
@@ -3528,9 +3602,9 @@ window.HUB_DATA = {
    "title": "夏の花を足す（作る道具方式）",
    "done_when": "花を作るスクリプト1本で、ひまわり等の数種類×つぼみ・満開・しおれを作り、草と同じしくみで並べて風で揺らせる",
    "section": "M",
-   "status": "unsorted",
-   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
-   "scope": null,
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v038：build_flowers.py（ひまわり・ヒメジョオン・ツユクサ×つぼみ・満開・しおれ）、flower_field.gd で配置（水の中・斜面・根元を避ける、ツユクサは水際）、草と同じ風。",
    "remaining": null,
    "remaining_source": null,
    "adoption": null,
@@ -3538,16 +3612,45 @@ window.HUB_DATA = {
    "prerequisites": [],
    "records": [],
    "records_auto": [],
-   "media": []
+   "media": [
+    {
+     "s": "thumbs/s/stage38_flowers__1_sunflowers.jpg",
+     "m": "thumbs/m/stage38_flowers__1_sunflowers.jpg",
+     "orig": "../development/checks/stage38_flowers/1_sunflowers.jpg",
+     "anim": false,
+     "name": "1_sunflowers.jpg"
+    },
+    {
+     "s": "thumbs/s/stage38_flowers__2_meadow_himejoon.jpg",
+     "m": "thumbs/m/stage38_flowers__2_meadow_himejoon.jpg",
+     "orig": "../development/checks/stage38_flowers/2_meadow_himejoon.jpg",
+     "anim": false,
+     "name": "2_meadow_himejoon.jpg"
+    },
+    {
+     "s": "thumbs/s/stage38_flowers__3_bank_tsuyukusa.jpg",
+     "m": "thumbs/m/stage38_flowers__3_bank_tsuyukusa.jpg",
+     "orig": "../development/checks/stage38_flowers/3_bank_tsuyukusa.jpg",
+     "anim": false,
+     "name": "3_bank_tsuyukusa.jpg"
+    },
+    {
+     "s": "thumbs/s/stage38_flowers__4_sunflowers_wilt.jpg",
+     "m": "thumbs/m/stage38_flowers__4_sunflowers_wilt.jpg",
+     "orig": "../development/checks/stage38_flowers/4_sunflowers_wilt.jpg",
+     "anim": false,
+     "name": "4_sunflowers_wilt.jpg"
+    }
+   ]
   },
   {
    "id": "127",
    "title": "素材の作り方を3つに分ける",
    "done_when": "主役は1から、植物・小物の仲間は作る道具で、どこにでもある物は素材集から、の分け方と手順が文書にある",
    "section": "M",
-   "status": "unsorted",
-   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
-   "scope": null,
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "ASSET_PIPELINE.md：主役は1から、植物・小物は作る道具、どこにでもある物は素材集。花で手順を実証。",
    "remaining": null,
    "remaining_source": null,
    "adoption": null,
@@ -3555,7 +3658,15 @@ window.HUB_DATA = {
    "prerequisites": [],
    "records": [],
    "records_auto": [],
-   "media": []
+   "media": [
+    {
+     "s": "thumbs/s/blender__renders__flowers_v001__flowers_sheet.jpg",
+     "m": "thumbs/m/blender__renders__flowers_v001__flowers_sheet.jpg",
+     "orig": "../../blender/renders/flowers_v001/flowers_sheet.png",
+     "anim": false,
+     "name": "flowers_sheet.png"
+    }
+   ]
   },
   {
    "id": "128",
@@ -4064,13 +4175,52 @@ window.HUB_DATA = {
     "anim": false,
     "name": "1_takeoff.jpg"
    }
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE38.md",
+   "name": "OBSERVATION_STAGE38.md",
+   "title": "第38段階：夏の花（川辺の観察 v038）",
+   "label": "第38段階",
+   "image": {
+    "s": "thumbs/s/stage38_flowers__1_sunflowers.jpg",
+    "m": "thumbs/m/stage38_flowers__1_sunflowers.jpg",
+    "orig": "../development/checks/stage38_flowers/1_sunflowers.jpg",
+    "anim": false,
+    "name": "1_sunflowers.jpg"
+   }
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE39.md",
+   "name": "OBSERVATION_STAGE39.md",
+   "title": "第39段階：飛行中のカメラ（川辺の観察 v039）",
+   "label": "第39段階",
+   "image": {
+    "s": "thumbs/s/stage39_follow__1_follow_straight.jpg",
+    "m": "thumbs/m/stage39_follow__1_follow_straight.jpg",
+    "orig": "../development/checks/stage39_follow/1_follow_straight.jpg",
+    "anim": false,
+    "name": "1_follow_straight.jpg"
+   }
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE40.md",
+   "name": "OBSERVATION_STAGE40.md",
+   "title": "第40段階：驚きのきっかけ・セミファイナル（川辺の観察 v040）",
+   "label": "第40段階",
+   "image": {
+    "s": "thumbs/s/stage40_final__1_on_back.jpg",
+    "m": "thumbs/m/stage40_final__1_on_back.jpg",
+    "orig": "../development/checks/stage40_final/1_on_back.jpg",
+    "anim": false,
+    "name": "1_on_back.jpg"
+   }
   }
  ],
  "owner_turn": [
   {
    "key": "pilot",
-   "title": "歩く・登る（v036）と飛び方の型（v037）を触って、感触を確かめる",
-   "how": "godot/observation/川辺の観察v037を開く.command→詳細→観察の下の方「蝉を操作する」をON。WASDで歩く（幹に向かうと登る）、Jで飛び立つ・着地、「飛び方の型」で ふつう／驚き／疲れ を比べる。速さ（歩き2.5cm/秒など）が合うか",
+   "title": "v040 を触って、歩く・飛ぶ・花・セミファイナルの感触を確かめる",
+   "how": "godot/observation/川辺の観察v040を開く.command→詳細→観察「蝉を操作する」ON。WASDで歩く（幹で登る）、Jで飛ぶ（後ろから追うカメラ）、「疲れて飛ぶ」で力尽きると仰向け→Jでセミファイナル。詳細→「花」で時期を比べる。「動かなくなる（仮）」を入れるかも決める",
    "image": {
     "s": "thumbs/s/stages31_35__native_final__pilot_ui.jpg",
     "m": "thumbs/m/stages31_35__native_final__pilot_ui.jpg",
@@ -4165,9 +4315,29 @@ window.HUB_DATA = {
   }
  ],
  "git": {
-  "commit": "004cabf",
-  "branch": "claude/walk-climb",
+  "commit": "91195e9",
+  "branch": "claude/stages-38-40",
   "recent": [
+   {
+    "date": "2026-11-01",
+    "hash": "91195e9",
+    "subject": "第39段階：飛行中に後ろから追うカメラ（川辺の観察v039）"
+   },
+   {
+    "date": "2026-11-01",
+    "hash": "9385a4a",
+    "subject": "第38段階：夏の花（作る道具方式、川辺の観察v038）"
+   },
+   {
+    "date": "2026-11-01",
+    "hash": "2580d11",
+    "subject": "Merge pull request #3 from mizumori-24522/claude/walk-climb"
+   },
+   {
+    "date": "2026-11-01",
+    "hash": "dec1ae2",
+    "subject": "進捗画面に区分M（121〜130：動き・季節・素材の作り方）を追加し、第36・37段階を記録"
+   },
    {
     "date": "2026-11-01",
     "hash": "004cabf",
@@ -4187,26 +4357,6 @@ window.HUB_DATA = {
     "date": "2026-11-01",
     "hash": "2a02e0d",
     "subject": "Merge pull request #2 from mizumori-24522/claude/progress-hub-next"
-   },
-   {
-    "date": "2026-11-01",
-    "hash": "0fca877",
-    "subject": "docs: 進捗画面のREADME・HANDOFF・作業担当を更新、確認画像を追加"
-   },
-   {
-    "date": "2026-11-01",
-    "hash": "c10e00f",
-    "subject": "feat: 進捗画面の選択・決定をJSONへ書き出し、decisions/ から読み込む仕組み"
-   },
-   {
-    "date": "2026-11-01",
-    "hash": "98f1c50",
-    "subject": "fix: 段階記録と案の対応を見直し（第1〜30段階）"
-   },
-   {
-    "date": "2026-11-01",
-    "hash": "2fc3c8d",
-    "subject": "feat: 完了案076（一時停止）に確認画像を割り当て、画像の無い7案の理由を記録"
    }
   ]
  }

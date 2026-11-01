@@ -1,5 +1,7 @@
 # 作業担当と引き継ぎ
 
+2026-11-02：Claudeが第38〜40段階（花・飛行中のカメラ・セミファイナル、v038〜v040）を `claude/stages-38-40`（作業フォルダ `~/cicada-walk`）で実装・検証。新規ファイルのほか、自分が作った `cicada_pilot_v037.gd`・`riverside_walk_observation.gd` を修正。既存の場面・部品・aburazemi.glb は変更なし。Codexへの依頼なし。
+
 2026-11-01：続けてClaudeが第37段階（飛び方の型、v9・v037）を同じ `claude/walk-climb` で実装・検証。新規ファイルのほか、自分が作った `cicada_pilot_v036.gd`・`riverside_walk_observation.gd` を変更。既存の場面・部品・aburazemi.glb・PROGRESS.json は変更なし。[結果](OBSERVATION_STAGE37.md)。
 
 2026-11-01：持ち主の依頼でClaudeが第36段階（歩く・登る、v8・v036）を `claude/walk-climb` で実装・検証。作業フォルダは worktree の `~/cicada-walk`（同時に別のClaudeが `~/cicada-final` で進捗画面を `claude/progress-hub-next` で作業していたため）。編集は blender/ の動きのスクリプトとv8、godot/observation の新規ファイル（v036）、記録のみ。既存の場面・部品・aburazemi.glb・PROGRESS.json は変更していない。Codexへの依頼なし。[結果](OBSERVATION_STAGE36.md)。
