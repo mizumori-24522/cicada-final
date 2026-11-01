@@ -30,7 +30,7 @@
 
   --sec-A: #86b6d8; --sec-B: #6fc178; --sec-C: #d7b46b; --sec-D: #57c4e6;
   --sec-E: #e39264; --sec-F: #c58bd6; --sec-G: #f2c450; --sec-H: #e57f9f;
-  --sec-I: #4fc4b2; --sec-J: #95abc3; --sec-K: #f0855e; --sec-L: #a6d56d;
+  --sec-I: #4fc4b2; --sec-J: #95abc3; --sec-K: #f0855e; --sec-L: #a6d56d; --sec-M: #e7b84a;
 
   --f: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans CJK JP", "Noto Sans JP", "Yu Gothic UI", system-ui, sans-serif;
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
@@ -59,7 +59,7 @@
   --hold: #6f6690; --todo: #807b75; --unsorted: #94800f;
   --sec-A: #3f7fae; --sec-B: #2f8f3c; --sec-C: #9a7420; --sec-D: #13819f;
   --sec-E: #b85a2a; --sec-F: #8e4ea3; --sec-G: #a77d00; --sec-H: #b8436a;
-  --sec-I: #138a78; --sec-J: #5a6f86; --sec-K: #c0502a; --sec-L: #5b8f1f;
+  --sec-I: #138a78; --sec-J: #5a6f86; --sec-K: #c0502a; --sec-L: #5b8f1f; --sec-M: #a8740d;
 }
 
 * { box-sizing: border-box; }
@@ -212,7 +212,7 @@ h1, h2, h3, h4 { margin: 0; color: var(--strong); line-height: 1.3; }
   flex: 1; min-height: 0;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  grid-template-rows: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: minmax(0, 1fr);      /* 区分の数に合わせて段が増える（2026-11-01 に区分Mを追加） */
   gap: .6em; padding: 0 .9em .9em;
 }
 .sec {

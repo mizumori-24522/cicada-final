@@ -248,6 +248,17 @@
     ],
     "076": [
       "docs/development/checks/stage4_godot/compact_ui.png"
+    ],
+    "121": [
+      "docs/development/checks/stage36_walk/climb_trunk_side_0.jpg",
+      "docs/development/checks/stage36_walk/walk_ground_0.jpg",
+      "docs/development/checks/stage36_walk/climb_trunk_front.jpg"
+    ],
+    "122": [
+      "docs/development/checks/stage37_flight/2_bank_left.jpg",
+      "docs/development/checks/stage37_flight/3_startled.jpg",
+      "docs/development/checks/stage37_flight/4_tired.jpg",
+      "docs/development/checks/stage37_flight/5_landing.jpg"
     ]
   },
   "records": {

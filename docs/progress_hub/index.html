@@ -21,10 +21,10 @@
       </svg>
       <h1><span id="title">蝉Final 制作の地図</span><button type="button" class="prov" id="provBadge" title="名前は未決定です。候補を見る">仮題</button></h1>
     </div>
-    <span class="here"><b>いまここ</b>第31〜35段階・観察アプリ v035</span>
+    <span class="here"><b>いまここ</b>第37段階・観察 v037</span>
     <nav class="lens" id="lens" aria-label="状態で絞り込む"></nav>
     <label class="search"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
-      <input id="q" type="search" placeholder="番号や言葉で探す（例：風、065）" aria-label="120案を探す"><kbd>/</kbd></label>
+      <input id="q" type="search" placeholder="番号や言葉で探す（例：風、065）" aria-label="案を探す"><kbd>/</kbd></label>
     <div class="tools">
       <button type="button" class="iconbtn" id="helpBtn" title="使い方と番号の見分け方（?）"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/></svg><span>使い方</span></button>
       <button type="button" class="iconbtn" id="themeBtn" title="明るい／暗い表示を切り替える"></button>
@@ -48,7 +48,7 @@
 
     <!-- 中央：120案の図鑑 -->
     <section class="panel book">
-      <div class="ph"><h2>120案の図鑑</h2><span class="aside" id="bookInfo"></span></div>
+      <div class="ph"><h2>案の図鑑</h2><span class="aside" id="bookInfo"></span></div>
       <div class="sections" id="sections"></div>
     </section>
 
@@ -76,9 +76,9 @@
     </div>
   </div>
 
-  <!-- 下：歩み（第1〜35段階） -->
+  <!-- 下：歩み（段階の記録。範囲は hub.js で更新） -->
   <footer class="panel film">
-    <div class="lead"><b>歩み</b><small>第1〜35段階</small><small id="filmMeta"></small></div>
+    <div class="lead"><b>歩み</b><small id="filmRange">第1〜37段階</small><small id="filmMeta"></small></div>
     <div class="strip" id="strip"></div>
   </footer>
 </div>

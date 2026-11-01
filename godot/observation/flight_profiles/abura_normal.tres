@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="FlightProfile" load_steps=2 format=3]
+[ext_resource type="Script" path="res://observation/flight_profile.gd" id="1_fp"]
+[resource]
+script = ExtResource("1_fp")
+id = "abura_normal"
+display_name = "ふつう（アブラゼミ）"
+species = "aburazemi"
+state = "normal"
+action = "Fly"
+wingbeat_scale = 1.0
+bank_gain = 0.35
+max_bank_deg = 30.0
+bob_height = 0.004
+bob_rate = 1.6
+speed = 0.40
+accel = 0.9
+turn_rate = 2.4
+climb_speed = 0.26
+sink_rate = 0.0
+wander = 0.05
+wander_rate = 0.8
+stamina_seconds = 40.0
+tired_profile_id = "abura_tired"

@@ -423,6 +423,145 @@ def act_dead(t):
     return p
 
 
+# ---------------------------------------------------------------- 歩く・登る・向きを変える（v8 で追加）
+# 昆虫の基本の歩き方（三脚歩行）: 左前・右中・左後 と 右前・左中・右後 の3本ずつが交互に動く。
+# その場で足踏みするだけで、体の移動はゲーム側で付ける。歩く速さに合わせて再生速度を変える
+# （1周で進む距離は書き出し時に STRIDE として表示し、骨組みの "stride_m" にも保存する）。
+TRIPOD_A = ("Leg_L1", "Leg_R2", "Leg_L3")
+# 振る角度は、接地中の爪先が前後に同じ距離（約3mm）動くようにそろえた値（v8 で測って決めた）。
+# 後脚は体の後ろへ向いているので、同じ距離を動かすには大きく振る必要がある。
+SWING_DEG = {"1": 10.0, "2": 15.0, "3": 19.0}
+LIFT_GAIN = {"1": 1.0, "2": 1.1, "3": 2.0}       # 後脚は持ち上げが小さく見えるので強める
+
+
+def smooth(x):
+    return 0.5 - 0.5 * math.cos(math.pi * x)
+
+
+def step_cycle(u):
+    """u: 0〜1。前半は接地して後ろへ押す（+1→-1）、後半は持ち上げて前へ戻す。
+    戻り値: (振り -1〜1, 持ち上げ 0〜1)"""
+    u %= 1.0
+    if u < 0.5:
+        return 1.0 - 4.0 * u, 0.0
+    v = (u - 0.5) / 0.5
+    return -1.0 + 2.0 * smooth(v), math.sin(math.pi * v)
+
+
+def gait_legs(t, swing_scale=1.0, lift_deg=7.0, raise_curl=(8.0, 12.0, 7.0), base_lift=0.0,
+              base_curl=(0.0, 0.0, 0.0), turn=0.0):
+    """turn: 0=まっすぐ、+1=その場で左回り（右の脚が後ろへ押し、左の脚が前へ押す）"""
+    p = {}
+    for name in LEGS:
+        phase = 0.0 if name in TRIPOD_A else 0.5
+        sw, h = step_cycle(t + phase)
+        side = -1.0 if name[4] == "L" else 1.0          # 左=-1, 右=+1
+        direction = 1.0 if turn == 0.0 else turn * side
+        amp = SWING_DEG[name[-1]] * swing_scale
+        g = LIFT_GAIN[name[-1]]
+        curl = tuple(b + r * h * g for b, r in zip(base_curl, raise_curl))
+        p.update(leg_pose(name, lift=base_lift + lift_deg * h * g, swing=amp * sw * direction, curl=curl))
+    return p
+
+
+def act_walk(t):
+    """歩く: 三脚歩行の1周（左右の組が1歩ずつ）。体は小さく上下し、交互の踏み出しに合わせて少し揺れる"""
+    p = {"Body": dict(rot=rot(Z, 1.6 * wave(t, 1)) @ rot(X, 1.0),
+                      loc=Vector((0, 0, 0.00025 * abs(wave(t, 2))))),
+         "Abdomen_1": rot(Z, -1.2 * wave(t, 1, 0.08)), "Abdomen_2": rot(Z, -0.8 * wave(t, 1, 0.16)),
+         "Head": rot(Z, -0.8 * wave(t, 1))}
+    p.update(gait_legs(t))
+    return p
+
+
+def act_climb(t):
+    """登る: 幹を上へ。脚を外へ開いて爪で幹をつかみ、体を幹に寄せて、ゆっくり大きく踏み出す。
+    ゲームでは体を幹の面に沿わせて（頭を上へ）再生する"""
+    p = {"Body": dict(rot=rot(Z, 1.0 * wave(t, 1)) @ rot(X, -2.0),
+                      loc=Vector((0, 0, -0.0006 + 0.0002 * abs(wave(t, 2))))),
+         "Abdomen_1": rot(X, -1.5 + 0.8 * wave(t, 2)), "Abdomen_2": rot(X, -1.0),
+         "Head": rot(X, -2.0)}
+    p.update(gait_legs(t, swing_scale=1.15, lift_deg=10.0, raise_curl=(12.0, 16.0, 10.0),
+                       base_lift=8.0, base_curl=(-4.0, -6.0, 6.0)))
+    return p
+
+
+def act_turn(sign):
+    def f(t):
+        p = {"Body": dict(rot=rot(Z, sign * 1.2 * wave(t, 2)), loc=Vector((0, 0, 0.0002 * abs(wave(t, 2))))),
+             "Head": rot(Z, sign * 2.5)}
+        p.update(gait_legs(t, swing_scale=0.75, lift_deg=6.0, turn=sign))
+        return p
+    return f
+
+
+# ---------------------------------------------------------------- 飛び方の動き（v9 で追加）
+# 飛行の型（docs/development/FLIGHT_PATTERNS_PLAN.md）で使い分ける。移動・曲がるときの傾きはゲーム側で付ける。
+def fly_wings(p, t, beats, amp=1.0, base=12.0, phase=0.0, spread=1.0, irregular=0.0):
+    st, tw = wave(t, beats, phase), wave(t, beats, phase + 0.25)
+    a = amp * (1.0 + irregular * wave(t, 1, 0.13))
+    for s in SIDES:
+        lag = irregular * 0.04 * (1 if s == "L" else -1)       # 疲れると左右がそろわない
+        st_s = wave(t, beats, phase + lag)
+        p[f"Wing_F{s}"] = wing_rot(f"Wing_F{s}", stroke=base + 52 * a * st_s, sweep=8, pitch=-22 * tw, spread=spread)
+        p[f"Wing_H{s}"] = wing_rot(f"Wing_H{s}", stroke=base - 2 + 46 * a * st_s, sweep=-22, pitch=-18 * tw, spread=spread)
+    return p
+
+
+def act_fly_fast(t):
+    """驚いて飛ぶ: 速く大きく羽ばたき、頭を下げて前へ突っ込む。体が細かくぶれる"""
+    beats = 6
+    p = {"Body": dict(rot=rot(X, 6 + 2.0 * wave(t, 2)) @ rot(Y, 4 * wave(t, 3, 0.2)),
+                      loc=Vector((0, 0, 0.0008 * wave(t, beats, 0.5)))),
+         "Abdomen_1": rot(X, 1 + 1.5 * wave(t, beats)), "Abdomen_2": rot(X, 1), "Head": rot(X, -6)}
+    fly_wings(p, t, beats, amp=1.15, base=10)
+    p.update(tucked_legs(1.0))
+    return p
+
+
+def act_fly_tired(t):
+    """疲れて飛ぶ: 羽ばたきが小さく不ぞろいで、頭が上がり、お腹と脚が垂れる"""
+    beats = 5
+    p = {"Body": dict(rot=rot(X, 24 + 4 * wave(t, 1)) @ rot(Y, 6 * wave(t, 1, 0.3)),
+                      loc=Vector((0, 0, 0.0010 * wave(t, beats, 0.5)))),
+         "Abdomen_1": rot(X, -6 + 1.5 * wave(t, 2)), "Abdomen_2": rot(X, -5), "Abdomen_3": rot(X, -3),
+         "Head": rot(X, 2)}
+    fly_wings(p, t, beats, amp=0.75, base=8, irregular=0.35)
+    p.update(tucked_legs(0.45, wiggle=6.0, t=t))
+    return p
+
+
+def act_takeoff(t):
+    """飛び立つ（1回だけ）: 脚で体を押し上げ、たたんだ翅を開いて羽ばたき始める"""
+    push = smooth(min(1.0, t / 0.3))                 # 0〜0.3 で脚を伸ばす
+    opening = smooth(min(1.0, max(0.0, (t - 0.15) / 0.35)))
+    flap = smooth(min(1.0, max(0.0, (t - 0.3) / 0.4)))
+    p = {"Body": dict(rot=rot(X, 14 * opening), loc=Vector((0, 0, 0.003 * push))),
+         "Head": rot(X, -3 * opening)}
+    fly_wings(p, t, 4, amp=flap, base=12 * opening, spread=opening)
+    if opening < 0.5:                                # 押す間は脚を伸ばして踏ん張る
+        for name in LEGS:
+            p.update(leg_pose(name, lift=-4 * push, curl=(-10 * push,) * 3))
+    else:                                            # 浮いたら脚をたたむ
+        p.update(tucked_legs((opening - 0.5) * 2.0))
+    return p
+
+
+def act_land(t):
+    """着地（1回だけ）: 脚を前へ伸ばして構え、羽ばたきで減速し、止まったら翅をたたむ"""
+    reach = smooth(min(1.0, t / 0.45))               # 0〜0.45 で脚を前へ
+    touch = smooth(min(1.0, max(0.0, (t - 0.55) / 0.3)))   # 着いたら脚を元へ
+    fold = smooth(min(1.0, max(0.0, (t - 0.5) / 0.4)))     # 翅をたたむ
+    p = {"Body": dict(rot=rot(X, 18 * (1 - fold) - 3 * touch * (1 - touch) * 4)),
+         "Head": rot(X, -2 * (1 - fold))}
+    fly_wings(p, t, 4, amp=1.0 - fold, base=14 * (1 - fold), spread=1.0 - fold)
+    for k, name in enumerate(LEGS):
+        fwd = 14 if name.endswith("1") else 6
+        p.update(leg_pose(name, lift=8 * reach * (1 - touch), swing=fwd * reach * (1 - touch),
+                          curl=(-14 * reach * (1 - touch),) * 3))
+    return p
+
+
 ACTIONS = [   # 名前, 関数, 秒数
     ("Idle", act_idle, 4.0),
     ("Sing", act_sing, 3.0),
@@ -431,12 +570,21 @@ ACTIONS = [   # 名前, 関数, 秒数
     ("OnBack", act_on_back, 4.0),
     ("Final", act_final, 2.0),
     ("Dead", act_dead, 1.0),
+    ("Walk", act_walk, 0.8),        # v8
+    ("Climb", act_climb, 1.4),      # v8
+    ("TurnL", act_turn(1.0), 0.8),  # v8
+    ("TurnR", act_turn(-1.0), 0.8), # v8
+    ("FlyFast", act_fly_fast, 0.3),    # v9
+    ("FlyTired", act_fly_tired, 0.6),  # v9
+    ("TakeOff", act_takeoff, 0.5),     # v9（1回だけ）
+    ("Land", act_land, 0.6),           # v9（1回だけ）
 ]
 
 # ---------------------------------------------------------------- キーを打つ
 arm.animation_data_create()
 ad = arm.animation_data
 bone_names = [b.name for b in arm_data.bones if b.name != "Root"]
+ONE_SHOT = ("Dead", "TakeOff", "Land")     # 最後のコマで止まる（最初へ戻さない）
 MOVES = ("Body",)                              # 位置を動かす骨
 SCALES = ("Abdomen_1", "Abdomen_2")            # 伸縮させる骨
 
@@ -451,7 +599,7 @@ for name, func, seconds in ACTIONS:
     frames = round(seconds * FPS)
     last_q = {}
     for f in range(frames + 1):
-        pose = func((f % frames) / frames)
+        pose = func(f / frames if name in ONE_SHOT else (f % frames) / frames)
         for b in bone_names:
             v = pose.get(b, IDENT)
             if not isinstance(v, dict):
@@ -486,6 +634,36 @@ for pb in arm.pose.bones:
     pb.scale = (1, 1, 1)
 scene.frame_start, scene.frame_end = 0, 240
 scene.frame_set(0)
+
+# 歩幅: 歩くの1周で、接地している脚の爪先が体に対して後ろへ動く距離（= 1周で進む距離）
+def tip_world(leg):
+    pb = arm.pose.bones[leg_info[leg]["bones"][-1]]
+    return (arm.matrix_world @ pb.tail).copy()
+
+
+strides = {}
+for act_name in ("Walk", "Climb"):
+    ad.action = bpy.data.actions[act_name]
+    if ad.action_slot is None and ad.action.slots:
+        ad.action_slot = ad.action.slots[0]
+    n = round(dict((a[0], a[2]) for a in ACTIONS)[act_name] * FPS)
+    vals = []
+    for leg in TRIPOD_A:                 # この組は 0〜半周が接地
+        scene.frame_set(0)
+        a = tip_world(leg)
+        scene.frame_set(n // 2)
+        b = tip_world(leg)
+        vals.append(a.y - b.y)
+    strides[act_name] = sum(vals) / len(vals) * 2.0   # 半周で1歩、1周で左右の組が1歩ずつ
+    ad.action = None
+for pb in arm.pose.bones:
+    pb.rotation_quaternion = (1, 0, 0, 0)
+    pb.location = (0, 0, 0)
+    pb.scale = (1, 1, 1)
+scene.frame_set(0)
+arm["stride_walk_m"] = strides["Walk"]
+arm["stride_climb_m"] = strides["Climb"]
+print(f"STRIDE walk={strides['Walk']:.5f} climb={strides['Climb']:.5f} (Blender units per cycle)")
 
 arm["ground_z"] = ground_z
 arm["note"] = "Root bone sits on the ground. Actions are stored as muted NLA tracks."

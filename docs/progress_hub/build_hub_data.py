@@ -39,10 +39,10 @@ THUMBS = HUB / "thumbs"
 SIZES = {"s": 560, "m": 1400}  # 図鑑のマス・フィルム用 / 詳細・記録用（横幅px）
 
 ROW = re.compile(r"^\|\s*(\d{3})\s*\|\s*(.+?)\s*\|\s*(.+?)\s*\|\s*$")
-SECTION = re.compile(r"^## ([A-L])\. (.+?) — (\d{3})〜(\d{3})")
+SECTION = re.compile(r"^## ([A-Z])\. (.+?) — (\d{3})〜(\d{3})")
 # 記録の中の案番号。0xx はそのまま、1xx は区切り記号に挟まれたものだけ拾う（「100項目」などを避ける）
 MENTION_0 = re.compile(r"(?<![0-9A-Za-z.,_/\-])(0\d\d)(?![0-9A-Za-z_%.])")
-MENTION_1 = re.compile(r"(?<=[・、（(])(1[01]\d|120)(?=[・、）)]|,(?!\d))")
+MENTION_1 = re.compile(r"(?<=[・、（(])(1[0-9]\d)(?=[・、）)]|,(?!\d))")
 IMG_EXT = (".png", ".jpg", ".jpeg", ".gif", ".webp")
 
 
@@ -137,7 +137,8 @@ def media_entry(tn: Thumbnailer, rel_root_path: str) -> dict | None:
     }
 
 
-# ---------------------------------------------------------------- 120案
+# ---------------------------------------------------------------- 案（120案＋追加の区分）
+MAX_ITEM = 130   # DEVELOPMENT_BACKLOG.md の最後の番号。区分を足したらここも増やす
 
 def parse_backlog() -> tuple[list[dict], list[dict]]:
     sections: list[dict] = []
@@ -154,8 +155,9 @@ def parse_backlog() -> tuple[list[dict], list[dict]]:
         if m and current:
             items.append({"id": m.group(1), "title": m.group(2), "done_when": m.group(3), "section": current["key"]})
     ids = [i["id"] for i in items]
-    if ids != [f"{n:03d}" for n in range(1, 121)]:
-        fail("DEVELOPMENT_BACKLOG.md から001〜120を順に読めませんでした。表の形が変わっていないか確認してください。")
+    # 区分は10案ずつ。001から欠けずに続いていればよい（2026-11-01 に区分M・121〜130を追加）
+    if len(ids) < 120 or len(ids) % 10 or ids != [f"{n:03d}" for n in range(1, len(ids) + 1)]:
+        fail(f"DEVELOPMENT_BACKLOG.md から001〜{len(ids):03d}を順に読めませんでした。表の形が変わっていないか確認してください。")
     return sections, items
 
 
@@ -323,7 +325,7 @@ def parse_records(tn: Thumbnailer, media: dict) -> tuple[list[dict], dict]:
             "title": title,
             "label": stage_label(path, title),
             "image": media_entry(tn, img_rel) if img_rel else None,
-            "mentions": [x for x in mentions if 1 <= int(x) <= 120],
+            "mentions": [x for x in mentions if 1 <= int(x) <= MAX_ITEM],
         })
     return records, bodies
 
