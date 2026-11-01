@@ -29,6 +29,6 @@ func _process(delta: float) -> void:
 	_player.speed_scale = float(_pilot.get("anim_speed_scale"))
 	var stats: Dictionary = _pilot.get_stats()
 	var gait: String = str(stats.get("gait", ""))
-	var mode_name: String = {"ground": "地上", "flying": "飛行", "landing": "着地中", "perched": "幹", "takeoff": "飛び立ち", "hop": "幹へ羽ばたき"}.get(stats.get("mode", ""), "")
+	var mode_name: String = {"ground": "地上", "flying": "飛行", "landing": "着地中", "perched": "幹", "takeoff": "飛び立ち", "hop": "幹へ羽ばたき", "onback": "仰向け", "final": "セミファイナル", "dead": "動かない"}.get(stats.get("mode", ""), "")
 	var gait_name: String = {"walk": "・歩く", "climb": "・登る", "turn": "・向きを変える"}.get(gait, "")
 	_pilot_info.text = "操作中：%s%s\n%s\n%s" % [mode_name, gait_name, PILOT_HELP_V036, stats.get("message", "")]

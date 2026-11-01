@@ -1,3 +1,7 @@
+> **第38〜40段階：夏の花・飛行中のカメラ・セミファイナル／川辺の観察 v040（2026-11-01〜02、Claude）**
+> 持ち主の依頼（花を足す→35〜40段階まで進める）。第38：花を作る道具 `build_flowers.py`（ひまわり・ヒメジョオン・ツユクサ×つぼみ・満開・しおれ）と `flower_field.gd`、詳細→「花」。第39：飛んでいる間だけ後ろから追うカメラ。第40：疲れて力尽きる→仰向け→Jでセミファイナル→最後の力で飛ぶ、仰向けのまま25秒で動かなくなる（仮・OFF可）。素材の作り方は [ASSET_PIPELINE.md](docs/development/ASSET_PIPELINE.md)。
+> 起動：`godot/observation/川辺の観察v040を開く.command`（v036〜v039 も残す。.app は未書き出し）。記録：[38](docs/development/OBSERVATION_STAGE38.md)・[39](docs/development/OBSERVATION_STAGE39.md)・[40](docs/development/OBSERVATION_STAGE40.md)。点検：花25・追うカメラ14・セミファイナル28＋前の段階すべて通過、MacBook screen1 で各1回描画、花あり・なしとも約60fps。v037 の飛行の下限を地面からの高さに修正。進捗画面：123・126・127 完了、124 一部。ブランチ `claude/stages-38-40`。
+
 > **第37段階：飛び方の型／川辺の観察 v037（2026-11-01、Claude）**
 > 持ち主の依頼（B：今作れるところまで。全体ができたら発展させる）。v9 = 同じ形に動き4本追加（FlyFast・FlyTired・TakeOff・Land）で計15本。飛び方を「型」（`flight_profiles/*.tres`、FlightProfile）にして、ふつう・驚いて・疲れて・仮の小型 の4つ。加速・曲がる速さ・傾き・揺れ・ふらつき・沈み・体力（尽きると疲れた型→地面近くで自分で降りる）。飛び立ち→飛行→着地の動きをつなぐ。
 > 起動：`godot/observation/川辺の観察v037を開く.command`。詳細→観察→蝉を操作する→「飛び方の型」。[使い方・画像・点検](docs/development/OBSERVATION_STAGE37.md)。点検：新規46・第36段階32/14・v035操作40項目、MacBook screen1 で1回描画。Godot 4.6.2 で動きを足すと seek で落ちる不具合を回避（`_add_actions` で再生し直す）。未着手：飛行中のカメラ、驚きの自動きっかけ、種類ごとのモデル。ブランチ `claude/walk-climb`。

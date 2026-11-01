@@ -237,8 +237,8 @@
     "extra": [
       {
         "key": "pilot",
-        "title": "歩く・登る（v036）と飛び方の型（v037）を触って、感触を確かめる",
-        "how": "godot/observation/川辺の観察v037を開く.command→詳細→観察の下の方「蝉を操作する」をON。WASDで歩く（幹に向かうと登る）、Jで飛び立つ・着地、「飛び方の型」で ふつう／驚き／疲れ を比べる。速さ（歩き2.5cm/秒など）が合うか",
+        "title": "v040 を触って、歩く・飛ぶ・花・セミファイナルの感触を確かめる",
+        "how": "godot/observation/川辺の観察v040を開く.command→詳細→観察「蝉を操作する」ON。WASDで歩く（幹で登る）、Jで飛ぶ（後ろから追うカメラ）、「疲れて飛ぶ」で力尽きると仰向け→Jでセミファイナル。詳細→「花」で時期を比べる。「動かなくなる（仮）」を入れるかも決める",
         "image": "docs/development/checks/stages31_35/native_final/pilot_ui.png",
         "record": "OBSERVATION_STAGE35.md"
       }

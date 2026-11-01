@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="FlightProfile" load_steps=2 format=3]
+[ext_resource type="Script" path="res://observation/flight_profile.gd" id="1_fp"]
+[resource]
+script = ExtResource("1_fp")
+id = "abura_final"
+display_name = "最後の力（セミファイナル）"
+species = "aburazemi"
+state = "startled"
+action = "FlyFast"
+wingbeat_scale = 1.35
+bank_gain = 0.5
+max_bank_deg = 50.0
+bob_height = 0.008
+bob_rate = 3.4
+speed = 0.70
+accel = 2.8
+turn_rate = 3.8
+climb_speed = 0.35
+sink_rate = 0.02
+wander = 0.75
+wander_rate = 2.6
+stamina_seconds = 8.0
+tired_profile_id = "abura_tired"

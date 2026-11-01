@@ -1,0 +1,1 @@
+FLOWER_CHECKS {"count":25,"failed":[],"notes":{"errors":[],"in_water_floating":[0,0],"stats":{"counts":{"himejoon":160,"sunflower":9,"tsuyukusa":240},"enabled":true,"rejected":{"clear_zone":1,"not_ground":60,"slope":0,"spacing":53,"water":1022},"state":"bloom","triangles":75512,"wind_time":0.0},"wind_time_grass_flower":[0.324809,0.324809]}}

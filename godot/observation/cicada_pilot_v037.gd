@@ -198,27 +198,45 @@ func _fly(delta: float, direction: Vector3, vertical: float) -> void:
 	var bob := bob_h * (sin(TAU * br * _flight_clock) - sin(TAU * br * (_flight_clock - delta)))
 	var start := _body.global_position
 	var candidate := _clamp_arena(start + _heading * _vel_h * delta + Vector3.UP * (_vel_v * delta + bob))
-	candidate.y = clampf(candidate.y, 0.045, MAX_HEIGHT)
+	# 下限は「地面からの高さ」で決める（v035 の固定の 0.045m だと、地面が低い所で浮いたまま止まる）
+	candidate.y = minf(candidate.y, MAX_HEIGHT)
 	var floor_hit: Dictionary = _floor_below(candidate, 4.0)
 	var floor_y := -INF
 	if not floor_hit.is_empty():
 		floor_y = float(floor_hit["position"].y)
 		candidate.y = maxf(candidate.y, floor_y + _foot_offset + 0.025)
 	if not _surface_allowed(candidate):
+		# 区画の端では横へは進まないが、上下（沈む・上昇）は続ける。疲れて端に止まったまま降りない、を防ぐ
 		_message = "この先は今回の操作区画の外です。"
 		_vel_h = 0.0
-		return
+		candidate = Vector3(start.x, candidate.y, start.z)
+		if not _surface_allowed(candidate): return
 	var next := _sweep(start, candidate - start)
 	if next.distance_to(candidate) > 0.001: _vel_h *= 0.3          # ぶつかったら勢いを落とす
 	_body.global_position = next
 	_orient_banked()
 	_play_flight()
 	# 疲れて沈み、地面の近くまで来たら降りる
-	if str(p.get("state")) == "tired" and not floor_hit.is_empty() and next.y - floor_y < _foot_offset + TIRED_LAND_CLEARANCE:
-		_landing_normal = floor_hit["normal"]
-		_landing_target = floor_hit["position"] + _landing_normal * _foot_offset
-		_mode = "landing"
-		_message = "力尽きて、地面へ降ります。"
+	if str(p.get("state")) == "tired":
+		if not floor_hit.is_empty() and next.y - floor_y < _foot_offset + TIRED_LAND_CLEARANCE:
+			_landing_normal = floor_hit["normal"]
+			_landing_target = floor_hit["position"] + _landing_normal * _foot_offset
+			_mode = "landing"
+			_message = "力尽きて、地面へ降ります。"
+		elif floor_hit.is_empty() and next.y <= 0.046:
+			# 真下が「地面」と認識されない所（区画の端など）で、これ以上沈めないとき：真下の平らな面へ直接降りる
+			var any: Dictionary = _perch_setup._ray(next + Vector3.UP * 0.05, next + Vector3.DOWN * 0.3)
+			if not any.is_empty() and Vector3(any["normal"]).y > 0.7:
+				_exhausted_touchdown(any["position"] + Vector3(any["normal"]) * _foot_offset, any["normal"])
+
+
+func _exhausted_touchdown(target: Vector3, normal: Vector3) -> void:
+	_body.global_position = target
+	_surface_normal = normal
+	_mode = "ground"
+	_orient(_heading, normal)
+	_message = "力尽きて、降りました。"
+	_begin_settle()
 
 
 func _orient_banked() -> void:
