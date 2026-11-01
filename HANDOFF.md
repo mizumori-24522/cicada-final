@@ -1,3 +1,6 @@
+> **持ち主の方針：蝉の最期（2026-11-02）**
+> 『蝉Final』はもともと「蝉の最期」のつもり。動かなくなる（Dead）は入れる方向。仰向け・セミファイナル・Dead などの状態はそれぞれあってよい。秒数（今は25秒）と最期の見せ方は未定（[第40段階](docs/development/OBSERVATION_STAGE40.md)）。
+
 > **第38〜40段階：夏の花・飛行中のカメラ・セミファイナル／川辺の観察 v040（2026-11-01〜02、Claude）**
 > 持ち主の依頼（花を足す→35〜40段階まで進める）。第38：花を作る道具 `build_flowers.py`（ひまわり・ヒメジョオン・ツユクサ×つぼみ・満開・しおれ）と `flower_field.gd`、詳細→「花」。第39：飛んでいる間だけ後ろから追うカメラ。第40：疲れて力尽きる→仰向け→Jでセミファイナル→最後の力で飛ぶ、仰向けのまま25秒で動かなくなる（仮・OFF可）。素材の作り方は [ASSET_PIPELINE.md](docs/development/ASSET_PIPELINE.md)。
 > 起動：`godot/observation/川辺の観察v040を開く.command`（v036〜v039 も残す。.app は未書き出し）。記録：[38](docs/development/OBSERVATION_STAGE38.md)・[39](docs/development/OBSERVATION_STAGE39.md)・[40](docs/development/OBSERVATION_STAGE40.md)。点検：花25・追うカメラ14・セミファイナル28＋前の段階すべて通過、MacBook screen1 で各1回描画、花あり・なしとも約60fps。v037 の飛行の下限を地面からの高さに修正。進捗画面：123・126・127 完了、124 一部。ブランチ `claude/stages-38-40`。
