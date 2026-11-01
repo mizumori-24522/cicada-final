@@ -1,5 +1,7 @@
 # 作業担当と引き継ぎ
 
+2026-11-01：Claude Code が `claude/progress-hub-next` で進捗画面を更新（残り・画像・記録リンク・決めたことの保存）。触ったのは `docs/progress_hub/` と記録だけ。Godot・Blender・音・PROGRESS.json の状態は変更なし。残り：未着手案の前提、「未確認」の範囲を実物で埋める（Codex向き）、082の記録の特定。
+
 2026-10-31：持ち主は進捗HTMLの最初の雛型をClaudeの手動クラウドセッションへ依頼予定。Codexは `docs/development/requests/PROGRESS_HUB_CLOUD.md` と `docs/progress_hub_reference/` を準備。120案と作業段階1〜35を区別し、最新PROGRESSとSTAGE35を基準にする。名前は未決定（仮題：蝉Final 制作の地図）。この時点で雛型は未実装、クラウドへの依頼の送信も未実施。Claude担当は新しい `docs/progress_hub/` の画面と更新方法で、Godot・Blenderの実装とは分ける。
 
 2026-10-31：第31〜35段階を `codex/observation-stages31-35` で実装・検証。`c552818` をmainへ統合し、普段の作業先の取り込み・構造を確認。中断前はCodex内で素材・操作・統合レビューを分担し、再開後は仕上げを直列で実施。Claudeへの追加依頼なし。[結果・使い方](OBSERVATION_STAGE35.md)。旧版と原本を保持し、確認用appは終了。最新版は `/Users/mizumori/SemiFinal/builds/macOS/v035-r1/SemiFinal_Observation_v035_r1.app`。音は保留。

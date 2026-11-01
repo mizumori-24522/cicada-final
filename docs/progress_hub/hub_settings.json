@@ -3,11 +3,26 @@
   "title": "蝉Final 制作の地図",
   "title_is_provisional": true,
   "title_candidates": [
-    {"name": "蝉Final 制作の地図", "note": "現在地と、次に選ぶ道が分かる（Codexのおすすめ）"},
-    {"name": "蝉Final 制作の入口", "note": "既存の試作名を引き継ぎ、資料もまとめて見る"},
-    {"name": "蝉Final 開発ボード", "note": "優先・作業中・できた、が分かりやすい"},
-    {"name": "蝉Final 制作ノート", "note": "記録と振り返りを大事にする、やわらかい名前"},
-    {"name": "蝉Final 進み具合", "note": "初めて見ても役目が伝わる、率直な名前"}
+    {
+      "name": "蝉Final 制作の地図",
+      "note": "現在地と、次に選ぶ道が分かる（Codexのおすすめ）"
+    },
+    {
+      "name": "蝉Final 制作の入口",
+      "note": "既存の試作名を引き継ぎ、資料もまとめて見る"
+    },
+    {
+      "name": "蝉Final 開発ボード",
+      "note": "優先・作業中・できた、が分かりやすい"
+    },
+    {
+      "name": "蝉Final 制作ノート",
+      "note": "記録と振り返りを大事にする、やわらかい名前"
+    },
+    {
+      "name": "蝉Final 進み具合",
+      "note": "初めて見ても役目が伝わる、率直な名前"
+    }
   ],
   "in_progress": {
     "_about": "作業中の案だけを書く。始めたら追加し、終わったらPROGRESS.jsonへ完了・一部を書いてここから消す。",
@@ -31,28 +46,363 @@
   "prerequisites": {
     "_about": "番号ごとの前提。分かっているものだけ。書いていない案は画面で『記録なし（要確認）』と出る。",
     "items": {
-      "051": ["音の再開を持ち主が依頼すること（docs/audio/README.md）"],
-      "052": ["音の再開を持ち主が依頼すること（docs/audio/README.md）"],
-      "053": ["音の再開を持ち主が依頼すること（docs/audio/README.md）"],
-      "062": ["環境音の部分は音の再開待ち"],
-      "065": ["音の反応は音の再開待ち"],
-      "078": ["音量の保存は音の再開待ち"],
-      "026": ["033の注視点を配置位置へ合わせる処理を先に（120案の計画メモ）"],
-      "031": ["見上げの確認は木を入れてから（024）"],
-      "101": ["遊びの採否は持ち主が試してから決める"],
-      "108": ["遊びの採否は持ち主が試してから決める"],
-      "120": ["作品の結末・本編の採用は未決定。持ち主の確認が必要"]
+      "051": [
+        "音の再開を持ち主が依頼すること（docs/audio/README.md）"
+      ],
+      "052": [
+        "音の再開を持ち主が依頼すること（docs/audio/README.md）"
+      ],
+      "053": [
+        "音の再開を持ち主が依頼すること（docs/audio/README.md）"
+      ],
+      "062": [
+        "環境音の部分は音の再開待ち"
+      ],
+      "065": [
+        "音の反応は音の再開待ち"
+      ],
+      "078": [
+        "音量の保存は音の再開待ち"
+      ],
+      "026": [
+        "033の注視点を配置位置へ合わせる処理を先に（120案の計画メモ）"
+      ],
+      "031": [
+        "見上げの確認は木を入れてから（024）"
+      ],
+      "101": [
+        "遊びの採否は持ち主が試してから決める"
+      ],
+      "108": [
+        "遊びの採否は持ち主が試してから決める"
+      ],
+      "120": [
+        "作品の結末・本編の採用は未決定。持ち主の確認が必要"
+      ],
+      "041": [
+        "音の部分は音の再開待ち"
+      ],
+      "092": [
+        "音の重複確認は音の再開待ち"
+      ]
     }
   },
   "links": {
-    "_about": "番号ごとに手で足したい記録・画像（リポジトリのルートからの相対パス）。自動で見つけた記録に追加される。",
+    "_about": "番号ごとに手で足したい記録・画像（リポジトリのルートからの相対パス）。自動で見つけた記録に追加される。 2026-11-01 見直し：各段階のコミットでPROGRESS.jsonに新しく完了・一部として入った番号を、そのコミットの段階記録へ結んだ（第1〜30段階）。",
     "items": {
-      "120": ["docs/development/OBSERVATION_STAGE30.md", "docs/development/checks/stages27_30/native/title.png"],
-      "111": ["docs/development/OBSERVATION_STAGE27.md"],
-      "112": ["docs/development/OBSERVATION_STAGE28.md"],
-      "115": ["docs/development/OBSERVATION_STAGE29.md"],
-      "101": ["docs/development/OBSERVATION_STAGE21.md"],
-      "108": ["docs/development/OBSERVATION_STAGE25.md"]
+      "018": [
+        "docs/development/OBSERVATION_STAGE2.md"
+      ],
+      "026": [
+        "docs/development/OBSERVATION_STAGE2.md",
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "027": [
+        "docs/development/OBSERVATION_STAGE2.md",
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "029": [
+        "docs/development/OBSERVATION_STAGE4.md"
+      ],
+      "035": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "037": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "038": [
+        "docs/development/OBSERVATION_STAGE5.md"
+      ],
+      "040": [
+        "docs/development/OBSERVATION_STAGE4.md"
+      ],
+      "041": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "042": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "043": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "044": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "045": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "046": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "047": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "048": [
+        "docs/development/OBSERVATION_STAGE19.md"
+      ],
+      "049": [
+        "docs/development/OBSERVATION_STAGE3.md",
+        "docs/development/OBSERVATION_STAGE19.md"
+      ],
+      "050": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "067": [
+        "docs/development/OBSERVATION_STAGE7.md",
+        "docs/development/OBSERVATION_STAGE9.md"
+      ],
+      "068": [
+        "docs/development/OBSERVATION_STAGE23.md"
+      ],
+      "071": [
+        "docs/development/OBSERVATION_STAGE4.md"
+      ],
+      "072": [
+        "docs/development/OBSERVATION_STAGE17.md"
+      ],
+      "073": [
+        "docs/development/OBSERVATION_STAGE4.md"
+      ],
+      "074": [
+        "docs/development/OBSERVATION_STAGE20.md"
+      ],
+      "076": [
+        "docs/development/OBSERVATION_STAGE4.md"
+      ],
+      "077": [
+        "docs/development/OBSERVATION_STAGE4.md",
+        "docs/development/OBSERVATION_STAGE22.md"
+      ],
+      "079": [
+        "docs/development/OBSERVATION_STAGE20.md"
+      ],
+      "080": [
+        "docs/development/OBSERVATION_STAGE4.md"
+      ],
+      "084": [
+        "docs/development/OBSERVATION_STAGE24.md"
+      ],
+      "088": [
+        "docs/development/OBSERVATION_STAGE18.md",
+        "docs/development/OBSERVATION_STAGE22.md"
+      ],
+      "090": [
+        "docs/development/OBSERVATION_STAGE5.md"
+      ],
+      "091": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "092": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "093": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "094": [
+        "docs/development/OBSERVATION_STAGE4.md"
+      ],
+      "096": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "097": [
+        "docs/development/OBSERVATION_STAGE5.md"
+      ],
+      "098": [
+        "docs/development/OBSERVATION_STAGE22.md",
+        "docs/development/OBSERVATION_STAGE26.md"
+      ],
+      "101": [
+        "docs/development/OBSERVATION_STAGE21.md"
+      ],
+      "108": [
+        "docs/development/OBSERVATION_STAGE25.md"
+      ],
+      "111": [
+        "docs/development/OBSERVATION_STAGE27.md"
+      ],
+      "112": [
+        "docs/development/OBSERVATION_STAGE28.md"
+      ],
+      "115": [
+        "docs/development/OBSERVATION_STAGE29.md"
+      ],
+      "120": [
+        "docs/development/OBSERVATION_STAGE30.md",
+        "docs/development/checks/stages27_30/native/title.png"
+      ]
+    }
+  },
+  "owner_turn": {
+    "_about": "「あなたの番」の補足。PROGRESS.json の experiments で採用が未決定の案は自動で並ぶので、ここでは試し方と画像だけを足す。key の項目は案番号の無い確認ごと。",
+    "extra": [
+      {
+        "key": "pilot",
+        "title": "仮操作（v035）を触って、感触を確かめる",
+        "how": "v035のアプリ→詳細→観察の下の方「蝉を操作する（小さな試作）」をON。WASD／矢印で移動、Jで離陸・着地、E／Qで上下",
+        "image": "docs/development/checks/stages31_35/native_final/pilot_ui.png",
+        "record": "OBSERVATION_STAGE35.md"
+      }
+    ],
+    "how": {
+      "101": "詳細→観察→「3分の見守りを始める」。Spaceで停止・再開",
+      "108": "記録タブで写真を一枚選び、観察→「今日はここまで」",
+      "120": "タイトル→観察をはじめる→観察→「今日はここまで」で終了画面へ"
+    }
+  },
+  "remaining": {
+    "_about": "一部完了の案の「今できている範囲」（PROGRESS.jsonに範囲メモが無いときだけ使う）・「残り」・根拠。記録に無いことは書かず「未確認」とする。状態は変えない。",
+    "items": {
+      "001": {
+        "now": "原本のオブジェクト一覧・寸法・面数・動作、出力先とハッシュを記録",
+        "left": "全素材の材質まで網羅する台帳",
+        "source": "OBSERVATION_STAGE1.md の120案表"
+      },
+      "002": {
+        "now": "元ビューア7状態、新環境2視点＋7状態、Blender2視点を撮影",
+        "left": "元草原3視点の再撮影",
+        "source": "OBSERVATION_STAGE1.md の120案表"
+      },
+      "005": {
+        "now": "Blender→Godotの軸・配置・実寸境界が一致",
+        "left": "全素材の検査と、1mの物理目印での比較",
+        "source": "OBSERVATION_STAGE1.md の120案表"
+      },
+      "007": {
+        "now": "小道の色ベイクと単純材質、大木の樹皮の色ベイク",
+        "left": "樹皮の凹凸・粗さの最終調整。画像へ焼くかGodotで組むかの決定は未確認",
+        "source": "OBSERVATION_STAGE1.md の120案表・OBSERVATION_STAGE2.md"
+      },
+      "008": {
+        "now": "新環境版は60fpsで元の蝉の秒数と対応",
+        "left": "元草原（24fps）の草と蝉の個別調整",
+        "source": "OBSERVATION_STAGE1.md の120案表"
+      },
+      "009": {
+        "now": "抽出・ベイク・出力・原本ハッシュ確認をスクリプト化",
+        "left": "全素材の検査と、新しい版へのGodot参照切替",
+        "source": "OBSERVATION_STAGE1.md の120案表"
+      },
+      "010": {
+        "now": "リポジトリの現在地・起動手順を更新",
+        "left": "原本草原側の古いREADMEの整理",
+        "source": "OBSERVATION_STAGE1.md の120案表"
+      },
+      "013": {
+        "now": "原型／軽量木の画像・数値の比較",
+        "left": "葉の集まりを描く板の比較（第10段階で未実装と記録）。裏側・影・透けの確認は未確認",
+        "source": "OBSERVATION_STAGE2.md・OBSERVATION_STAGE10.md"
+      },
+      "020": {
+        "left": "切り株などの小物の部品化",
+        "source": "OBSERVATION_STAGE16.md"
+      },
+      "027": {
+        "now": "地面・切り株・幹の3足場で、接触点と法線から配置。幹では頭が上・背中が外",
+        "left": "6本の脚を表面へ個別に合わせる仕組み（IK）。幹での浮き・めり込みの確認",
+        "source": "OBSERVATION_STAGE3.md の「残り」"
+      },
+      "035": {
+        "now": "地面の高さ制限と、半径2cmの球で幹・床を止める処理",
+        "left": "登録視点への切替は例外のため、全配置での衝突は未解決。点検モードの腹側確認との両立は未確認",
+        "source": "OBSERVATION_STAGE3.md の「残り」"
+      },
+      "040": {
+        "now": "第4段階でマウス／トラックパッド入力の模擬確認13項目（範囲は未確認（案ごとの範囲の記録なし））",
+        "left": "実機のマウスとトラックパッドでの一致の確認は未確認",
+        "source": "OBSERVATION_STAGE4.md"
+      },
+      "041": {
+        "now": "未確認（案ごとの範囲の記録なし）",
+        "left": "7動作の秒数・繰り返し・次の状態・音を1か所で見る表があるかは未確認。音は保留中",
+        "source": "PROGRESS.json（第3段階で一部に追加）"
+      },
+      "043": {
+        "now": "飛行→到着姿勢→Idle、落下→OnBack のつなぎ",
+        "left": "とまる→鳴く など他の組み合わせで体や脚が飛ばないかは未確認",
+        "source": "OBSERVATION_STAGE3.md の「残り」"
+      },
+      "047": {
+        "now": "落下後にOnBackへ移る",
+        "left": "Finalの後に自動で次の状態へ進む演出（未実装と記録）。連続発火しないかは未確認",
+        "source": "OBSERVATION_STAGE3.md の「残り」"
+      },
+      "049": {
+        "left": "空中・全ポーズ・全脚のIK",
+        "source": "PROGRESS.json の scope_notes"
+      },
+      "050": {
+        "now": "未確認（案ごとの範囲の記録なし）",
+        "left": "未確認",
+        "source": "PROGRESS.json（第3段階で一部に追加）"
+      },
+      "062": {
+        "left": "環境音を同じ風の値につなぐこと（音は保留中）",
+        "source": "PROGRESS.json の scope_notes"
+      },
+      "065": {
+        "left": "音の反応（音は保留中）",
+        "source": "PROGRESS.json の scope_notes"
+      },
+      "070": {
+        "now": "光と背景色の2プリセット",
+        "left": "草の色・影まで含めたプリセット。変更前後の同じ構図の画像は未確認",
+        "source": "OBSERVATION_STAGE6.md"
+      },
+      "073": {
+        "now": "普段は視点・停止・撮影・リセットだけを表示し、詳細欄を分けた",
+        "left": "骨や状態名を見る開発表示を含めた切り替えは未確認",
+        "source": "OBSERVATION_STAGE4.md"
+      },
+      "078": {
+        "left": "音量の保存（音は保留中）",
+        "source": "PROGRESS.json の scope_notes"
+      },
+      "082": {
+        "now": "未確認（案ごとの範囲の記録なし）",
+        "left": "未確認",
+        "source": "PROGRESS.json（第17〜21段階で一部に追加）"
+      },
+      "083": {
+        "now": "草区画の計測",
+        "left": "MultiMeshなどとの同じ条件での比較は未確認",
+        "source": "OBSERVATION_STAGE2.md"
+      },
+      "088": {
+        "left": "設定の効果の実測（速度向上は保証していないと記録）",
+        "source": "PROGRESS.json の scope_notes"
+      },
+      "092": {
+        "now": "新しい配置・動作を指定すると古い移動を取り消す",
+        "left": "音を含めた重複の確認（音は未接続）。素早い切替の繰り返し確認は未確認",
+        "source": "OBSERVATION_STAGE3.md の「残り」・OBSERVATION_STAGE4.md"
+      },
+      "094": {
+        "now": "第4段階で操作パネル・小窓などの確認画像（範囲は未確認（案ごとの範囲の記録なし））",
+        "left": "環境3視点の追加と、失敗した撮影の報告は未確認",
+        "source": "OBSERVATION_STAGE4.md"
+      },
+      "096": {
+        "now": "模擬の移動制御で30／60fpsの到着を確認（208条件）",
+        "left": "風や動作の秒数がfpsで変わらないかの実機確認は未確認",
+        "source": "OBSERVATION_STAGE3.md の「残り」"
+      }
+    }
+  },
+  "unlinks": {
+    "_about": "自動で拾った記録のうち、誤っているもの（本文では「未実装」「未着手」として番号が出ているだけ）。番号→外す記録名。",
+    "items": {
+      "074": [
+        "OBSERVATION_STAGE4.md"
+      ],
+      "079": [
+        "OBSERVATION_STAGE4.md"
+      ],
+      "061": [
+        "OBSERVATION_STAGE5.md"
+      ],
+      "070": [
+        "OBSERVATION_STAGE5.md"
+      ]
     }
   }
 }
