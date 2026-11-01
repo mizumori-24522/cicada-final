@@ -1,0 +1,291 @@
+{
+  "_about": "案ごとの画像（リポジトリのルートからの相対パス）。Claudeが確認画像を見て選んだもの。最初の1枚が図鑑のマスに出る。画像が合わない案は書かない（画面では線画になる）。records は段階記録ごとの代表画像（記録の本文に画像が無いときに使う）。",
+  "items": {
+    "002": [
+      "docs/development/checks/viewer_baseline_v001/1_Idle.png",
+      "docs/development/checks/viewer_baseline_v001/3_Fly.png"
+    ],
+    "004": [
+      "docs/development/checks/stage2_blender/overview_v002.png"
+    ],
+    "005": [
+      "docs/development/checks/godot_observation_v001/closeup.png"
+    ],
+    "006": [
+      "docs/development/checks/godot_observation_v001/overview.png"
+    ],
+    "007": [
+      "docs/development/checks/stage8_godot/trunk_new_noon.png",
+      "docs/development/checks/stage9_godot/closeup_new_noon.png"
+    ],
+    "011": [
+      "docs/development/checks/stage8_godot/tree_parts_comparison.png"
+    ],
+    "012": [
+      "docs/development/checks/stage8_godot/02_new_all.png",
+      "docs/development/checks/stage8_godot/12_legacy_all.png"
+    ],
+    "013": [
+      "docs/development/checks/stage10_godot/detail_near_comparison.png"
+    ],
+    "014": [
+      "docs/development/checks/stage10_godot/overview_comparison.png",
+      "docs/development/checks/stage10_godot/upward_near.png"
+    ],
+    "015": [
+      "docs/development/checks/stage12_godot/trunk_comparison.png",
+      "docs/development/checks/stage13_godot/trunk_noon_tuned.png"
+    ],
+    "016": [
+      "docs/development/checks/stage7_godot/grass_species_comparison.png",
+      "docs/development/checks/stage7_godot/06_clump_foot.png"
+    ],
+    "017": [
+      "docs/development/checks/stage7_godot/03_mixed_foot.png",
+      "docs/development/checks/stage7_godot/08_mixed_overview.png"
+    ],
+    "018": [
+      "docs/development/checks/stage2_godot/01_base.png"
+    ],
+    "019": [
+      "docs/development/checks/stage9_godot/grass_new_noon.png"
+    ],
+    "020": [
+      "docs/development/checks/stage16_godot/three_noon.png",
+      "docs/development/checks/stage16_godot/three_evening.png"
+    ],
+    "021": [
+      "docs/development/checks/godot_observation_v001/closeup.png"
+    ],
+    "023": [
+      "docs/development/checks/godot_observation_v001/state_Idle.png"
+    ],
+    "024": [
+      "docs/development/checks/stage2_godot/03_game_tree.png"
+    ],
+    "025": [
+      "docs/development/checks/stage7_godot/01_legacy_foot.png"
+    ],
+    "026": [
+      "docs/development/checks/stage3_godot/perch_trunk.png",
+      "docs/development/checks/stage3_godot/perch_stump.png",
+      "docs/development/checks/stage3_godot/perch_ground.png"
+    ],
+    "027": [
+      "docs/development/checks/stages17_21/contact_trunk.png",
+      "docs/development/checks/stages17_21/contact_trunk_before.png"
+    ],
+    "029": [
+      "docs/development/checks/stages17_21/organized_ui.png"
+    ],
+    "030": [
+      "docs/development/checks/stage2_godot/04_tree_and_grass.png"
+    ],
+    "031": [
+      "docs/development/checks/stage2_godot/06_upward.png",
+      "docs/development/checks/stage2_godot/05_closeup.png"
+    ],
+    "033": [
+      "docs/development/checks/stage3_godot/flight_midpoint.png"
+    ],
+    "034": [
+      "docs/development/checks/stage2_godot/05_closeup.png"
+    ],
+    "035": [
+      "docs/development/checks/stage10_godot/upward_near.png"
+    ],
+    "038": [
+      "docs/development/checks/stage5_godot/bookmarks_ui.png"
+    ],
+    "039": [
+      "docs/development/checks/stage4_godot/trunk_ui_free.png"
+    ],
+    "041": [
+      "docs/development/checks/viewer_baseline_v001/2_Sing.png"
+    ],
+    "042": [
+      "docs/development/checks/viewer_baseline_v001/6_Final.png"
+    ],
+    "043": [
+      "docs/development/checks/stages17_21/contact_ground.png"
+    ],
+    "044": [
+      "docs/development/checks/viewer_baseline_v001/3_Fly.png"
+    ],
+    "045": [
+      "docs/development/checks/stage3_godot/flight_landed.png"
+    ],
+    "046": [
+      "docs/development/checks/stage3_godot/fall_midpoint.png"
+    ],
+    "047": [
+      "docs/development/checks/stage3_godot/fall_onback.png",
+      "docs/development/checks/stage3_godot/final.png"
+    ],
+    "048": [
+      "docs/development/checks/stages17_21/watch_030.png"
+    ],
+    "049": [
+      "docs/development/checks/stages17_21/contact_stump.png",
+      "docs/development/checks/stages17_21/contact_stump_before.png"
+    ],
+    "050": [
+      "docs/development/checks/stage3_godot/perch_ground.png"
+    ],
+    "061": [
+      "docs/development/checks/stage6_godot/light_comparison.png",
+      "docs/development/checks/stage6_godot/overview_evening.png"
+    ],
+    "062": [
+      "docs/development/checks/stage11_godot/overview_wind_on.png"
+    ],
+    "063": [
+      "docs/development/checks/stage15_godot/grass_peak.png"
+    ],
+    "064": [
+      "docs/development/checks/stage11_godot/wind_preview.gif",
+      "docs/development/checks/stage11_godot/wind_near.png"
+    ],
+    "065": [
+      "docs/development/checks/stage15_godot/gust_preview.gif",
+      "docs/development/checks/stage15_godot/grass_comparison.png"
+    ],
+    "066": [
+      "docs/development/checks/stage13_godot/overview_noon_tuned.png",
+      "docs/development/checks/stage13_godot/trunk_shadow_comparison.png"
+    ],
+    "067": [
+      "docs/development/checks/stage9_godot/new_ground_comparison.png",
+      "docs/development/checks/stage9_godot/grass_new_noon.png"
+    ],
+    "068": [
+      "docs/development/checks/stages22_26/wing_pattern.png",
+      "docs/development/checks/stages22_26/wing_plain.png"
+    ],
+    "069": [
+      "docs/development/checks/stage8_godot/stump_new_noon.png",
+      "docs/development/checks/stage8_godot/stump_legacy_noon.png"
+    ],
+    "070": [
+      "docs/development/checks/stage13_godot/ui.png"
+    ],
+    "071": [
+      "docs/development/checks/stage4_godot/compact_ui.png"
+    ],
+    "072": [
+      "docs/development/checks/stage16_godot/trunk_0.png"
+    ],
+    "073": [
+      "docs/development/checks/stage9_godot/ui.png"
+    ],
+    "074": [
+      "docs/development/checks/stages17_21/journal_ui.png"
+    ],
+    "077": [
+      "docs/development/checks/stages22_26/ui_final/small_window.png"
+    ],
+    "078": [
+      "docs/development/checks/stage16_godot/ui.png"
+    ],
+    "079": [
+      "docs/development/checks/stages27_30/native/records.png"
+    ],
+    "080": [
+      "docs/development/checks/stage4_godot/reset_overview.png"
+    ],
+    "081": [
+      "docs/development/checks/stages17_21/quality_3_standard.png"
+    ],
+    "083": [
+      "docs/development/checks/stages22_26/grass_overview_full.png"
+    ],
+    "084": [
+      "docs/development/checks/stages22_26/grass_grass_lod.png",
+      "docs/development/checks/stages22_26/grass_grass_full.png"
+    ],
+    "088": [
+      "docs/development/checks/stages17_21/quality_1_high.png",
+      "docs/development/checks/stages17_21/quality_1_low.png"
+    ],
+    "090": [
+      "docs/development/checks/stages17_21/watch_end.png"
+    ],
+    "092": [
+      "docs/development/checks/viewer_baseline_v001/5_OnBack.png"
+    ],
+    "094": [
+      "docs/development/checks/stage13_godot/stump_shadow_comparison.png"
+    ],
+    "096": [
+      "docs/development/checks/stage11_godot/wind_time_comparison.png"
+    ],
+    "098": [
+      "docs/development/checks/stages22_26/ui_final/watch_finished.png"
+    ],
+    "101": [
+      "docs/development/checks/stages17_21/watch_150.png",
+      "docs/development/checks/stages17_21/watch_end.png"
+    ],
+    "108": [
+      "docs/development/checks/stages22_26/ui_final/keepsake_ui.png",
+      "docs/development/checks/stages27_30/native/memory.png"
+    ],
+    "111": [
+      "docs/development/checks/stages27_30/native/litter_on.png",
+      "docs/development/checks/stages27_30/native/litter_off.png"
+    ],
+    "112": [
+      "docs/development/checks/stages27_30/native/exuvia.png",
+      "docs/development/checks/stages27_30/native/shell_and_cicada.png"
+    ],
+    "115": [
+      "docs/development/checks/stages27_30/native/shade_000.png",
+      "docs/development/checks/stages27_30/native/shade_180.png"
+    ],
+    "120": [
+      "docs/development/checks/stages27_30/native/title.png",
+      "docs/development/checks/stages27_30/native/ending.png"
+    ],
+    "076": [
+      "docs/development/checks/stage4_godot/compact_ui.png"
+    ]
+  },
+  "records": {
+    "OBSERVATION_STAGE1.md": "docs/development/checks/godot_observation_v001/closeup.png",
+    "OBSERVATION_STAGE2.md": "docs/development/checks/stage2_godot/04_tree_and_grass.png",
+    "OBSERVATION_STAGE3.md": "docs/development/checks/stage3_godot/flight_midpoint.png",
+    "OBSERVATION_STAGE12.md": "docs/development/checks/stage12_godot/trunk_comparison.png",
+    "OBSERVATION_STAGE13.md": "docs/development/checks/stage13_godot/overview_noon_tuned.png",
+    "OBSERVATION_STAGE17.md": "docs/development/checks/stages17_21/organized_ui.png",
+    "OBSERVATION_STAGE18.md": "docs/development/checks/stages17_21/quality_3_standard.png",
+    "OBSERVATION_STAGE19.md": "docs/development/checks/stages17_21/contact_trunk.png",
+    "OBSERVATION_STAGE20.md": "docs/development/checks/stages17_21/journal_ui.png",
+    "OBSERVATION_STAGE21.md": "docs/development/checks/stages17_21/watch_150.png",
+    "OBSERVATION_STAGE22.md": "docs/development/checks/stages22_26/ui_final/small_window.png",
+    "OBSERVATION_STAGE23.md": "docs/development/checks/stages22_26/wing_pattern.png",
+    "OBSERVATION_STAGE24.md": "docs/development/checks/stages22_26/grass_grass_lod.png",
+    "OBSERVATION_STAGE25.md": "docs/development/checks/stages22_26/ui_final/keepsake_ui.png",
+    "OBSERVATION_STAGE26.md": "docs/development/checks/stages22_26/ui_final/watch_finished.png",
+    "OBSERVATION_STAGE29.md": "docs/development/checks/stages27_30/native/shade_000.png",
+    "CAMERA_PAN.md": "docs/development/checks/camera_pan/native/title.png"
+  },
+  "hero": [
+    "docs/development/checks/stages31_35/native_final/cicada_by_river.png",
+    "docs/development/checks/stages31_35/native_final/river_bank_v002.png",
+    "docs/development/checks/stages31_35/native_final/player_flight.png",
+    "docs/development/checks/stages31_35/native_final/river_along_v002.png",
+    "docs/development/checks/stages31_35/native_final/river_evening.png"
+  ],
+  "no_image": {
+    "_about": "画像の無い完了案と、その理由（2026-11-01 Claude が checks/ を見て判断）。合う画像が出たら items へ移す。",
+    "items": {
+      "003": "保存先の分け方は仕組みで、画面に写らない",
+      "022": "エディタ上の配置確認の画像が checks/ に無い",
+      "028": "設定の数値の置き場所で、画面に写らない",
+      "037": "「蝉 C」ボタンは写るが、遠くから戻る前後を写した画像が無い",
+      "091": "構造の点検はログ（validate.log）で、画像が無い",
+      "093": "入力の確認はログで、画像が無い",
+      "097": "設定の異常からの復帰はログで、画像が無い"
+    }
+  }
+}
