@@ -423,6 +423,78 @@ def act_dead(t):
     return p
 
 
+# ---------------------------------------------------------------- 歩く・登る・向きを変える（v8 で追加）
+# 昆虫の基本の歩き方（三脚歩行）: 左前・右中・左後 と 右前・左中・右後 の3本ずつが交互に動く。
+# その場で足踏みするだけで、体の移動はゲーム側で付ける。歩く速さに合わせて再生速度を変える
+# （1周で進む距離は書き出し時に STRIDE として表示し、骨組みの "stride_m" にも保存する）。
+TRIPOD_A = ("Leg_L1", "Leg_R2", "Leg_L3")
+# 振る角度は、接地中の爪先が前後に同じ距離（約3mm）動くようにそろえた値（v8 で測って決めた）。
+# 後脚は体の後ろへ向いているので、同じ距離を動かすには大きく振る必要がある。
+SWING_DEG = {"1": 10.0, "2": 15.0, "3": 19.0}
+LIFT_GAIN = {"1": 1.0, "2": 1.1, "3": 2.0}       # 後脚は持ち上げが小さく見えるので強める
+
+
+def smooth(x):
+    return 0.5 - 0.5 * math.cos(math.pi * x)
+
+
+def step_cycle(u):
+    """u: 0〜1。前半は接地して後ろへ押す（+1→-1）、後半は持ち上げて前へ戻す。
+    戻り値: (振り -1〜1, 持ち上げ 0〜1)"""
+    u %= 1.0
+    if u < 0.5:
+        return 1.0 - 4.0 * u, 0.0
+    v = (u - 0.5) / 0.5
+    return -1.0 + 2.0 * smooth(v), math.sin(math.pi * v)
+
+
+def gait_legs(t, swing_scale=1.0, lift_deg=7.0, raise_curl=(8.0, 12.0, 7.0), base_lift=0.0,
+              base_curl=(0.0, 0.0, 0.0), turn=0.0):
+    """turn: 0=まっすぐ、+1=その場で左回り（右の脚が後ろへ押し、左の脚が前へ押す）"""
+    p = {}
+    for name in LEGS:
+        phase = 0.0 if name in TRIPOD_A else 0.5
+        sw, h = step_cycle(t + phase)
+        side = -1.0 if name[4] == "L" else 1.0          # 左=-1, 右=+1
+        direction = 1.0 if turn == 0.0 else turn * side
+        amp = SWING_DEG[name[-1]] * swing_scale
+        g = LIFT_GAIN[name[-1]]
+        curl = tuple(b + r * h * g for b, r in zip(base_curl, raise_curl))
+        p.update(leg_pose(name, lift=base_lift + lift_deg * h * g, swing=amp * sw * direction, curl=curl))
+    return p
+
+
+def act_walk(t):
+    """歩く: 三脚歩行の1周（左右の組が1歩ずつ）。体は小さく上下し、交互の踏み出しに合わせて少し揺れる"""
+    p = {"Body": dict(rot=rot(Z, 1.6 * wave(t, 1)) @ rot(X, 1.0),
+                      loc=Vector((0, 0, 0.00025 * abs(wave(t, 2))))),
+         "Abdomen_1": rot(Z, -1.2 * wave(t, 1, 0.08)), "Abdomen_2": rot(Z, -0.8 * wave(t, 1, 0.16)),
+         "Head": rot(Z, -0.8 * wave(t, 1))}
+    p.update(gait_legs(t))
+    return p
+
+
+def act_climb(t):
+    """登る: 幹を上へ。脚を外へ開いて爪で幹をつかみ、体を幹に寄せて、ゆっくり大きく踏み出す。
+    ゲームでは体を幹の面に沿わせて（頭を上へ）再生する"""
+    p = {"Body": dict(rot=rot(Z, 1.0 * wave(t, 1)) @ rot(X, -2.0),
+                      loc=Vector((0, 0, -0.0006 + 0.0002 * abs(wave(t, 2))))),
+         "Abdomen_1": rot(X, -1.5 + 0.8 * wave(t, 2)), "Abdomen_2": rot(X, -1.0),
+         "Head": rot(X, -2.0)}
+    p.update(gait_legs(t, swing_scale=1.15, lift_deg=10.0, raise_curl=(12.0, 16.0, 10.0),
+                       base_lift=8.0, base_curl=(-4.0, -6.0, 6.0)))
+    return p
+
+
+def act_turn(sign):
+    def f(t):
+        p = {"Body": dict(rot=rot(Z, sign * 1.2 * wave(t, 2)), loc=Vector((0, 0, 0.0002 * abs(wave(t, 2))))),
+             "Head": rot(Z, sign * 2.5)}
+        p.update(gait_legs(t, swing_scale=0.75, lift_deg=6.0, turn=sign))
+        return p
+    return f
+
+
 ACTIONS = [   # 名前, 関数, 秒数
     ("Idle", act_idle, 4.0),
     ("Sing", act_sing, 3.0),
@@ -431,6 +503,10 @@ ACTIONS = [   # 名前, 関数, 秒数
     ("OnBack", act_on_back, 4.0),
     ("Final", act_final, 2.0),
     ("Dead", act_dead, 1.0),
+    ("Walk", act_walk, 0.8),        # v8
+    ("Climb", act_climb, 1.4),      # v8
+    ("TurnL", act_turn(1.0), 0.8),  # v8
+    ("TurnR", act_turn(-1.0), 0.8), # v8
 ]
 
 # ---------------------------------------------------------------- キーを打つ
@@ -486,6 +562,36 @@ for pb in arm.pose.bones:
     pb.scale = (1, 1, 1)
 scene.frame_start, scene.frame_end = 0, 240
 scene.frame_set(0)
+
+# 歩幅: 歩くの1周で、接地している脚の爪先が体に対して後ろへ動く距離（= 1周で進む距離）
+def tip_world(leg):
+    pb = arm.pose.bones[leg_info[leg]["bones"][-1]]
+    return (arm.matrix_world @ pb.tail).copy()
+
+
+strides = {}
+for act_name in ("Walk", "Climb"):
+    ad.action = bpy.data.actions[act_name]
+    if ad.action_slot is None and ad.action.slots:
+        ad.action_slot = ad.action.slots[0]
+    n = round(dict((a[0], a[2]) for a in ACTIONS)[act_name] * FPS)
+    vals = []
+    for leg in TRIPOD_A:                 # この組は 0〜半周が接地
+        scene.frame_set(0)
+        a = tip_world(leg)
+        scene.frame_set(n // 2)
+        b = tip_world(leg)
+        vals.append(a.y - b.y)
+    strides[act_name] = sum(vals) / len(vals) * 2.0   # 半周で1歩、1周で左右の組が1歩ずつ
+    ad.action = None
+for pb in arm.pose.bones:
+    pb.rotation_quaternion = (1, 0, 0, 0)
+    pb.location = (0, 0, 0)
+    pb.scale = (1, 1, 1)
+scene.frame_set(0)
+arm["stride_walk_m"] = strides["Walk"]
+arm["stride_climb_m"] = strides["Climb"]
+print(f"STRIDE walk={strides['Walk']:.5f} climb={strides['Climb']:.5f} (Blender units per cycle)")
 
 arm["ground_z"] = ground_z
 arm["note"] = "Root bone sits on the ground. Actions are stored as muted NLA tracks."

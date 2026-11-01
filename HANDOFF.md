@@ -1,3 +1,7 @@
+> **第36段階：歩く・登る／川辺の観察 v036（2026-11-01、Claude）**
+> 持ち主の依頼（A：幹を歩く・登る → 次に B：飛行）。v8 = v7 の形に動き4本（Walk・Climb・TurnL・TurnR、三脚歩行）を追加。v036 は v035 を土台に操作部品だけ差し替え：地上は向きを変えてから歩く、幹はW上・S下・A/D回り込み、幹へ歩いて取り付く、根元の張り出しは短い羽ばたきでつなぐ。速さは暫定（歩き2.5cm/秒・登り1.8cm/秒）。
+> 起動：`godot/observation/川辺の観察v036を開く.command`（.app は未書き出し）。既存の `aburazemi.glb` は差し替えず、`aburazemi_v8.glb` から動きを借りる。[使い方・画像・点検](docs/development/OBSERVATION_STAGE36.md)。点検：新規32・場面14・v035操作40項目、MacBook screen1 で1回描画。PROGRESS.json は進捗画面の作業とぶつからないよう未記入（統合時に追加）。[飛び方の計画（B）](docs/development/FLIGHT_PATTERNS_PLAN.md)は未着手。ブランチ `claude/walk-climb`（作業フォルダ `~/cicada-walk`）。
+
 > **進捗画面を本体へ統合（2026-10-31）**
 > 持ち主の依頼でClaudeのPR #1をmainへ統合。開く場所は `docs/progress_hub/index.html`。Gitの図解は `docs/guides/git/`。ホームの確認用エイリアスは本体へ付け替える。データ整合性は確認済み、Macブラウザの表示操作は未確認。
 
@@ -194,7 +198,8 @@ blender/
 ├─ Aburazemi_LowPoly_v4.blend   v4（頭・前胸・中胸を写真の輪郭から作り直し。レビュー済み → 3章）
 ├─ Aburazemi_LowPoly_v5.blend   v5（Claude。形は v4 のまま、骨組みと7つのアクションを追加。Cube 削除）
 ├─ Aburazemi_LowPoly_v6.blend   v6（Claude。**v2 の体と翅 + v4 の脚**。骨組みなし）
-├─ Aburazemi_LowPoly_v7.blend   v7（Claude。v6 に骨組みと7つのアクションを入れたもの）← **いまの最新**
+├─ Aburazemi_LowPoly_v7.blend   v7（Claude。v6 に骨組みと7つのアクションを入れたもの）
+├─ Aburazemi_LowPoly_v8.blend   v8（Claude。v7 と同じ形に、歩く・登る・向きを変える4本を足した11本）← **いまの最新**
 ├─ scripts/
 │   ├─ combine_v2_body_v4_legs.py  v2 と v4 から v6 を作る
 │   ├─ rig_and_animate.py       骨組み・ウェイト・アクションを作り、.blend と .glb を出力する
