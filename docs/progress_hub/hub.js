@@ -55,6 +55,14 @@
   /* ---------- 画面の状態 ---------- */
   let picks = store.get("picks", []).filter(id => byId[id]);
   let decisions = store.get("decisions", {});
+  // decisions/ に置いた共有ファイルが新しければ、それを読み込んでブラウザ内の状態を置き換える
+  const SH = D.shared_decisions;
+  if (SH && store.get("sharedApplied", "") !== SH.file + "@" + SH.saved_at) {
+    picks = SH.picks.filter(id => byId[id]);
+    decisions = { ...SH.decisions };
+    store.set("picks", picks); store.set("decisions", decisions);
+    store.set("sharedApplied", SH.file + "@" + SH.saved_at);
+  }
   let current = store.get("current", "065");
   if (!byId[current]) current = "065";
   const fromHash = location.hash.match(/item-(\d{3})/);
@@ -279,6 +287,8 @@
     $("#decisions").innerHTML = dl.length ? `<b>決めたこと：</b>${dl.map(d => esc(d.text)).join("／")}` : "";
     $("#copyBtn").disabled = !(picks.length || dl.length);
     $("#viewReqBtn").disabled = !(picks.length || dl.length);
+    $("#saveDecBtn").disabled = !(picks.length || Object.keys(decisions).length);
+    $("#sharedInfo").textContent = SH ? `共有ファイル：${SH.file.split("/").pop()}（${new Date(SH.saved_at).toLocaleString("ja-JP", { month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" })}）を読み込み済み` : "共有ファイルはまだありません";
     renderLens();
   }
   function requestText() {
@@ -304,7 +314,7 @@
       L.push("");
     }
     L.push("終わったら、完了・一部完了を PROGRESS.json に記録し、HANDOFF.md を更新してください。決めたことも記録へ反映してください。");
-    L.push(`（「${TITLE}」の画面で ${new Date().toLocaleDateString("ja-JP")} に作成。選択と決定はブラウザ内の印で、共有ファイルはまだ変わっていません）`);
+    L.push(`（「${TITLE}」の画面で ${new Date().toLocaleDateString("ja-JP")} に作成。${SH ? `共有ファイル ${SH.file} を読み込んだ後の選択` : "選択と決定はブラウザ内の印で、共有ファイルはまだありません"}）`);
     return L.join("\n");
   }
   async function copyRequest() {
@@ -317,6 +327,29 @@
       ta.remove();
     }
     toast("依頼文をコピーしました。CodexやClaudeへの依頼欄に貼り付けてください。");
+  }
+  function saveDecisionsFile() {
+    const now = new Date();
+    const pad = n => String(n).padStart(2, "0");
+    const stamp = `${now.getFullYear()}${pad(now.getMonth() + 1)}${pad(now.getDate())}-${pad(now.getHours())}${pad(now.getMinutes())}`;
+    const body = {
+      format: "cicada-hub-decisions", version: 1,
+      saved_at: now.toISOString(),
+      note: "進捗画面の「決めたことを保存」で書き出したもの。docs/progress_hub/decisions/ に置き、build_hub_data.py で作り直すと画面と依頼文に反映される。",
+      picks: [...picks],
+      decisions: Object.fromEntries(Object.entries(decisions).filter(([, v]) => v)),
+      labels: {
+        picks: picks.map(id => `${id} ${byId[id].title.replace(/\*\*/g, "")}`),
+        decisions: decisionLines().map(d => d.text),
+      },
+    };
+    const blob = new Blob([JSON.stringify(body, null, 2) + "\n"], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `hub_decisions_${stamp}.json`;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    toast("書き出しました。ダウンロードしたファイルを docs/progress_hub/decisions/ に置き、build_hub_data.py で作り直すと共有されます。");
   }
   function togglePick(id) {
     picks = picks.includes(id) ? picks.filter(x => x !== id) : [...picks, id];
@@ -380,7 +413,7 @@
       <p class="note">${storageNote()}</p></div>`);
     $("#copyBtn2").onclick = copyRequest;
   }
-  const storageNote = () => "☆の選択・順番・決定ボタンは、このブラウザの中（localStorage）だけに残ります。再読込しても消えませんが、別のブラウザやMac、GitHub、PROGRESS.json には反映されません。AIへ伝えるときは依頼文をコピーして送ってください。";
+  const storageNote = () => "☆の選択・順番・決定ボタンは、このブラウザの中（localStorage）だけに残ります。再読込しても消えませんが、別のブラウザやMac、GitHub、PROGRESS.json には反映されません。AIへ伝えるときは依頼文をコピーして送るか、「決めたことを保存」で書き出したファイルを docs/progress_hub/decisions/ に置いて作り直してください（一番新しいファイルを読み込み、画面と依頼文に反映します）。";
   function openHelp() {
     openModal(`<header>${icon("info")}<h2>使い方と、番号の見分け方</h2><button type="button" class="iconbtn" data-close>${icon("close")}</button></header>
       <div class="mbody help">
@@ -515,6 +548,7 @@
   $("#helpBtn").onclick = openHelp;
   $("#provBadge").onclick = openNames;
   $("#copyBtn").onclick = copyRequest;
+  $("#saveDecBtn").onclick = saveDecisionsFile;
   $("#viewReqBtn").onclick = openRequestModal;
   $("#readNow").onclick = () => openRecord(D.progress_details);
   $("#storageInfo").title = storageNote();

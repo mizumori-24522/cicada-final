@@ -1,8 +1,8 @@
 // 自動生成ファイル。手で編集しない。
 // 作り直し: python3 docs/progress_hub/build_hub_data.py
 window.HUB_DATA = {
- "fingerprint": "0f5c78f36b0b4625",
- "generated_at": "2026-11-01T22:15+09:00",
+ "fingerprint": "0996ebf7bb5ee92d",
+ "generated_at": "2026-11-01T22:17+09:00",
  "thumbnail_mode": "sips",
  "settings": {
   "title": "蝉Final 制作の地図",
@@ -3852,6 +3852,7 @@ window.HUB_DATA = {
    "status": "done"
   }
  ],
+ "shared_decisions": null,
  "hero": [
   {
    "s": "thumbs/s/stages31_35__native_final__cicada_by_river.jpg",
@@ -3890,9 +3891,14 @@ window.HUB_DATA = {
   }
  ],
  "git": {
-  "commit": "2fc3c8d",
+  "commit": "98f1c50",
   "branch": "claude/progress-hub-next",
   "recent": [
+   {
+    "date": "2026-11-01",
+    "hash": "98f1c50",
+    "subject": "fix: 段階記録と案の対応を見直し（第1〜30段階）"
+   },
    {
     "date": "2026-11-01",
     "hash": "2fc3c8d",
@@ -3927,11 +3933,6 @@ window.HUB_DATA = {
     "date": "2026-10-31",
     "hash": "5e984c4",
     "subject": "docs: Gitの図解をまとめ進捗画面の本体統合を記録"
-   },
-   {
-    "date": "2026-10-31",
-    "hash": "d31aa9b",
-    "subject": "Merge pull request #1 from mizumori-24522/claude/happy-newton-enz45f"
    }
   ]
  }

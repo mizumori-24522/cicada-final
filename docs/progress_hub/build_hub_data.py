@@ -344,11 +344,43 @@ def git_info() -> dict:
     }
 
 
+DECISIONS_DIR = HUB / "decisions"
+DECISION_FORMAT = "cicada-hub-decisions"
+
+
+def decision_files() -> list[Path]:
+    return sorted(DECISIONS_DIR.glob("*.json")) if DECISIONS_DIR.exists() else []
+
+
+def load_decisions(ids: set[str]) -> dict | None:
+    """decisions/ の中で一番新しい（saved_at が最後の）書き出しを読む。無ければ None。"""
+    best = None
+    for p in decision_files():
+        try:
+            d = json.loads(p.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as e:
+            fail(f"{p.relative_to(ROOT)} がJSONとして読めません: {e}")
+        if d.get("format") != DECISION_FORMAT:
+            fail(f"{p.relative_to(ROOT)} は進捗画面の「決めたことを保存」の形式ではありません（format が {DECISION_FORMAT} でない）")
+        if best is None or (d.get("saved_at", ""), p.name) > (best[1].get("saved_at", ""), best[0].name):
+            best = (p, d)
+    if best is None:
+        return None
+    p, d = best
+    picks = [str(x) for x in d.get("picks", [])]
+    unknown = [x for x in picks if x not in ids]
+    if unknown:
+        fail(f"{p.relative_to(ROOT)} に120案に無い番号があります: {unknown}")
+    decisions = {str(k): str(v) for k, v in (d.get("decisions") or {}).items() if v in ("yes", "no", "later")}
+    return {"file": p.relative_to(ROOT).as_posix(), "saved_at": d.get("saved_at", ""),
+            "picks": list(dict.fromkeys(picks)), "decisions": decisions, "note": d.get("note", "")}
+
+
 def fingerprint() -> str:
     """元の記録の指紋。--check で、データの作り直し忘れを見つけるのに使う。"""
     h = hashlib.sha1()
     for p in [DEV / "PROGRESS.json", DEV / "DEVELOPMENT_BACKLOG.md", HUB / "hub_settings.json",
-              HUB / "item_media.json", Path(__file__)] + record_files():
+              HUB / "item_media.json", Path(__file__)] + record_files() + decision_files():
         h.update(p.name.encode())
         h.update(p.read_bytes())
     return h.hexdigest()[:16]
@@ -462,6 +494,7 @@ def main() -> None:
         "items": items,
         "records": [{k: r[k] for k in ("file", "name", "title", "label", "image")} for r in records],
         "owner_turn": turn,
+        "shared_decisions": load_decisions({it["id"] for it in items}),
         "hero": hero,
         "git": git_info(),
     }
