@@ -251,7 +251,7 @@
       <div><button type="button" class="pickbig ${picked ? "on" : ""}" data-pick="${i.id}">${icon("star")}${picked ? "依頼トレイに入っています（外す）" : "依頼トレイに入れる"}</button> <span class="kbd">Space</span></div>
       <div class="dsec"><h4>何を作るか（完成条件）</h4><p>${md(i.done_when)}</p></div>
       <div class="dsec"><h4>今できている範囲</h4><p>${i.scope ? md(i.scope) : `<span class="none">${["done", "partial"].includes(i.status) ? "範囲のメモはありません。記録を確認してください。" : "まだありません。"}</span>`}</p></div>
-      <div class="dsec"><h4>残り</h4><p>${esc(REMAIN[i.status])}</p></div>
+      <div class="dsec"><h4>残り</h4><p>${i.remaining ? `${md(i.remaining)}<small class="rsrc">根拠：${esc(i.remaining_source || "")}</small>` : esc(REMAIN[i.status])}</p></div>
       <div class="dsec"><h4>必要な前提</h4>${i.prerequisites.length ? `<ul>${i.prerequisites.map(p => `<li>${md(p)}</li>`).join("")}</ul>` : `<p class="none">記録なし（要確認）</p>`}</div>
       <div class="dsec"><h4>記録</h4>${recs.length ? `<div class="recs">${recs.map(r => `<button type="button" data-rec="${esc(r.name)}" title="${esc(r.title)}">${icon("book")}${esc(r.label)}${i.records_auto.includes(r.name) ? "<small>自動</small>" : ""}</button>`).join("")}</div>` : `<p class="none">関連する記録は見つかりませんでした。</p>`}</div>
       <p class="dsrc">状態の根拠：${esc(i.status_source)}。「自動」の記録は本文の番号から拾ったもので、取りこぼしや誤りがあり得ます。</p>`;

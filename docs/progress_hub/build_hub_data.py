@@ -390,6 +390,10 @@ def main() -> None:
     experiments = {e["id"]: e for e in progress.get("experiments", [])}
     scope = progress.get("scope_notes", {})
     prereq = settings["prerequisites"]["items"]
+    remaining = settings.get("remaining", {}).get("items", {})
+    stray = set(remaining) - partial
+    if stray:
+        fail(f"hub_settings.json の remaining に、PROGRESS.json で一部完了でない番号があります: {sorted(stray)}")
     extra_links = settings["links"]["items"]
     item_media = media.get("items", {})
     by_name = {r["name"]: r for r in records}
@@ -413,7 +417,10 @@ def main() -> None:
             st, src = "unsorted", "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認"
         it["status"] = st
         it["status_source"] = src
-        it["scope"] = scope.get(i) or (exp or {}).get("scope")
+        rem = remaining.get(i, {})
+        it["scope"] = scope.get(i) or (exp or {}).get("scope") or rem.get("now")
+        it["remaining"] = rem.get("left")
+        it["remaining_source"] = rem.get("source")
         it["adoption"] = (exp or {}).get("adoption")
         it["stage"] = (exp or {}).get("stage")
         it["prerequisites"] = prereq.get(i, [])
