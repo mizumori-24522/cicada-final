@@ -1,8 +1,8 @@
 // 自動生成ファイル。手で編集しない。
 // 作り直し: python3 docs/progress_hub/build_hub_data.py
 window.HUB_DATA = {
- "fingerprint": "533193f1ada81ed4",
- "generated_at": "2026-11-01T22:13+09:00",
+ "fingerprint": "7821d285892f94f1",
+ "generated_at": "2026-11-01T22:14+09:00",
  "thumbnail_mode": "sips",
  "settings": {
   "title": "蝉Final 制作の地図",
@@ -2284,7 +2284,15 @@ window.HUB_DATA = {
    "prerequisites": [],
    "records": [],
    "records_auto": [],
-   "media": []
+   "media": [
+    {
+     "s": "thumbs/s/stage4_godot__compact_ui.jpg",
+     "m": "thumbs/m/stage4_godot__compact_ui.jpg",
+     "orig": "../development/checks/stage4_godot/compact_ui.png",
+     "anim": false,
+     "name": "compact_ui.png"
+    }
+   ]
   },
   {
    "id": "077",
@@ -3812,9 +3820,19 @@ window.HUB_DATA = {
   }
  ],
  "git": {
-  "commit": "6fbbde8",
+  "commit": "38c1207",
   "branch": "claude/progress-hub-next",
   "recent": [
+   {
+    "date": "2026-11-01",
+    "hash": "38c1207",
+    "subject": "feat: 進捗画面に一部完了28案の「残り」と根拠を表示"
+   },
+   {
+    "date": "2026-11-01",
+    "hash": "a1328a0",
+    "subject": "docs: 進捗画面の次の依頼を保存（データ点検 --check は通過）"
+   },
    {
     "date": "2026-10-31",
     "hash": "6fbbde8",
@@ -3844,16 +3862,6 @@ window.HUB_DATA = {
     "date": "2026-10-31",
     "hash": "e603bfd",
     "subject": "docs: 進捗画面PRの確認メモを既存記録の末尾へ配置"
-   },
-   {
-    "date": "2026-10-31",
-    "hash": "40285a7",
-    "subject": "docs: 元の制作入口資料を保存しClaudeの進捗画面PRの確認先を記録"
-   },
-   {
-    "date": "2026-10-31",
-    "hash": "2fa52d5",
-    "subject": "docs: 進捗画面「蝉Final 制作の地図（仮題）」の最初の雛型を追加"
    }
   ]
  }
