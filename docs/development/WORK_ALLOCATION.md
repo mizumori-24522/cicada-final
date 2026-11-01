@@ -1,5 +1,7 @@
 # 作業担当と引き継ぎ
 
+2026-11-01：続けてClaudeが第37段階（飛び方の型、v9・v037）を同じ `claude/walk-climb` で実装・検証。新規ファイルのほか、自分が作った `cicada_pilot_v036.gd`・`riverside_walk_observation.gd` を変更。既存の場面・部品・aburazemi.glb・PROGRESS.json は変更なし。[結果](OBSERVATION_STAGE37.md)。
+
 2026-11-01：持ち主の依頼でClaudeが第36段階（歩く・登る、v8・v036）を `claude/walk-climb` で実装・検証。作業フォルダは worktree の `~/cicada-walk`（同時に別のClaudeが `~/cicada-final` で進捗画面を `claude/progress-hub-next` で作業していたため）。編集は blender/ の動きのスクリプトとv8、godot/observation の新規ファイル（v036）、記録のみ。既存の場面・部品・aburazemi.glb・PROGRESS.json は変更していない。Codexへの依頼なし。[結果](OBSERVATION_STAGE36.md)。
 
 2026-10-31：持ち主は進捗HTMLの最初の雛型をClaudeの手動クラウドセッションへ依頼予定。Codexは `docs/development/requests/PROGRESS_HUB_CLOUD.md` と `docs/progress_hub_reference/` を準備。120案と作業段階1〜35を区別し、最新PROGRESSとSTAGE35を基準にする。名前は未決定（仮題：蝉Final 制作の地図）。この時点で雛型は未実装、クラウドへの依頼の送信も未実施。Claude担当は新しい `docs/progress_hub/` の画面と更新方法で、Godot・Blenderの実装とは分ける。

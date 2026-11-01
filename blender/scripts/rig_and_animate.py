@@ -495,6 +495,73 @@ def act_turn(sign):
     return f
 
 
+# ---------------------------------------------------------------- 飛び方の動き（v9 で追加）
+# 飛行の型（docs/development/FLIGHT_PATTERNS_PLAN.md）で使い分ける。移動・曲がるときの傾きはゲーム側で付ける。
+def fly_wings(p, t, beats, amp=1.0, base=12.0, phase=0.0, spread=1.0, irregular=0.0):
+    st, tw = wave(t, beats, phase), wave(t, beats, phase + 0.25)
+    a = amp * (1.0 + irregular * wave(t, 1, 0.13))
+    for s in SIDES:
+        lag = irregular * 0.04 * (1 if s == "L" else -1)       # 疲れると左右がそろわない
+        st_s = wave(t, beats, phase + lag)
+        p[f"Wing_F{s}"] = wing_rot(f"Wing_F{s}", stroke=base + 52 * a * st_s, sweep=8, pitch=-22 * tw, spread=spread)
+        p[f"Wing_H{s}"] = wing_rot(f"Wing_H{s}", stroke=base - 2 + 46 * a * st_s, sweep=-22, pitch=-18 * tw, spread=spread)
+    return p
+
+
+def act_fly_fast(t):
+    """驚いて飛ぶ: 速く大きく羽ばたき、頭を下げて前へ突っ込む。体が細かくぶれる"""
+    beats = 6
+    p = {"Body": dict(rot=rot(X, 6 + 2.0 * wave(t, 2)) @ rot(Y, 4 * wave(t, 3, 0.2)),
+                      loc=Vector((0, 0, 0.0008 * wave(t, beats, 0.5)))),
+         "Abdomen_1": rot(X, 1 + 1.5 * wave(t, beats)), "Abdomen_2": rot(X, 1), "Head": rot(X, -6)}
+    fly_wings(p, t, beats, amp=1.15, base=10)
+    p.update(tucked_legs(1.0))
+    return p
+
+
+def act_fly_tired(t):
+    """疲れて飛ぶ: 羽ばたきが小さく不ぞろいで、頭が上がり、お腹と脚が垂れる"""
+    beats = 5
+    p = {"Body": dict(rot=rot(X, 24 + 4 * wave(t, 1)) @ rot(Y, 6 * wave(t, 1, 0.3)),
+                      loc=Vector((0, 0, 0.0010 * wave(t, beats, 0.5)))),
+         "Abdomen_1": rot(X, -6 + 1.5 * wave(t, 2)), "Abdomen_2": rot(X, -5), "Abdomen_3": rot(X, -3),
+         "Head": rot(X, 2)}
+    fly_wings(p, t, beats, amp=0.75, base=8, irregular=0.35)
+    p.update(tucked_legs(0.45, wiggle=6.0, t=t))
+    return p
+
+
+def act_takeoff(t):
+    """飛び立つ（1回だけ）: 脚で体を押し上げ、たたんだ翅を開いて羽ばたき始める"""
+    push = smooth(min(1.0, t / 0.3))                 # 0〜0.3 で脚を伸ばす
+    opening = smooth(min(1.0, max(0.0, (t - 0.15) / 0.35)))
+    flap = smooth(min(1.0, max(0.0, (t - 0.3) / 0.4)))
+    p = {"Body": dict(rot=rot(X, 14 * opening), loc=Vector((0, 0, 0.003 * push))),
+         "Head": rot(X, -3 * opening)}
+    fly_wings(p, t, 4, amp=flap, base=12 * opening, spread=opening)
+    if opening < 0.5:                                # 押す間は脚を伸ばして踏ん張る
+        for name in LEGS:
+            p.update(leg_pose(name, lift=-4 * push, curl=(-10 * push,) * 3))
+    else:                                            # 浮いたら脚をたたむ
+        p.update(tucked_legs((opening - 0.5) * 2.0))
+    return p
+
+
+def act_land(t):
+    """着地（1回だけ）: 脚を前へ伸ばして構え、羽ばたきで減速し、止まったら翅をたたむ"""
+    reach = smooth(min(1.0, t / 0.45))               # 0〜0.45 で脚を前へ
+    touch = smooth(min(1.0, max(0.0, (t - 0.55) / 0.3)))   # 着いたら脚を元へ
+    fold = smooth(min(1.0, max(0.0, (t - 0.5) / 0.4)))     # 翅をたたむ
+    p = {"Body": dict(rot=rot(X, 18 * (1 - fold) - 3 * touch * (1 - touch) * 4)),
+         "Head": rot(X, -2 * (1 - fold))}
+    fly_wings(p, t, 4, amp=1.0 - fold, base=14 * (1 - fold), spread=1.0 - fold)
+    for k, name in enumerate(LEGS):
+        fwd = 14 if name.endswith("1") else 6
+        p.update(leg_pose(name, lift=8 * reach * (1 - touch), swing=fwd * reach * (1 - touch),
+                          curl=(-14 * reach * (1 - touch),) * 3))
+    return p
+
+
 ACTIONS = [   # 名前, 関数, 秒数
     ("Idle", act_idle, 4.0),
     ("Sing", act_sing, 3.0),
@@ -507,12 +574,17 @@ ACTIONS = [   # 名前, 関数, 秒数
     ("Climb", act_climb, 1.4),      # v8
     ("TurnL", act_turn(1.0), 0.8),  # v8
     ("TurnR", act_turn(-1.0), 0.8), # v8
+    ("FlyFast", act_fly_fast, 0.3),    # v9
+    ("FlyTired", act_fly_tired, 0.6),  # v9
+    ("TakeOff", act_takeoff, 0.5),     # v9（1回だけ）
+    ("Land", act_land, 0.6),           # v9（1回だけ）
 ]
 
 # ---------------------------------------------------------------- キーを打つ
 arm.animation_data_create()
 ad = arm.animation_data
 bone_names = [b.name for b in arm_data.bones if b.name != "Root"]
+ONE_SHOT = ("Dead", "TakeOff", "Land")     # 最後のコマで止まる（最初へ戻さない）
 MOVES = ("Body",)                              # 位置を動かす骨
 SCALES = ("Abdomen_1", "Abdomen_2")            # 伸縮させる骨
 
@@ -527,7 +599,7 @@ for name, func, seconds in ACTIONS:
     frames = round(seconds * FPS)
     last_q = {}
     for f in range(frames + 1):
-        pose = func((f % frames) / frames)
+        pose = func(f / frames if name in ONE_SHOT else (f % frames) / frames)
         for b in bone_names:
             v = pose.get(b, IDENT)
             if not isinstance(v, dict):

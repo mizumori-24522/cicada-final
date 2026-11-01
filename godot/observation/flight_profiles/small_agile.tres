@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="FlightProfile" load_steps=2 format=3]
+[ext_resource type="Script" path="res://observation/flight_profile.gd" id="1_fp"]
+[resource]
+script = ExtResource("1_fp")
+id = "small_agile"
+display_name = "仮：小回りの効く小型の蝉"
+species = "small_placeholder"
+state = "normal"
+action = "Fly"
+wingbeat_scale = 1.5
+bank_gain = 0.5
+max_bank_deg = 50.0
+bob_height = 0.003
+bob_rate = 2.4
+speed = 0.55
+accel = 2.0
+turn_rate = 4.5
+climb_speed = 0.35
+sink_rate = 0.0
+wander = 0.15
+wander_rate = 1.8
+stamina_seconds = 30.0
+tired_profile_id = "abura_tired"

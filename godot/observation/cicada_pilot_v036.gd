@@ -34,26 +34,35 @@ var _hop_normal := Vector3.UP
 
 func configure(world: Node3D) -> bool:
 	if not super.configure(world): return false
-	_actions_added = _add_actions()
+	_actions_added = _add_actions(EXTRA_MODEL, EXTRA_ACTIONS)
 	return true
 
 
-func _add_actions() -> int:
-	var packed := load(EXTRA_MODEL) as PackedScene
+func _add_actions(model_path: String, names: Array, one_shot: Array = []) -> int:
+	"""別の版の .glb から動きを借りて、今の蝉の AnimationPlayer に足す（骨の名前が同じなのでそのまま使える）"""
+	var packed := load(model_path) as PackedScene
 	if packed == null: return 0
 	var source := packed.instantiate()
 	var source_player := source.find_child("AnimationPlayer", true, false) as AnimationPlayer
 	var added := 0
 	if source_player != null:
 		var library := _player.get_animation_library("")
-		for action_name in EXTRA_ACTIONS:
+		for action_name in names:
 			if not source_player.has_animation(action_name): continue
 			var animation: Animation = source_player.get_animation(action_name).duplicate(true)
-			animation.loop_mode = Animation.LOOP_LINEAR
+			animation.loop_mode = Animation.LOOP_NONE if action_name in one_shot else Animation.LOOP_LINEAR
 			if library.has_animation(action_name): library.remove_animation(action_name)
 			library.add_animation(action_name, animation)
 			added += 1
 	source.free()
+	# 動きを足すと Godot が一覧を作り直し、再生中の動きへの参照が古くなることがある（そのまま seek すると落ちる）。
+	# 今の動きを再生し直して、参照を新しくしておく。
+	if added > 0 and _player.current_animation != "":
+		var current := _player.current_animation
+		var position := _player.current_animation_position
+		_player.stop(true)
+		_player.play(current)
+		_player.advance(position)
 	return added
 
 
