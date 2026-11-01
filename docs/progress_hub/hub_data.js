@@ -1,8 +1,8 @@
 // 自動生成ファイル。手で編集しない。
 // 作り直し: python3 docs/progress_hub/build_hub_data.py
 window.HUB_DATA = {
- "fingerprint": "0996ebf7bb5ee92d",
- "generated_at": "2026-11-01T22:18+09:00",
+ "fingerprint": "e82ab4444526999c",
+ "generated_at": "2026-11-01T23:41+09:00",
  "thumbnail_mode": "sips",
  "settings": {
   "title": "蝉Final 制作の地図",
@@ -31,11 +31,11 @@ window.HUB_DATA = {
   ]
  },
  "progress": {
-  "date": "2026-10-31",
-  "milestone": "川辺の観察 v035（川の統合・岸・水深・風と、限定範囲の仮操作）",
+  "date": "2026-11-01",
+  "milestone": "歩く・登る（v036）と飛び方の型（v037）",
   "status": "verified",
-  "details": "OBSERVATION_STAGE35.md",
-  "next": "仮操作の感触を確認し、歩行アニメ・飛行中のカメラ・操作範囲を育てる候補。音は保留。",
+  "details": "OBSERVATION_STAGE37.md",
+  "next": "夏の花を足す（126、作る道具方式）。その後、飛行中のカメラ・驚きのきっかけ・季節の型・広いステージの負荷試験。音は保留。",
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
   "audio_status": "2026-10-30：持ち主の依頼で一旦保留。候補調査と再生部品（44項目確認）は保存済み。取得・試聴・採用と観察画面への接続は未実施。再開依頼まで音の取得・加工・組み込みは進めない。再開手順・素材配置パス・Claude/Codexの分担はdocs/audio/README.md。",
   "additional_features": [
@@ -82,6 +82,28 @@ window.HUB_DATA = {
     "river_version": "v002",
     "direct_control": "limited_prototype",
     "audio": "deferred"
+   },
+   {
+    "id": "walk_climb",
+    "stage": 36,
+    "status": "verified",
+    "details": "OBSERVATION_STAGE36.md",
+    "scope": "案121として記録。v8の動き4本とv036の操作部品。",
+    "checks": {
+     "walk": 32,
+     "riverside_walk": 14,
+     "pilot_v035_regression": 40
+    }
+   },
+   {
+    "id": "flight_profiles",
+    "stage": 37,
+    "status": "verified",
+    "details": "OBSERVATION_STAGE37.md",
+    "scope": "案122（一部）として記録。v9の動き4本、FlightProfileと型4つ、v037。",
+    "checks": {
+     "flight": 46
+    }
    }
   ],
   "experiments": [
@@ -110,14 +132,13 @@ window.HUB_DATA = {
   "game_direction": {
    "updated": "2026-10-31",
    "owner_intent": "最終的には蝉を直接操作できるゲームにする。翅と既存の動作を活かしたい。",
-   "direct_control_status": "limited_prototype_verified",
+   "direct_control_status": "walk_climb_and_flight_profiles_verified",
    "undecided": [
     "操作キー・速度の本採用",
-    "歩行専用アニメ",
-    "幹を登る動き",
-    "本編の目的と結末"
+    "本編の目的と結末",
+    "飛び方の型の数値（参考動画で確認）"
    ],
-   "next_candidate": "仮操作を触って感触を確認。歩行アニメ・飛行中カメラ・操作範囲の改善。"
+   "next_candidate": "夏の花（126）を作る道具方式で。飛行中のカメラ（123）。"
   },
   "verification": {
    "pilot_checks": 40,
@@ -135,7 +156,7 @@ window.HUB_DATA = {
   },
   "main_integrated": true
  },
- "progress_details": "OBSERVATION_STAGE35.md",
+ "progress_details": "OBSERVATION_STAGE37.md",
  "sections": [
   {
    "key": "A",
@@ -208,6 +229,12 @@ window.HUB_DATA = {
    "name": "背景・造形・表現を育てる選択案",
    "from": "111",
    "to": "120"
+  },
+  {
+   "key": "M",
+   "name": "動き・季節・素材の作り方を育てる",
+   "from": "121",
+   "to": "130"
   }
  ],
  "items": [
@@ -3359,6 +3386,227 @@ window.HUB_DATA = {
      "name": "ending.png"
     }
    ]
+  },
+  {
+   "id": "121",
+   "title": "幹を歩く・登る",
+   "done_when": "三脚歩行の脚の動きで地面と幹を歩き、幹へ取り付く・回り込む・降りるができる。歩く速さと脚の動きが合う",
+   "section": "M",
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v036：三脚歩行のWalk・Climb・TurnL/R（v8）。地上は向きを変えてから歩く、幹はW上・S下・A/D回り込み、根元の張り出しは短い羽ばたきでつなぐ。速さは暫定。",
+   "remaining": null,
+   "remaining_source": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stage36_walk__climb_trunk_side_0.jpg",
+     "m": "thumbs/m/stage36_walk__climb_trunk_side_0.jpg",
+     "orig": "../development/checks/stage36_walk/climb_trunk_side_0.jpg",
+     "anim": false,
+     "name": "climb_trunk_side_0.jpg"
+    },
+    {
+     "s": "thumbs/s/stage36_walk__walk_ground_0.jpg",
+     "m": "thumbs/m/stage36_walk__walk_ground_0.jpg",
+     "orig": "../development/checks/stage36_walk/walk_ground_0.jpg",
+     "anim": false,
+     "name": "walk_ground_0.jpg"
+    },
+    {
+     "s": "thumbs/s/stage36_walk__climb_trunk_front.jpg",
+     "m": "thumbs/m/stage36_walk__climb_trunk_front.jpg",
+     "orig": "../development/checks/stage36_walk/climb_trunk_front.jpg",
+     "anim": false,
+     "name": "climb_trunk_front.jpg"
+    }
+   ]
+  },
+  {
+   "id": "122",
+   "title": "飛び方の型",
+   "done_when": "型（数値の組）で速さ・曲がり方・傾き・ふらつき・体力が変わり、飛び立ち→飛行→着地がつながる。型を足すだけで飛び方を増やせる",
+   "section": "M",
+   "status": "partial",
+   "status_source": "PROGRESS.json の partial",
+   "scope": "v037：FlightProfile と型4つ（ふつう・驚き・疲れ・仮の小型）、FlyFast・FlyTired・TakeOff・Land（v9）。残り：飛行中のカメラ(123)、驚きの自動きっかけ(124)、種類ごとのモデル(125)。",
+   "remaining": null,
+   "remaining_source": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "records_auto": [],
+   "media": [
+    {
+     "s": "thumbs/s/stage37_flight__2_bank_left.jpg",
+     "m": "thumbs/m/stage37_flight__2_bank_left.jpg",
+     "orig": "../development/checks/stage37_flight/2_bank_left.jpg",
+     "anim": false,
+     "name": "2_bank_left.jpg"
+    },
+    {
+     "s": "thumbs/s/stage37_flight__3_startled.jpg",
+     "m": "thumbs/m/stage37_flight__3_startled.jpg",
+     "orig": "../development/checks/stage37_flight/3_startled.jpg",
+     "anim": false,
+     "name": "3_startled.jpg"
+    },
+    {
+     "s": "thumbs/s/stage37_flight__4_tired.jpg",
+     "m": "thumbs/m/stage37_flight__4_tired.jpg",
+     "orig": "../development/checks/stage37_flight/4_tired.jpg",
+     "anim": false,
+     "name": "4_tired.jpg"
+    },
+    {
+     "s": "thumbs/s/stage37_flight__5_landing.jpg",
+     "m": "thumbs/m/stage37_flight__5_landing.jpg",
+     "orig": "../development/checks/stage37_flight/5_landing.jpg",
+     "anim": false,
+     "name": "5_landing.jpg"
+    }
+   ]
+  },
+  {
+   "id": "123",
+   "title": "飛行中のカメラ",
+   "done_when": "飛んでいる蝉を後ろから追い、急な旋回でも見失わない。観察の視点へ戻せる",
+   "section": "M",
+   "status": "unsorted",
+   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
+   "scope": null,
+   "remaining": null,
+   "remaining_source": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "records_auto": [],
+   "media": []
+  },
+  {
+   "id": "124",
+   "title": "驚き・疲れへ切り替わるきっかけ",
+   "done_when": "近づかれた・セミファイナルなどで自動的に「驚き」の型になり、体力で「疲れ」へ移る流れを確かめられる",
+   "section": "M",
+   "status": "unsorted",
+   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
+   "scope": null,
+   "remaining": null,
+   "remaining_source": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "records_auto": [],
+   "media": []
+  },
+  {
+   "id": "125",
+   "title": "種類ごとのモデルと飛び方",
+   "done_when": "2種類目の蝉で、モデルと飛び方の型を1組足すだけで操作できる",
+   "section": "M",
+   "status": "unsorted",
+   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
+   "scope": null,
+   "remaining": null,
+   "remaining_source": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "records_auto": [],
+   "media": []
+  },
+  {
+   "id": "126",
+   "title": "夏の花を足す（作る道具方式）",
+   "done_when": "花を作るスクリプト1本で、ひまわり等の数種類×つぼみ・満開・しおれを作り、草と同じしくみで並べて風で揺らせる",
+   "section": "M",
+   "status": "unsorted",
+   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
+   "scope": null,
+   "remaining": null,
+   "remaining_source": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "records_auto": [],
+   "media": []
+  },
+  {
+   "id": "127",
+   "title": "素材の作り方を3つに分ける",
+   "done_when": "主役は1から、植物・小物の仲間は作る道具で、どこにでもある物は素材集から、の分け方と手順が文書にある",
+   "section": "M",
+   "status": "unsorted",
+   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
+   "scope": null,
+   "remaining": null,
+   "remaining_source": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "records_auto": [],
+   "media": []
+  },
+  {
+   "id": "128",
+   "title": "素材集から借りて色を合わせる",
+   "done_when": "CC0 の素材を1つ借り、色合わせのスクリプトで今の見た目になじむか比べられる。出典と条件を台帳に記録する",
+   "section": "M",
+   "status": "unsorted",
+   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
+   "scope": null,
+   "remaining": null,
+   "remaining_source": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "records_auto": [],
+   "media": []
+  },
+  {
+   "id": "129",
+   "title": "季節の型",
+   "done_when": "モデルを変えずに、葉や草の色・葉の量・雪・光を季節の数値で切り替えられる",
+   "section": "M",
+   "status": "unsorted",
+   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
+   "scope": null,
+   "remaining": null,
+   "remaining_source": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "records_auto": [],
+   "media": []
+  },
+  {
+   "id": "130",
+   "title": "広いステージの負荷試験",
+   "done_when": "4倍の広さと蝉20匹の試験場面で、描画解像度・遠くの簡略化・かすみ等を入れたときの速さを測れる",
+   "section": "M",
+   "status": "unsorted",
+   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
+   "scope": null,
+   "remaining": null,
+   "remaining_source": null,
+   "adoption": null,
+   "stage": null,
+   "prerequisites": [],
+   "records": [],
+   "records_auto": [],
+   "media": []
   }
  ],
  "records": [
@@ -3790,13 +4038,39 @@ window.HUB_DATA = {
     "anim": false,
     "name": "river_bank_v002.png"
    }
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE36.md",
+   "name": "OBSERVATION_STAGE36.md",
+   "title": "第36段階：歩く・登る（川辺の観察 v036）",
+   "label": "第36段階",
+   "image": {
+    "s": "thumbs/s/stage36_walk__walk_ground_0.jpg",
+    "m": "thumbs/m/stage36_walk__walk_ground_0.jpg",
+    "orig": "../development/checks/stage36_walk/walk_ground_0.jpg",
+    "anim": false,
+    "name": "walk_ground_0.jpg"
+   }
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE37.md",
+   "name": "OBSERVATION_STAGE37.md",
+   "title": "第37段階：飛び方の型（川辺の観察 v037）",
+   "label": "第37段階",
+   "image": {
+    "s": "thumbs/s/stage37_flight__1_takeoff.jpg",
+    "m": "thumbs/m/stage37_flight__1_takeoff.jpg",
+    "orig": "../development/checks/stage37_flight/1_takeoff.jpg",
+    "anim": false,
+    "name": "1_takeoff.jpg"
+   }
   }
  ],
  "owner_turn": [
   {
    "key": "pilot",
-   "title": "仮操作（v035）を触って、感触を確かめる",
-   "how": "v035のアプリ→詳細→観察の下の方「蝉を操作する（小さな試作）」をON。WASD／矢印で移動、Jで離陸・着地、E／Qで上下",
+   "title": "歩く・登る（v036）と飛び方の型（v037）を触って、感触を確かめる",
+   "how": "godot/observation/川辺の観察v037を開く.command→詳細→観察の下の方「蝉を操作する」をON。WASDで歩く（幹に向かうと登る）、Jで飛び立つ・着地、「飛び方の型」で ふつう／驚き／疲れ を比べる。速さ（歩き2.5cm/秒など）が合うか",
    "image": {
     "s": "thumbs/s/stages31_35__native_final__pilot_ui.jpg",
     "m": "thumbs/m/stages31_35__native_final__pilot_ui.jpg",
@@ -3891,9 +4165,34 @@ window.HUB_DATA = {
   }
  ],
  "git": {
-  "commit": "c10e00f",
-  "branch": "claude/progress-hub-next",
+  "commit": "004cabf",
+  "branch": "claude/walk-climb",
   "recent": [
+   {
+    "date": "2026-11-01",
+    "hash": "004cabf",
+    "subject": "main（進捗画面 PR #2）を取り込む"
+   },
+   {
+    "date": "2026-11-01",
+    "hash": "2c0c197",
+    "subject": "第37段階：飛び方の型（v9の動き4本と川辺の観察v037）"
+   },
+   {
+    "date": "2026-11-01",
+    "hash": "f0ded95",
+    "subject": "第36段階：歩く・登る（v8の動き4本と川辺の観察v036）"
+   },
+   {
+    "date": "2026-11-01",
+    "hash": "2a02e0d",
+    "subject": "Merge pull request #2 from mizumori-24522/claude/progress-hub-next"
+   },
+   {
+    "date": "2026-11-01",
+    "hash": "0fca877",
+    "subject": "docs: 進捗画面のREADME・HANDOFF・作業担当を更新、確認画像を追加"
+   },
    {
     "date": "2026-11-01",
     "hash": "c10e00f",
@@ -3908,31 +4207,6 @@ window.HUB_DATA = {
     "date": "2026-11-01",
     "hash": "2fc3c8d",
     "subject": "feat: 完了案076（一時停止）に確認画像を割り当て、画像の無い7案の理由を記録"
-   },
-   {
-    "date": "2026-11-01",
-    "hash": "38c1207",
-    "subject": "feat: 進捗画面に一部完了28案の「残り」と根拠を表示"
-   },
-   {
-    "date": "2026-11-01",
-    "hash": "a1328a0",
-    "subject": "docs: 進捗画面の次の依頼を保存（データ点検 --check は通過）"
-   },
-   {
-    "date": "2026-10-31",
-    "hash": "6fbbde8",
-    "subject": "feat: 進捗画面を図鑑型の1画面へ全体改修"
-   },
-   {
-    "date": "2026-10-31",
-    "hash": "0a5b9c9",
-    "subject": "docs: Gitの図解READMEを2つの図が同じ形で並ぶよう整理"
-   },
-   {
-    "date": "2026-10-31",
-    "hash": "7d3d8d7",
-    "subject": "docs: Branchの解説図をGit資料へ追加"
    }
   ]
  }

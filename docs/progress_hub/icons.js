@@ -99,10 +99,11 @@ window.ITEM_GLYPH = {
   "081":"gauge","082":"folder","083":"grid","084":"lod","085":"eye","086":"shade","087":"chip","088":"bars","089":"hourglass","090":"clock",
   "091":"shield","092":"loop","093":"keyboard","094":"compare","095":"mute","096":"clock","097":"reset","098":"laptop","099":"window","100":"doc",
   "101":"hourglass","102":"eye","103":"ear","104":"shade","105":"wind","106":"cicada","107":"hand","108":"photo","109":"compare","110":"sunset",
-  "111":"stone","112":"cicada","113":"magnifier","114":"rain","115":"shade","116":"house","117":"bench","118":"mountains","119":"polygon","120":"title"
+  "111":"stone","112":"cicada","113":"magnifier","114":"rain","115":"shade","116":"house","117":"bench","118":"mountains","119":"polygon","120":"title",
+  "121":"tree","122":"flight","123":"camera","124":"eye","125":"cicada","126":"leaf","127":"puzzle","128":"swatch","129":"sun","130":"gauge"
 };
 
-/* 区分：短い名前・代表の線画。色は hub.css の --sec-A〜L */
+/* 区分：短い名前・代表の線画。色は hub.css の --sec-A〜M */
 window.SECTION_META = {
   A: {short: "受け渡しの基盤", glyph: "export"},
   B: {short: "木・草・地面", glyph: "tree"},
@@ -116,6 +117,7 @@ window.SECTION_META = {
   J: {short: "確かめて続ける", glyph: "shield"},
   K: {short: "遊び方の実験", glyph: "gamepad"},
   L: {short: "背景・造形・表現", glyph: "mountains"},
+  M: {short: "動き・季節・素材", glyph: "wing"},
 };
 
 window.svgIcon = function (name, cls) {

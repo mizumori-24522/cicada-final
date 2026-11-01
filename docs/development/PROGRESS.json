@@ -1,6 +1,6 @@
 {
-  "date": "2026-10-31",
-  "milestone": "川辺の観察 v035（川の統合・岸・水深・風と、限定範囲の仮操作）",
+  "date": "2026-11-01",
+  "milestone": "歩く・登る（v036）と飛び方の型（v037）",
   "status": "verified",
   "completed": [
     "003",
@@ -58,7 +58,8 @@
     "111",
     "112",
     "115",
-    "120"
+    "120",
+    "121"
   ],
   "partial": [
     "001",
@@ -88,11 +89,12 @@
     "088",
     "092",
     "094",
-    "096"
+    "096",
+    "122"
   ],
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
-  "details": "OBSERVATION_STAGE35.md",
-  "next": "仮操作の感触を確認し、歩行アニメ・飛行中のカメラ・操作範囲を育てる候補。音は保留。",
+  "details": "OBSERVATION_STAGE37.md",
+  "next": "夏の花を足す（126、作る道具方式）。その後、飛行中のカメラ・驚きのきっかけ・季節の型・広いステージの負荷試験。音は保留。",
   "verification": {
     "pilot_checks": 40,
     "riverside_checks": 60,
@@ -136,7 +138,9 @@
     "111": "v027で枯れ葉・小枝・小石を各2種類。根元と道端の6か所へ80個、seed固定、地面レイで配置。6MultiMesh、衝突追加なし。",
     "112": "v028で体長30mm・6脚・背中の開口・腹節の自作抜け殻を主木へ配置し、生体と比較。種の識別用の微細形状は省略。",
     "115": "v029で既存の太陽光1灯を最大1.25/5度・12分周期で往復。Space/OFF/Rと昼夕の見守りに連動。",
-    "120": "v030でタイトル・前に選んだ一枚・終了画面・記録への復帰を比較できるMac版を作成。作品の結末や本編の採用決定は未実施。"
+    "120": "v030でタイトル・前に選んだ一枚・終了画面・記録への復帰を比較できるMac版を作成。作品の結末や本編の採用決定は未実施。",
+    "121": "v036：三脚歩行のWalk・Climb・TurnL/R（v8）。地上は向きを変えてから歩く、幹はW上・S下・A/D回り込み、根元の張り出しは短い羽ばたきでつなぐ。速さは暫定。",
+    "122": "v037：FlightProfile と型4つ（ふつう・驚き・疲れ・仮の小型）、FlyFast・FlyTired・TakeOff・Land（v9）。残り：飛行中のカメラ(123)、驚きの自動きっかけ(124)、種類ごとのモデル(125)。"
   },
   "audio_status": "2026-10-30：持ち主の依頼で一旦保留。候補調査と再生部品（44項目確認）は保存済み。取得・試聴・採用と観察画面への接続は未実施。再開依頼まで音の取得・加工・組み込みは進めない。再開手順・素材配置パス・Claude/Codexの分担はdocs/audio/README.md。",
   "additional_features": [
@@ -183,6 +187,28 @@
       "river_version": "v002",
       "direct_control": "limited_prototype",
       "audio": "deferred"
+    },
+    {
+      "id": "walk_climb",
+      "stage": 36,
+      "status": "verified",
+      "details": "OBSERVATION_STAGE36.md",
+      "scope": "案121として記録。v8の動き4本とv036の操作部品。",
+      "checks": {
+        "walk": 32,
+        "riverside_walk": 14,
+        "pilot_v035_regression": 40
+      }
+    },
+    {
+      "id": "flight_profiles",
+      "stage": 37,
+      "status": "verified",
+      "details": "OBSERVATION_STAGE37.md",
+      "scope": "案122（一部）として記録。v9の動き4本、FlightProfileと型4つ、v037。",
+      "checks": {
+        "flight": 46
+      }
     }
   ],
   "stage16_status": "実装・検証済み。第17〜21段階とまとめてmainへ統合。",
@@ -237,13 +263,12 @@
   "game_direction": {
     "updated": "2026-10-31",
     "owner_intent": "最終的には蝉を直接操作できるゲームにする。翅と既存の動作を活かしたい。",
-    "direct_control_status": "limited_prototype_verified",
+    "direct_control_status": "walk_climb_and_flight_profiles_verified",
     "undecided": [
       "操作キー・速度の本採用",
-      "歩行専用アニメ",
-      "幹を登る動き",
-      "本編の目的と結末"
+      "本編の目的と結末",
+      "飛び方の型の数値（参考動画で確認）"
     ],
-    "next_candidate": "仮操作を触って感触を確認。歩行アニメ・飛行中カメラ・操作範囲の改善。"
+    "next_candidate": "夏の花（126）を作る道具方式で。飛行中のカメラ（123）。"
   }
 }

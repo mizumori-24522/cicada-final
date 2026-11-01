@@ -96,7 +96,7 @@
   }
   function renderLens() {
     const c = counts();
-    const chips = [["all", "すべて", "", 120, "var(--muted)"]]
+    const chips = [["all", "すべて", "", D.items.length, "var(--muted)"]]
       .concat(ORDER.filter(s => c[s] || s === "wip").map(s => [s, ST[s].name, ST[s].mark, c[s], `var(--${s})`]))
       .concat([["picked", "選んだ案", "★", picks.length, "var(--partial)"]]);
     $("#lens").innerHTML = chips.map(([k, name, mark, n, col]) =>
@@ -116,7 +116,7 @@
        <div class="cap"><b>${esc(P.milestone)}</b>${P.status === "verified" ? "実装・確認済み" : esc(P.status)}・${esc(P.date)}</div>`;
     const control = {limited_prototype_verified: "限定範囲の仮操作（移動・離陸・飛行・着地）は実装・確認済み。キーと速度は仮"}[gd.direct_control_status] || esc(gd.direct_control_status || "");
     $("#facts").innerHTML = `
-      <dt>段階</dt><dd>第31〜35段階まで</dd>
+      <dt>段階</dt><dd>第${Math.max(0, ...D.records.map(r => Number((r.name.match(/STAGE(\d+)/) || [0, 0])[1])))}段階まで</dd>
       <dt>方向性</dt><dd>${esc(gd.owner_intent || "")}</dd>
       <dt>操作</dt><dd>${control}</dd>
       <dt>音</dt><dd>${P.audio_status ? "持ち主の依頼で保留中" : "—"}</dd>
@@ -204,7 +204,7 @@
     if (cf) cf.onclick = () => { lens = "all"; query = ""; $("#q").value = ""; renderLens(); applyTileState(); };
   }
 
-  /* 矢印キーで動かすための並び（3列×4段の区分、それぞれ5×2マス） */
+  /* 矢印キーで動かすための並び（3列×区分の数に応じた段、それぞれ5×2マス） */
   function gridPos(id) {
     const i = byId[id];
     const k = D.sections.findIndex(s => s.key === i.section);
@@ -212,7 +212,7 @@
     return {x: (k % 3) * 5 + (t % 5), y: Math.floor(k / 3) * 2 + Math.floor(t / 5)};
   }
   function idAt(x, y) {
-    if (x < 0 || x > 14 || y < 0 || y > 7) return null;
+    if (x < 0 || x > 14 || y < 0 || y > Math.ceil(D.sections.length / 3) * 2 - 1) return null;
     const k = Math.floor(y / 2) * 3 + Math.floor(x / 5);
     const t = (y % 2) * 5 + (x % 5);
     const s = D.sections[k];
@@ -296,7 +296,7 @@
     if (!picks.length && !dl.length) return "";
     const L = ["蝉Finalの開発について、次のとおりお願いします。", "",
       "始める前に AGENTS.md・HANDOFF.md 冒頭・docs/development/PROGRESS.json を読み、最新の状態と下の内容が合っているか確かめてください。",
-      "番号は120案の番号（001〜120）で、段階の番号ではありません。前提が足りない案や、すでにできている範囲があれば、着手前に教えてください。", ""];
+      "番号は案の番号（001〜" + D.items[D.items.length - 1].id + "）で、段階の番号ではありません。前提が足りない案や、すでにできている範囲があれば、着手前に教えてください。", ""];
     if (dl.length) {
       L.push("■ 持ち主が決めたこと");
       dl.forEach(d => L.push(`- ${d.text}`));
@@ -360,6 +360,8 @@
   /* ---------- 下の帯：歩み ---------- */
   function renderFilm() {
     const nowName = D.progress_details;
+    const lastStage = Math.max(0, ...D.records.map(r => Number((r.name.match(/STAGE(\d+)/) || [0, 0])[1])));
+    if ($("#filmRange")) $("#filmRange").textContent = `第1〜${lastStage}段階`;
     $("#strip").innerHTML = D.records.map(r => `
       <button type="button" class="frame ${r.name === nowName ? "now" : ""}" data-rec="${esc(r.name)}" title="${esc(r.title)}">
         ${r.image ? `<img src="${esc(r.image.s)}" alt="" loading="lazy">` : ""}
@@ -419,10 +421,10 @@
       <div class="mbody help">
         <h3 style="margin-bottom:.5em">番号の見分け方</h3>
         <dl>
-          <dt><span class="idtag">001〜120</span></dt><dd>120案（実装候補の番号）。順番にこなす段階ではありません</dd>
-          <dt><b>第1〜35段階</b></dt><dd>実際に進めた作業のまとまり（下の「歩み」）。120案の番号とは別</dd>
+          <dt><span class="idtag">001〜${D.items[D.items.length - 1].id}</span></dt><dd>案（実装候補の番号）。001〜120 が最初の120案、121 から追加の区分。順番にこなす段階ではありません</dd>
+          <dt><b>第1〜${Math.max(0, ...D.records.map(r => Number((r.name.match(/STAGE(\d+)/) || [0, 0])[1])))}段階</b></dt><dd>実際に進めた作業のまとまり（下の「歩み」）。案の番号とは別</dd>
           <dt><code>v7</code></dt><dd>蝉モデルの版（Blender）</dd>
-          <dt><code>v035</code></dt><dd>観察アプリの版（Godot）</dd>
+          <dt><code>v037</code></dt><dd>観察の版（Godot）。v036・v037 は .command から起動</dd>
         </dl>
         <h3 style="margin:1.2em 0 .5em">マスの見方</h3>
         <dl>
