@@ -88,11 +88,134 @@
     }
   },
   "links": {
-    "_about": "番号ごとに手で足したい記録・画像（リポジトリのルートからの相対パス）。自動で見つけた記録に追加される。",
+    "_about": "番号ごとに手で足したい記録・画像（リポジトリのルートからの相対パス）。自動で見つけた記録に追加される。 2026-11-01 見直し：各段階のコミットでPROGRESS.jsonに新しく完了・一部として入った番号を、そのコミットの段階記録へ結んだ（第1〜30段階）。",
     "items": {
-      "120": [
-        "docs/development/OBSERVATION_STAGE30.md",
-        "docs/development/checks/stages27_30/native/title.png"
+      "018": [
+        "docs/development/OBSERVATION_STAGE2.md"
+      ],
+      "026": [
+        "docs/development/OBSERVATION_STAGE2.md",
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "027": [
+        "docs/development/OBSERVATION_STAGE2.md",
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "029": [
+        "docs/development/OBSERVATION_STAGE4.md"
+      ],
+      "035": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "037": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "038": [
+        "docs/development/OBSERVATION_STAGE5.md"
+      ],
+      "040": [
+        "docs/development/OBSERVATION_STAGE4.md"
+      ],
+      "041": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "042": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "043": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "044": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "045": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "046": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "047": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "048": [
+        "docs/development/OBSERVATION_STAGE19.md"
+      ],
+      "049": [
+        "docs/development/OBSERVATION_STAGE3.md",
+        "docs/development/OBSERVATION_STAGE19.md"
+      ],
+      "050": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "067": [
+        "docs/development/OBSERVATION_STAGE7.md",
+        "docs/development/OBSERVATION_STAGE9.md"
+      ],
+      "068": [
+        "docs/development/OBSERVATION_STAGE23.md"
+      ],
+      "071": [
+        "docs/development/OBSERVATION_STAGE4.md"
+      ],
+      "072": [
+        "docs/development/OBSERVATION_STAGE17.md"
+      ],
+      "073": [
+        "docs/development/OBSERVATION_STAGE4.md"
+      ],
+      "074": [
+        "docs/development/OBSERVATION_STAGE20.md"
+      ],
+      "076": [
+        "docs/development/OBSERVATION_STAGE4.md"
+      ],
+      "077": [
+        "docs/development/OBSERVATION_STAGE4.md",
+        "docs/development/OBSERVATION_STAGE22.md"
+      ],
+      "079": [
+        "docs/development/OBSERVATION_STAGE20.md"
+      ],
+      "080": [
+        "docs/development/OBSERVATION_STAGE4.md"
+      ],
+      "084": [
+        "docs/development/OBSERVATION_STAGE24.md"
+      ],
+      "088": [
+        "docs/development/OBSERVATION_STAGE18.md",
+        "docs/development/OBSERVATION_STAGE22.md"
+      ],
+      "090": [
+        "docs/development/OBSERVATION_STAGE5.md"
+      ],
+      "091": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "092": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "093": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "094": [
+        "docs/development/OBSERVATION_STAGE4.md"
+      ],
+      "096": [
+        "docs/development/OBSERVATION_STAGE3.md"
+      ],
+      "097": [
+        "docs/development/OBSERVATION_STAGE5.md"
+      ],
+      "098": [
+        "docs/development/OBSERVATION_STAGE22.md",
+        "docs/development/OBSERVATION_STAGE26.md"
+      ],
+      "101": [
+        "docs/development/OBSERVATION_STAGE21.md"
+      ],
+      "108": [
+        "docs/development/OBSERVATION_STAGE25.md"
       ],
       "111": [
         "docs/development/OBSERVATION_STAGE27.md"
@@ -103,11 +226,9 @@
       "115": [
         "docs/development/OBSERVATION_STAGE29.md"
       ],
-      "101": [
-        "docs/development/OBSERVATION_STAGE21.md"
-      ],
-      "108": [
-        "docs/development/OBSERVATION_STAGE25.md"
+      "120": [
+        "docs/development/OBSERVATION_STAGE30.md",
+        "docs/development/checks/stages27_30/native/title.png"
       ]
     }
   },
@@ -265,6 +386,23 @@
         "left": "風や動作の秒数がfpsで変わらないかの実機確認は未確認",
         "source": "OBSERVATION_STAGE3.md の「残り」"
       }
+    }
+  },
+  "unlinks": {
+    "_about": "自動で拾った記録のうち、誤っているもの（本文では「未実装」「未着手」として番号が出ているだけ）。番号→外す記録名。",
+    "items": {
+      "074": [
+        "OBSERVATION_STAGE4.md"
+      ],
+      "079": [
+        "OBSERVATION_STAGE4.md"
+      ],
+      "061": [
+        "OBSERVATION_STAGE5.md"
+      ],
+      "070": [
+        "OBSERVATION_STAGE5.md"
+      ]
     }
   }
 }

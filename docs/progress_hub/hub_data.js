@@ -1,8 +1,8 @@
 // 自動生成ファイル。手で編集しない。
 // 作り直し: python3 docs/progress_hub/build_hub_data.py
 window.HUB_DATA = {
- "fingerprint": "7821d285892f94f1",
- "generated_at": "2026-11-01T22:14+09:00",
+ "fingerprint": "0f5c78f36b0b4625",
+ "generated_at": "2026-11-01T22:15+09:00",
  "thumbnail_mode": "sips",
  "settings": {
   "title": "蝉Final 制作の地図",
@@ -746,7 +746,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE2.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -975,7 +977,10 @@ window.HUB_DATA = {
    "prerequisites": [
     "033の注視点を配置位置へ合わせる処理を先に（120案の計画メモ）"
    ],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE2.md",
+    "OBSERVATION_STAGE3.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -1014,7 +1019,10 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE2.md",
+    "OBSERVATION_STAGE3.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -1067,7 +1075,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE4.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -1239,6 +1249,7 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
+    "OBSERVATION_STAGE3.md",
     "OBSERVATION_STAGE1.md"
    ],
    "records_auto": [
@@ -1284,7 +1295,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE3.md"
+   ],
    "records_auto": [],
    "media": []
   },
@@ -1301,7 +1314,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE5.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -1355,7 +1370,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE4.md"
+   ],
    "records_auto": [],
    "media": []
   },
@@ -1374,7 +1391,9 @@ window.HUB_DATA = {
    "prerequisites": [
     "音の部分は音の再開待ち"
    ],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE3.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -1399,7 +1418,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE3.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -1424,7 +1445,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE3.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -1449,7 +1472,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE3.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -1474,7 +1499,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE3.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -1499,7 +1526,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE3.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -1524,7 +1553,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE3.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -1556,7 +1587,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE19.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -1581,7 +1614,10 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE3.md",
+    "OBSERVATION_STAGE19.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -1613,7 +1649,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE3.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -1815,11 +1853,9 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "OBSERVATION_STAGE5.md",
     "OBSERVATION_STAGE6.md"
    ],
    "records_auto": [
-    "OBSERVATION_STAGE5.md",
     "OBSERVATION_STAGE6.md"
    ],
    "media": [
@@ -2030,7 +2066,10 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE7.md",
+    "OBSERVATION_STAGE9.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -2062,7 +2101,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE23.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -2131,11 +2172,9 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "OBSERVATION_STAGE5.md",
     "OBSERVATION_STAGE6.md"
    ],
    "records_auto": [
-    "OBSERVATION_STAGE5.md",
     "OBSERVATION_STAGE6.md"
    ],
    "media": [
@@ -2161,7 +2200,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE4.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -2186,7 +2227,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE17.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -2211,7 +2254,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE4.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -2237,11 +2282,9 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "OBSERVATION_STAGE4.md"
+    "OBSERVATION_STAGE20.md"
    ],
-   "records_auto": [
-    "OBSERVATION_STAGE4.md"
-   ],
+   "records_auto": [],
    "media": [
     {
      "s": "thumbs/s/stages17_21__journal_ui.jpg",
@@ -2282,7 +2325,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE4.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -2307,7 +2352,10 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE4.md",
+    "OBSERVATION_STAGE22.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -2366,11 +2414,9 @@ window.HUB_DATA = {
    "stage": null,
    "prerequisites": [],
    "records": [
-    "OBSERVATION_STAGE4.md"
+    "OBSERVATION_STAGE20.md"
    ],
-   "records_auto": [
-    "OBSERVATION_STAGE4.md"
-   ],
+   "records_auto": [],
    "media": [
     {
      "s": "thumbs/s/stages27_30__native__records.jpg",
@@ -2394,7 +2440,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE4.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -2494,7 +2542,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE24.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -2577,7 +2627,10 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE18.md",
+    "OBSERVATION_STAGE22.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -2626,7 +2679,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE5.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -2651,7 +2706,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE3.md"
+   ],
    "records_auto": [],
    "media": []
   },
@@ -2670,7 +2727,9 @@ window.HUB_DATA = {
    "prerequisites": [
     "音の重複確認は音の再開待ち"
    ],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE3.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -2695,7 +2754,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE3.md"
+   ],
    "records_auto": [],
    "media": []
   },
@@ -2712,7 +2773,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE4.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -2754,7 +2817,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE3.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -2779,7 +2844,9 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE5.md"
+   ],
    "records_auto": [],
    "media": []
   },
@@ -2796,7 +2863,10 @@ window.HUB_DATA = {
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
+   "records": [
+    "OBSERVATION_STAGE22.md",
+    "OBSERVATION_STAGE26.md"
+   ],
    "records_auto": [],
    "media": [
     {
@@ -3820,9 +3890,14 @@ window.HUB_DATA = {
   }
  ],
  "git": {
-  "commit": "38c1207",
+  "commit": "2fc3c8d",
   "branch": "claude/progress-hub-next",
   "recent": [
+   {
+    "date": "2026-11-01",
+    "hash": "2fc3c8d",
+    "subject": "feat: 完了案076（一時停止）に確認画像を割り当て、画像の無い7案の理由を記録"
+   },
    {
     "date": "2026-11-01",
     "hash": "38c1207",
@@ -3857,11 +3932,6 @@ window.HUB_DATA = {
     "date": "2026-10-31",
     "hash": "d31aa9b",
     "subject": "Merge pull request #1 from mizumori-24522/claude/happy-newton-enz45f"
-   },
-   {
-    "date": "2026-10-31",
-    "hash": "e603bfd",
-    "subject": "docs: 進捗画面PRの確認メモを既存記録の末尾へ配置"
    }
   ]
  }

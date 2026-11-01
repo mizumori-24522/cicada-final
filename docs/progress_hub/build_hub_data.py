@@ -395,6 +395,7 @@ def main() -> None:
     if stray:
         fail(f"hub_settings.json の remaining に、PROGRESS.json で一部完了でない番号があります: {sorted(stray)}")
     extra_links = settings["links"]["items"]
+    unlinks = settings.get("unlinks", {}).get("items", {})
     item_media = media.get("items", {})
     by_name = {r["name"]: r for r in records}
 
@@ -425,7 +426,8 @@ def main() -> None:
         it["stage"] = (exp or {}).get("stage")
         it["prerequisites"] = prereq.get(i, [])
         linked = [Path(p).name for p in extra_links.get(i, []) if p.endswith(".md") and (ROOT / p).exists()]
-        auto = [r["name"] for r in records if i in r["mentions"]]
+        drop = set(unlinks.get(i, []))
+        auto = [r["name"] for r in records if i in r["mentions"] and r["name"] not in drop]
         it["records"] = list(dict.fromkeys(linked + auto))  # 手で足した記録を先に
         it["records_auto"] = [n for n in it["records"] if n not in linked]
         pics = item_media.get(i, []) + [p for p in extra_links.get(i, []) if p.lower().endswith(IMG_EXT)]
