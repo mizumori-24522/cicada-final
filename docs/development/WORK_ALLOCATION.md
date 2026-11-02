@@ -1,5 +1,7 @@
 # 作業担当と引き継ぎ
 
+2026-11-02：Claudeが第41段階（最期の見せ方、v041）と Mac アプリ v040・v041 を `claude/stage-41-ending` で作成・検証。Codexへの依頼なし。
+
 2026-11-02：Claudeが第38〜40段階（花・飛行中のカメラ・セミファイナル、v038〜v040）を `claude/stages-38-40`（作業フォルダ `~/cicada-walk`）で実装・検証。新規ファイルのほか、自分が作った `cicada_pilot_v037.gd`・`riverside_walk_observation.gd` を修正。既存の場面・部品・aburazemi.glb は変更なし。Codexへの依頼なし。
 
 2026-11-01：続けてClaudeが第37段階（飛び方の型、v9・v037）を同じ `claude/walk-climb` で実装・検証。新規ファイルのほか、自分が作った `cicada_pilot_v036.gd`・`riverside_walk_observation.gd` を変更。既存の場面・部品・aburazemi.glb・PROGRESS.json は変更なし。[結果](OBSERVATION_STAGE37.md)。

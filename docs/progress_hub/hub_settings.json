@@ -237,8 +237,8 @@
     "extra": [
       {
         "key": "pilot",
-        "title": "v040 を触って、歩く・飛ぶ・花・セミファイナルの感触を確かめる",
-        "how": "godot/observation/川辺の観察v040を開く.command→詳細→観察「蝉を操作する」ON。WASDで歩く（幹で登る）、Jで飛ぶ（後ろから追うカメラ）、「疲れて飛ぶ」で力尽きると仰向け→Jでセミファイナル。詳細→「花」で時期を比べる。「動かなくなる（仮）」を入れるかも決める",
+        "title": "v041 のアプリを触って、歩く・飛ぶ・花・セミファイナル・最期の感触を確かめる",
+        "how": "SemiFinal/builds/macOS/v041 のアプリ→詳細→観察「蝉を操作する」ON。WASDで歩く（幹で登る）、Jで飛ぶ（後ろから追うカメラ）、「疲れて飛ぶ」で力尽きると仰向け→Jでセミファイナル。詳細→「花」で時期を比べる。「動かなくなる（仮）」を入れるかも決める",
         "image": "docs/development/checks/stages31_35/native_final/pilot_ui.png",
         "record": "OBSERVATION_STAGE35.md"
       }

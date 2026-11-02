@@ -1,6 +1,6 @@
 {
   "date": "2026-11-02",
-  "milestone": "第38〜40段階：夏の花・飛行中のカメラ・セミファイナル（v040）",
+  "milestone": "第41段階：最期の見せ方（v041）・Macアプリ v040／v041",
   "status": "verified",
   "completed": [
     "003",
@@ -97,8 +97,8 @@
     "124"
   ],
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
-  "details": "OBSERVATION_STAGE40.md",
-  "next": "「動かなくなる」を入れるか決める。近づかれたら驚くきっかけ（124の残り）、素材集の色合わせ（128）、季節の型（129）、広いステージの負荷試験（130）。音は保留。",
+  "details": "OBSERVATION_STAGE41.md",
+  "next": "最期の言葉・秒数を決める。近づかれたら驚く（124の残り）、素材集の色合わせ（128）、季節の型（129）、広いステージの負荷試験（130）。音は保留。",
   "verification": {
     "pilot_checks": 40,
     "riverside_checks": 60,
@@ -247,6 +247,20 @@
       "checks": {
         "final": 28
       }
+    },
+    {
+      "id": "ending",
+      "stage": 41,
+      "status": "verified",
+      "details": "OBSERVATION_STAGE41.md",
+      "scope": "最期の見せ方（間・引き・夕方・終わりの一枚・記録）。案120（タイトルと終わりの一枚）の発展。",
+      "checks": {
+        "ending": 19
+      },
+      "apps": [
+        "/Users/mizumori/SemiFinal/builds/macOS/v040/SemiFinal_Observation_v040.app",
+        "/Users/mizumori/SemiFinal/builds/macOS/v041/SemiFinal_Observation_v041.app"
+      ]
     }
   ],
   "stage16_status": "実装・検証済み。第17〜21段階とまとめてmainへ統合。",
@@ -300,7 +314,7 @@
   },
   "game_direction": {
     "updated": "2026-10-31",
-    "owner_intent": "最終的には蝉を直接操作できるゲームにする。翅と既存の動作を活かしたい。",
+    "owner_intent": "最終的には蝉を直接操作できるゲームにする。翅と既存の動作を活かしたい。 『蝉Final』は蝉の最期（2026-11-02）。Deadは入れる方向。",
     "direct_control_status": "walk_climb_and_flight_profiles_verified",
     "undecided": [
       "操作キー・速度の本採用",

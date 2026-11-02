@@ -1,0 +1,14 @@
+{
+  "stage": 40,
+  "revision": "",
+  "scene": "res://observation/riverside_v040.tscn",
+  "app": "/Users/mizumori/SemiFinal/builds/macOS/v040/SemiFinal_Observation_v040.app",
+  "binary": "/Users/mizumori/SemiFinal/builds/macOS/v040/SemiFinal_Observation_v040.app/Contents/MacOS/SemiFinalObservation",
+  "source_root": "/Users/mizumori/cicada-walk",
+  "binary_sha256": "1a3dfb18b0078f1d5a78ad4f75d930a54ebeb2a8570264d3015cb6e4d804a714",
+  "template_sha256": "bf4bc195bb4dbe5edf7067582c5b1c428de70eaf552b9c284dd533a8c3d70717",
+  "signing": "macOS codesign ad-hoc for local testing",
+  "notarized": false,
+  "audio": "deferred, not connected",
+  "original_project_unchanged": true
+}
