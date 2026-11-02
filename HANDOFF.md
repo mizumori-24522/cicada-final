@@ -1,3 +1,7 @@
+> **第41段階：最期の見せ方／川辺の観察 v041・Macアプリ（2026-11-02、Claude）**
+> 動かなくなる→2秒の間→6秒で上へ引き夕方へ→終わりの一枚（題名・仮の言葉・この蝉の記録）→もう一度／観察に戻る。持ち主の感想：終わりの一枚が出るところが良かった。言葉と秒数は仮。
+> 起動：`/Users/mizumori/SemiFinal/builds/macOS/v041/SemiFinal_Observation_v041.app`（v040 も同じフォルダの v040/）。[記録](docs/development/OBSERVATION_STAGE41.md)。点検：最期19＋前の段階すべて通過、Mac アプリは署名検証・中身の確認済み。ブランチ `claude/stage-41-ending`。
+
 > **持ち主の方針：蝉の最期（2026-11-02）**
 > 『蝉Final』はもともと「蝉の最期」のつもり。動かなくなる（Dead）は入れる方向。仰向け・セミファイナル・Dead などの状態はそれぞれあってよい。秒数（今は25秒）と最期の見せ方は未定（[第40段階](docs/development/OBSERVATION_STAGE40.md)）。
 

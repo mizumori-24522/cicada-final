@@ -1,5 +1,8 @@
 # 蝉Final：まず観察してみる
 
+> **2026-11-02 最新**：`/Users/mizumori/SemiFinal/builds/macOS/v041/SemiFinal_Observation_v041.app`（歩く・登る・飛び方の型・夏の花・後ろから追うカメラ・セミファイナル・最期の見せ方）。詳細→観察→「蝉を操作する」、詳細→「花」。[第41段階](OBSERVATION_STAGE41.md)。以下は v035 当時の案内。
+
+
 
 このMacで、風景と蝉の動きを試すための案内です。観察に加え、小さな直接操作の試作を選べます。
 

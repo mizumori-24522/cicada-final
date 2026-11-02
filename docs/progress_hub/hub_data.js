@@ -1,8 +1,8 @@
 // 自動生成ファイル。手で編集しない。
 // 作り直し: python3 docs/progress_hub/build_hub_data.py
 window.HUB_DATA = {
- "fingerprint": "4822e19304655bd2",
- "generated_at": "2026-11-02T00:01+09:00",
+ "fingerprint": "594b4cb69523f315",
+ "generated_at": "2026-11-02T16:36+09:00",
  "thumbnail_mode": "sips",
  "settings": {
   "title": "蝉Final 制作の地図",
@@ -32,10 +32,10 @@ window.HUB_DATA = {
  },
  "progress": {
   "date": "2026-11-02",
-  "milestone": "第38〜40段階：夏の花・飛行中のカメラ・セミファイナル（v040）",
+  "milestone": "第41段階：最期の見せ方（v041）・Macアプリ v040／v041",
   "status": "verified",
-  "details": "OBSERVATION_STAGE40.md",
-  "next": "「動かなくなる」を入れるか決める。近づかれたら驚くきっかけ（124の残り）、素材集の色合わせ（128）、季節の型（129）、広いステージの負荷試験（130）。音は保留。",
+  "details": "OBSERVATION_STAGE41.md",
+  "next": "最期の言葉・秒数を決める。近づかれたら驚く（124の残り）、素材集の色合わせ（128）、季節の型（129）、広いステージの負荷試験（130）。音は保留。",
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
   "audio_status": "2026-10-30：持ち主の依頼で一旦保留。候補調査と再生部品（44項目確認）は保存済み。取得・試聴・採用と観察画面への接続は未実施。再開依頼まで音の取得・加工・組み込みは進めない。再開手順・素材配置パス・Claude/Codexの分担はdocs/audio/README.md。",
   "additional_features": [
@@ -134,6 +134,20 @@ window.HUB_DATA = {
     "checks": {
      "final": 28
     }
+   },
+   {
+    "id": "ending",
+    "stage": 41,
+    "status": "verified",
+    "details": "OBSERVATION_STAGE41.md",
+    "scope": "最期の見せ方（間・引き・夕方・終わりの一枚・記録）。案120（タイトルと終わりの一枚）の発展。",
+    "checks": {
+     "ending": 19
+    },
+    "apps": [
+     "/Users/mizumori/SemiFinal/builds/macOS/v040/SemiFinal_Observation_v040.app",
+     "/Users/mizumori/SemiFinal/builds/macOS/v041/SemiFinal_Observation_v041.app"
+    ]
    }
   ],
   "experiments": [
@@ -161,7 +175,7 @@ window.HUB_DATA = {
   ],
   "game_direction": {
    "updated": "2026-10-31",
-   "owner_intent": "最終的には蝉を直接操作できるゲームにする。翅と既存の動作を活かしたい。",
+   "owner_intent": "最終的には蝉を直接操作できるゲームにする。翅と既存の動作を活かしたい。 『蝉Final』は蝉の最期（2026-11-02）。Deadは入れる方向。",
    "direct_control_status": "walk_climb_and_flight_profiles_verified",
    "undecided": [
     "操作キー・速度の本採用",
@@ -186,7 +200,7 @@ window.HUB_DATA = {
   },
   "main_integrated": true
  },
- "progress_details": "OBSERVATION_STAGE40.md",
+ "progress_details": "OBSERVATION_STAGE41.md",
  "sections": [
   {
    "key": "A",
@@ -4214,13 +4228,26 @@ window.HUB_DATA = {
     "anim": false,
     "name": "1_on_back.jpg"
    }
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE41.md",
+   "name": "OBSERVATION_STAGE41.md",
+   "title": "第41段階：最期の見せ方（川辺の観察 v041）と Mac アプリ",
+   "label": "第41段階",
+   "image": {
+    "s": "thumbs/s/stage41_ending__1_dead.jpg",
+    "m": "thumbs/m/stage41_ending__1_dead.jpg",
+    "orig": "../development/checks/stage41_ending/1_dead.jpg",
+    "anim": false,
+    "name": "1_dead.jpg"
+   }
   }
  ],
  "owner_turn": [
   {
    "key": "pilot",
-   "title": "v040 を触って、歩く・飛ぶ・花・セミファイナルの感触を確かめる",
-   "how": "godot/observation/川辺の観察v040を開く.command→詳細→観察「蝉を操作する」ON。WASDで歩く（幹で登る）、Jで飛ぶ（後ろから追うカメラ）、「疲れて飛ぶ」で力尽きると仰向け→Jでセミファイナル。詳細→「花」で時期を比べる。「動かなくなる（仮）」を入れるかも決める",
+   "title": "v041 のアプリを触って、歩く・飛ぶ・花・セミファイナル・最期の感触を確かめる",
+   "how": "SemiFinal/builds/macOS/v041 のアプリ→詳細→観察「蝉を操作する」ON。WASDで歩く（幹で登る）、Jで飛ぶ（後ろから追うカメラ）、「疲れて飛ぶ」で力尽きると仰向け→Jでセミファイナル。詳細→「花」で時期を比べる。「動かなくなる（仮）」を入れるかも決める",
    "image": {
     "s": "thumbs/s/stages31_35__native_final__pilot_ui.jpg",
     "m": "thumbs/m/stages31_35__native_final__pilot_ui.jpg",
@@ -4315,9 +4342,29 @@ window.HUB_DATA = {
   }
  ],
  "git": {
-  "commit": "91195e9",
-  "branch": "claude/stages-38-40",
+  "commit": "0eefe21",
+  "branch": "claude/stage-41-ending",
   "recent": [
+   {
+    "date": "2026-11-02",
+    "hash": "0eefe21",
+    "subject": "Merge pull request #5 from mizumori-24522/claude/owner-direction-dead"
+   },
+   {
+    "date": "2026-11-02",
+    "hash": "1dcd86a",
+    "subject": "持ち主の方針を記録：蝉Final は蝉の最期、Dead は入れる方向"
+   },
+   {
+    "date": "2026-11-02",
+    "hash": "482b398",
+    "subject": "Merge pull request #4 from mizumori-24522/claude/stages-38-40"
+   },
+   {
+    "date": "2026-11-02",
+    "hash": "ed5f340",
+    "subject": "第40段階：セミファイナル（v040）と素材の作り方、進捗画面を第40段階まで更新"
+   },
    {
     "date": "2026-11-01",
     "hash": "91195e9",
@@ -4337,26 +4384,6 @@ window.HUB_DATA = {
     "date": "2026-11-01",
     "hash": "dec1ae2",
     "subject": "進捗画面に区分M（121〜130：動き・季節・素材の作り方）を追加し、第36・37段階を記録"
-   },
-   {
-    "date": "2026-11-01",
-    "hash": "004cabf",
-    "subject": "main（進捗画面 PR #2）を取り込む"
-   },
-   {
-    "date": "2026-11-01",
-    "hash": "2c0c197",
-    "subject": "第37段階：飛び方の型（v9の動き4本と川辺の観察v037）"
-   },
-   {
-    "date": "2026-11-01",
-    "hash": "f0ded95",
-    "subject": "第36段階：歩く・登る（v8の動き4本と川辺の観察v036）"
-   },
-   {
-    "date": "2026-11-01",
-    "hash": "2a02e0d",
-    "subject": "Merge pull request #2 from mizumori-24522/claude/progress-hub-next"
    }
   ]
  }
