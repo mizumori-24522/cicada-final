@@ -1,0 +1,218 @@
+{
+	"samples": [
+		{
+			"configuration": {
+				"camera": [
+					0.0,
+					1.5,
+					2.0
+				],
+				"camera_rotation": [
+					-0.450225621461868,
+					0.0,
+					0.0
+				],
+				"cicadas": 1,
+				"far_grass_fraction": 1.0,
+				"fog": false,
+				"grass_instances": 2000,
+				"grass_visible": -1,
+				"lod": false,
+				"missing_model_placeholder": false,
+				"near_grass_preserved": 1551,
+				"near_radius_m": 18.0,
+				"render_scale": 1.0,
+				"terrain_area_m2": 1296,
+				"terrain_width_m": 36
+			},
+			"cpu_process_ms": {
+				"max": 30.187,
+				"mean": 20.4423333333333,
+				"p95": 30.187
+			},
+			"display": "macOS",
+			"frame_ms": {
+				"max": 40.1603333333333,
+				"mean": 16.7013003703704,
+				"p95": 16.6666666666667
+			},
+			"frames": 300,
+			"headless_not_gpu_benchmark": false,
+			"notes": "画面更新間隔はVSync・上限fpsを含む。CPU processはPerformance.TIME_PROCESS。GPU時間は未計測。",
+			"render": {
+				"draw_calls": 68.0,
+				"objects": 216.0,
+				"primitives": 98522.0,
+				"video_mem_bytes": 146145280.0
+			},
+			"renderer": "mobile",
+			"seconds": 5.00094899999999,
+			"viewport": [
+				1440.0,
+				900.0
+			],
+			"vsync": 1
+		},
+		{
+			"configuration": {
+				"camera": [
+					0.0,
+					1.5,
+					2.0
+				],
+				"camera_rotation": [
+					-0.450225621461868,
+					0.0,
+					0.0
+				],
+				"cicadas": 20,
+				"far_grass_fraction": 1.0,
+				"fog": false,
+				"grass_instances": 8000,
+				"grass_visible": -1,
+				"lod": false,
+				"missing_model_placeholder": false,
+				"near_grass_preserved": 1548,
+				"near_radius_m": 18.0,
+				"render_scale": 1.0,
+				"terrain_area_m2": 5184,
+				"terrain_width_m": 72
+			},
+			"cpu_process_ms": {
+				"max": 37.611,
+				"mean": 18.4936245847175,
+				"p95": 24.208
+			},
+			"display": "macOS",
+			"frame_ms": {
+				"max": 18.0555555555556,
+				"mean": 16.6645636766334,
+				"p95": 16.6666666666667
+			},
+			"frames": 301,
+			"headless_not_gpu_benchmark": false,
+			"notes": "画面更新間隔はVSync・上限fpsを含む。CPU processはPerformance.TIME_PROCESS。GPU時間は未計測。",
+			"render": {
+				"draw_calls": 626.0,
+				"objects": 779.0,
+				"primitives": 524174.0,
+				"video_mem_bytes": 151470080.0
+			},
+			"renderer": "mobile",
+			"seconds": 5.00108233333332,
+			"viewport": [
+				1440.0,
+				900.0
+			],
+			"vsync": 1
+		},
+		{
+			"configuration": {
+				"camera": [
+					0.0,
+					1.5,
+					2.0
+				],
+				"camera_rotation": [
+					-0.450225621461868,
+					0.0,
+					0.0
+				],
+				"cicadas": 20,
+				"far_grass_fraction": 0.25,
+				"fog": false,
+				"grass_instances": 8000,
+				"grass_visible": 3161,
+				"lod": true,
+				"missing_model_placeholder": false,
+				"near_grass_preserved": 1548,
+				"near_radius_m": 18.0,
+				"render_scale": 0.5,
+				"terrain_area_m2": 5184,
+				"terrain_width_m": 72
+			},
+			"cpu_process_ms": {
+				"max": 33.745,
+				"mean": 19.486332214765,
+				"p95": 33.745
+			},
+			"display": "macOS",
+			"frame_ms": {
+				"max": 47.966,
+				"mean": 16.8279630872483,
+				"p95": 16.6666666666667
+			},
+			"frames": 298,
+			"headless_not_gpu_benchmark": false,
+			"notes": "画面更新間隔はVSync・上限fpsを含む。CPU processはPerformance.TIME_PROCESS。GPU時間は未計測。",
+			"render": {
+				"draw_calls": 326.0,
+				"objects": 478.0,
+				"primitives": 239912.0,
+				"video_mem_bytes": 107479040.0
+			},
+			"renderer": "mobile",
+			"seconds": 5.00883099999998,
+			"viewport": [
+				1440.0,
+				900.0
+			],
+			"vsync": 1
+		},
+		{
+			"configuration": {
+				"camera": [
+					0.0,
+					1.5,
+					2.0
+				],
+				"camera_rotation": [
+					-0.450225621461868,
+					0.0,
+					0.0
+				],
+				"cicadas": 20,
+				"far_grass_fraction": 0.25,
+				"fog": true,
+				"grass_instances": 8000,
+				"grass_visible": 3161,
+				"lod": true,
+				"missing_model_placeholder": false,
+				"near_grass_preserved": 1548,
+				"near_radius_m": 18.0,
+				"render_scale": 0.5,
+				"terrain_area_m2": 5184,
+				"terrain_width_m": 72
+			},
+			"cpu_process_ms": {
+				"max": 56.449,
+				"mean": 21.1916279069768,
+				"p95": 33.06
+			},
+			"display": "macOS",
+			"frame_ms": {
+				"max": 16.666,
+				"mean": 16.6660000000001,
+				"p95": 16.666
+			},
+			"frames": 301,
+			"headless_not_gpu_benchmark": false,
+			"notes": "画面更新間隔はVSync・上限fpsを含む。CPU processはPerformance.TIME_PROCESS。GPU時間は未計測。",
+			"render": {
+				"draw_calls": 326.0,
+				"objects": 478.0,
+				"primitives": 239912.0,
+				"video_mem_bytes": 107479040.0
+			},
+			"renderer": "mobile",
+			"seconds": 5.00805466666664,
+			"viewport": [
+				1440.0,
+				900.0
+			],
+			"vsync": 1
+		}
+	],
+	"schema": 1,
+	"stage": 51
+}

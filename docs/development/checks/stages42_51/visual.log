@@ -1,0 +1,46 @@
+Godot Engine v4.6.2.stable.official.71f334935 - https://godotengine.org
+
+PASS existing_scene_ready
+PASS vista_configure
+PASS vista_open
+PASS vista_hills
+PASS vista_grove
+PASS invalid_vista_rejected
+PASS vista_no_collision
+PASS vista_no_foreground_move
+PASS open_hides_geometry
+PASS style_configure
+PASS season_configure
+PASS four_profiles_loaded
+PASS vegetation_targets_found
+PASS wind_leaf_materials_found
+PASS style_faceted
+PASS style_real_leaf_reduction
+PASS style_forces_simple
+PASS season_summer
+PASS profile_safe_summer
+PASS season_spring
+PASS profile_safe_spring
+PASS season_autumn
+PASS profile_safe_autumn
+PASS season_winter
+PASS profile_safe_winter
+PASS winter_hides_summer_flowers
+PASS winter_snow_visible
+PASS winter_fewer_leaves
+PASS winter_private_wind_shader
+PASS winter_and_style_layers
+PASS style_off_preserves_winter
+PASS summer_wind_shader_identity
+PASS summer_restores_light
+PASS all_original_overlay_identities_restored
+PASS original_restores_leaf_modes
+PASS summer_restores_flowers
+PASS summer_to_summer_preserves_evening
+PASS evening_before_winter_restored
+PASS lighting_ui_still_evening
+PASS invalid_season_rejected
+PASS invalid_style_rejected
+PASS pilot_state_unchanged
+PASS cicada_transform_unchanged
+{"checks":{"all_original_overlay_identities_restored":true,"cicada_transform_unchanged":true,"evening_before_winter_restored":true,"existing_scene_ready":true,"four_profiles_loaded":true,"invalid_season_rejected":true,"invalid_style_rejected":true,"invalid_vista_rejected":true,"lighting_ui_still_evening":true,"open_hides_geometry":true,"original_restores_leaf_modes":true,"pilot_state_unchanged":true,"profile_safe_autumn":true,"profile_safe_spring":true,"profile_safe_summer":true,"profile_safe_winter":true,"season_autumn":true,"season_configure":true,"season_spring":true,"season_summer":true,"season_winter":true,"style_configure":true,"style_faceted":true,"style_forces_simple":true,"style_off_preserves_winter":true,"style_real_leaf_reduction":true,"summer_restores_flowers":true,"summer_restores_light":true,"summer_to_summer_preserves_evening":true,"summer_wind_shader_identity":true,"vegetation_targets_found":true,"vista_configure":true,"vista_grove":true,"vista_hills":true,"vista_no_collision":true,"vista_no_foreground_move":true,"vista_open":true,"wind_leaf_materials_found":true,"winter_and_style_layers":true,"winter_fewer_leaves":true,"winter_hides_summer_flowers":true,"winter_private_wind_shader":true,"winter_snow_visible":true},"seasons":{"leaf_amount_method":"stable spatial cell discard","leaf_fraction":1.0,"leaf_materials":3,"preset":"summer","snow_cover":0.0,"snow_is_visual_only":true,"source_meshes_modified":false,"summer_flowers_hidden":false,"targets":869},"style":{"geometry_modified":false,"leaf_lod_comparison":false,"leaf_triangles":0,"method":"葉の既存簡略メッシュ＋5階調の面方向オーバーレイ","near_leaf_triangles":0,"preset":"original","source_materials_modified":false,"targets":888},"vista":{"collision_bodies":0,"foreground_unchanged":true,"grove_meshes":44,"hill_meshes":7,"nearest_distance_m":39.0,"preset":"open"}}

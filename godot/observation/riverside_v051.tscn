@@ -1,0 +1,7 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="PackedScene" path="res://observation/riverside_v041.tscn" id="1_scene"]
+[ext_resource type="Script" path="res://observation/expansion/expansion_observation.gd" id="2_script"]
+[node name="Observation" instance=ExtResource("1_scene")]
+script = ExtResource("2_script")
+title_text = "蝉Final 川辺の観察 v051"
+expansion_stage = 51

@@ -1,0 +1,64 @@
+Godot Engine v4.6.2.stable.official.71f334935 - https://godotengine.org
+
+{
+  "checks": {
+    "base_ready": true,
+    "cameras_present": true,
+    "configure_twice_rejected": true,
+    "configured": true,
+    "default_natural": true,
+    "existing_flowers_cleared_from_pavement": true,
+    "finite_placements": true,
+    "hidden_rain_does_not_advance": true,
+    "moss_conforms_to_trunk": true,
+    "no_new_collisions": true,
+    "only_one_group_moss": true,
+    "only_one_group_natural": true,
+    "only_one_group_park": true,
+    "only_one_group_rain": true,
+    "only_one_group_residential": true,
+    "park_created": true,
+    "pause_freezes_drops": true,
+    "pavement_follows_ground": true,
+    "pavement_subdivided": true,
+    "rain_patches_and_drops": true,
+    "residential_created": true,
+    "resume_continues_drops": true,
+    "road_handles_grass_rebuild": true,
+    "road_mask_count": true,
+    "road_masks_private_copy": true,
+    "road_preserves_original": true,
+    "road_preserves_outside_grass": true,
+    "road_preserves_shape_selection_while_masked": true,
+    "road_restores_original_resource": true,
+    "road_restores_rebuilt_resource": true,
+    "unknown_rejected": true,
+    "variant_moss": true,
+    "variant_natural": true,
+    "variant_park": true,
+    "variant_rain": true,
+    "variant_residential": true,
+    "wet_patch_normals_upward": true
+  },
+  "failed": [],
+  "notes": {
+    "stats": {
+      "clock": 0.0,
+      "collisions_added": 0,
+      "configured": true,
+      "counts": {
+        "moss": 64,
+        "natural": 0,
+        "park": 3,
+        "rain": 13,
+        "residential": 1
+      },
+      "grass_hidden_at_road": 0,
+      "grass_hidden_under_bench": 0,
+      "original_materials_changed": false,
+      "placements": 75,
+      "provenance": "authored",
+      "variant": "natural"
+    }
+  }
+}

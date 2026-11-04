@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "provenance": "自作の手続き型メッシュと単色材質。写真・ダウンロード素材なし。",
+  "unit": "m",
+  "assets": {
+    "ParkBench": {
+      "triangles": 180,
+      "dimensions_blender": [
+        1.600000023841858,
+        0.5525000095367432,
+        1.03000009059906
+      ]
+    },
+    "LowFence": {
+      "triangles": 60,
+      "dimensions_blender": [
+        2.0999999046325684,
+        0.09000000357627869,
+        0.7599999904632568
+      ]
+    },
+    "ResidentialEdge": {
+      "triangles": 84,
+      "dimensions_blender": [
+        2.309999704360962,
+        4.0,
+        0.16500000655651093
+      ]
+    },
+    "MossPatch": {
+      "triangles": 9,
+      "dimensions_blender": [
+        0.02853005938231945,
+        0.03172910213470459,
+        0.0010000000474974513
+      ]
+    }
+  }
+}

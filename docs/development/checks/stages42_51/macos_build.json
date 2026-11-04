@@ -1,0 +1,14 @@
+{
+  "stage": 51,
+  "revision": "r1",
+  "scene": "res://observation/expansion/loading_observation.tscn",
+  "app": "/Users/mizumori/SemiFinal/builds/macOS/v051-r1/SemiFinal_Observation_v051_r1.app",
+  "binary": "/Users/mizumori/SemiFinal/builds/macOS/v051-r1/SemiFinal_Observation_v051_r1.app/Contents/MacOS/SemiFinalObservation",
+  "source_root": "/Users/mizumori/cicada-final",
+  "binary_sha256": "893b8589e957f9129646c474daac33194727f85657c61d909293d12d1b3a665e",
+  "template_sha256": "bf4bc195bb4dbe5edf7067582c5b1c428de70eaf552b9c284dd533a8c3d70717",
+  "signing": "macOS codesign ad-hoc for local testing",
+  "notarized": false,
+  "audio": "deferred, not connected",
+  "original_project_unchanged": true
+}

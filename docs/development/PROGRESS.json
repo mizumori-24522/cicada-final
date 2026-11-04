@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-02",
-  "milestone": "第41段階：最期の見せ方（v041）・Macアプリ v040／v041",
+  "date": "2026-11-04",
+  "milestone": "第42〜51段階：風景比較・季節・目印・読み込み・広域試験（v051 r1）",
   "status": "verified",
   "completed": [
     "003",
@@ -44,12 +44,14 @@
     "071",
     "072",
     "074",
+    "075",
     "076",
     "077",
     "079",
     "080",
     "081",
     "084",
+    "089",
     "090",
     "091",
     "093",
@@ -57,12 +59,20 @@
     "098",
     "111",
     "112",
+    "113",
+    "114",
     "115",
+    "116",
+    "117",
+    "118",
+    "119",
     "120",
     "121",
     "123",
     "126",
-    "127"
+    "127",
+    "129",
+    "130"
   ],
   "partial": [
     "001",
@@ -97,8 +107,8 @@
     "124"
   ],
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
-  "details": "OBSERVATION_STAGE41.md",
-  "next": "最期の言葉・秒数を決める。近づかれたら驚く（124の残り）、素材集の色合わせ（128）、季節の型（129）、広いステージの負荷試験（130）。音は保留。",
+  "details": "OBSERVATION_STAGE51.md",
+  "next": "比較画面の見た目を持ち主が確認。未導入の128（素材集の色合わせ）・125（別種の蝉）、124の残り（驚きの自動きっかけ）が候補。音は再開依頼まで保留。",
   "verification": {
     "pilot_checks": 40,
     "riverside_checks": 60,
@@ -148,7 +158,17 @@
     "123": "v039：飛んでいる間だけ観察カメラを蝉の後ろへ寄せる（距離0.34m）。視点を動かすと1.6秒休む。ON/OFF。",
     "124": "v040：疲れて力尽きる→仰向け→Jでセミファイナル（Final）→最後の力（FlyFast・体力8秒）→また疲れる。仰向けのまま25秒で動かなくなる（仮・OFF可）。残り：近づかれたら驚くきっかけ。",
     "126": "v038：build_flowers.py（ひまわり・ヒメジョオン・ツユクサ×つぼみ・満開・しおれ）、flower_field.gd で配置（水の中・斜面・根元を避ける、ツユクサは水際）、草と同じ風。",
-    "127": "ASSET_PIPELINE.md：主役は1から、植物・小物は作る道具、どこにでもある物は素材集。花で手順を実証。"
+    "127": "ASSET_PIPELINE.md：主役は1から、植物・小物は作る道具、どこにでもある物は素材集。花で手順を実証。",
+    "113": "v042：実際の幹の足場周囲へ局所的な苔64片と暗い薄片。原本樹皮を彫らず、近距離だけ表示。",
+    "114": "v043：濡れ土4、水たまり3、滴6の雨上がり比較。停止時計を共有。",
+    "116": "v044：地形へ沿う舗装と縁石。舗装内の草・花を一時マスクして復元。景観用、専用足場は未追加。",
+    "117": "v045：自作ベンチ1脚と低い柵2本の比較区画。座面下の植物を一時マスク、元へ戻すと復元。",
+    "118": "v046：同一前景のまま空・丘7個・木立44個を切替。衝突なし。",
+    "119": "v047：元の葉と陰影／実際の簡略葉メッシュ＋面方向5階調を同構図比較。蝉の形状・翅脈・Xを保つ。",
+    "129": "v048：春夏秋冬プロファイル。植物の色・葉の量・上向きの雪・光を比較。冬は夏の花を隠す。雪は表示のみ、生態や季節別ゲームルールは未実装。",
+    "075": "v049：主木・切り株・川辺・ひまわりの名前付き目印と自作視点の永続保存・削除。蝉の位置を変えずカメラのみ移動。",
+    "089": "v050：不足ファイルとSkeleton/Root/7動作を点検し、別スレッド読込と配置待ち表示。再試行と仮表示へ移れる。",
+    "130": "v051：独立した平面＋草の試験場面で36m四方/1匹と72m四方/20匹を実描画比較。解像度・遠景削減・かすみを4条件で計測。川辺全体の4複製は未実施。"
   },
   "audio_status": "2026-10-30：持ち主の依頼で一旦保留。候補調査と再生部品（44項目確認）は保存済み。取得・試聴・採用と観察画面への接続は未実施。再開依頼まで音の取得・加工・組み込みは進めない。再開手順・素材配置パス・Claude/Codexの分担はdocs/audio/README.md。",
   "additional_features": [
@@ -261,6 +281,39 @@
         "/Users/mizumori/SemiFinal/builds/macOS/v040/SemiFinal_Observation_v040.app",
         "/Users/mizumori/SemiFinal/builds/macOS/v041/SemiFinal_Observation_v041.app"
       ]
+    },
+    {
+      "id": "landscape_expansion_v051",
+      "stages": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "backlog_items": [
+        "113",
+        "114",
+        "116",
+        "117",
+        "118",
+        "119",
+        "129",
+        "075",
+        "089",
+        "130"
+      ],
+      "status": "comparison_verified",
+      "details": "OBSERVATION_STAGE51.md",
+      "app": "/Users/mizumori/SemiFinal/builds/macOS/v051-r1/SemiFinal_Observation_v051_r1.app",
+      "audio": "deferred",
+      "scope": "元の川辺へ戻せる比較部品。小物の専用足場、積雪の衝突、種別の生態は未実装。",
+      "benchmark": "checks/stages42_51/stress.json"
     }
   ],
   "stage16_status": "実装・検証済み。第17〜21段階とまとめてmainへ統合。",
@@ -321,6 +374,75 @@
       "本編の目的と結末",
       "飛び方の型の数値（参考動画で確認）"
     ],
-    "next_candidate": "「動かなくなる」の採否。近づかれたら驚く。季節の型。"
+    "next_candidate": "風景と季節の比較を持ち主が確認。驚きの自動きっかけ、素材集との色合わせ、別種の蝉。"
+  },
+  "v051_verification": {
+    "tests": {
+      "landmarks": {
+        "exit_code": 0,
+        "script_errors": 0,
+        "engine_errors": 0
+      },
+      "environment": {
+        "exit_code": 0,
+        "script_errors": 0,
+        "engine_errors": 0
+      },
+      "visual": {
+        "exit_code": 0,
+        "script_errors": 0,
+        "engine_errors": 0
+      },
+      "loading_stress": {
+        "exit_code": 0,
+        "script_errors": 0,
+        "engine_errors": 0
+      },
+      "integration": {
+        "exit_code": 0,
+        "script_errors": 0,
+        "engine_errors": 0
+      },
+      "ending_regression": {
+        "exit_code": 0,
+        "script_errors": 0,
+        "engine_errors": 0
+      },
+      "final_regression": {
+        "exit_code": 0,
+        "script_errors": 0,
+        "engine_errors": 0
+      },
+      "follow_regression": {
+        "exit_code": 0,
+        "script_errors": 0,
+        "engine_errors": 0
+      },
+      "flower_regression": {
+        "exit_code": 0,
+        "script_errors": 0,
+        "engine_errors": 0
+      },
+      "flight_regression": {
+        "exit_code": 0,
+        "script_errors": 0,
+        "engine_errors": 0
+      },
+      "walk_regression": {
+        "exit_code": 0,
+        "script_errors": 0,
+        "engine_errors": 0
+      }
+    },
+    "new_checks": 154,
+    "regression_checks": 164,
+    "native_pack_checks": 8,
+    "screen": 1,
+    "actions": 15,
+    "bones": 33,
+    "native_app_launch_observed": true,
+    "stress_conditions": 4,
+    "gpu_shader_errors": 0,
+    "human_playtest": false
   }
 }

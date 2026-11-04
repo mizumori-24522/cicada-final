@@ -1,0 +1,11 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://observation/expansion/season_profile.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "autumn"
+display_name = "秋"
+vegetation_multiplier = Color(1.6,0.74,0.32,1)
+leaf_fraction = 0.55
+snow_cover = 0
+light_multiplier = Color(1,0.91,0.80,1)
+energy_multiplier = 0.9

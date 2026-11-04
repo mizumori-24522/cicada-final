@@ -278,6 +278,36 @@
     ],
     "127": [
       "blender/renders/flowers_v001/flowers_sheet.png"
+    ],
+    "113": [
+      "docs/development/checks/stages42_51/02_moss.png"
+    ],
+    "114": [
+      "docs/development/checks/stages42_51/02_rain.png"
+    ],
+    "116": [
+      "docs/development/checks/stages42_51/02_residential.png"
+    ],
+    "117": [
+      "docs/development/checks/stages42_51/02_park.png"
+    ],
+    "118": [
+      "docs/development/checks/stages42_51/03_vista_hills.png"
+    ],
+    "119": [
+      "docs/development/checks/stages42_51/05_style_faceted.png"
+    ],
+    "129": [
+      "docs/development/checks/stages42_51/04_season_winter.png"
+    ],
+    "075": [
+      "docs/development/checks/stages42_51/06_landmarks.png"
+    ],
+    "089": [
+      "docs/development/checks/stages42_51/07_loading.png"
+    ],
+    "130": [
+      "docs/development/checks/stages42_51/stress.png"
     ]
   },
   "records": {

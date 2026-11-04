@@ -1,0 +1,11 @@
+{
+  "app": "/Users/mizumori/SemiFinal/builds/macOS/v051-r1/SemiFinal_Observation_v051_r1.app",
+  "native_launch_observed": true,
+  "app_screen_observed": "MacBook built-in",
+  "pack_checks": 8,
+  "actions": 15,
+  "bones": 33,
+  "pack_test_engine": "official Godot 4.6.2 native Metal Mobile",
+  "external_script_in_release_cli": "ignored; native launch observed separately, harness ran against exported PCK with same-version editor binary",
+  "test_processes_closed": true
+}

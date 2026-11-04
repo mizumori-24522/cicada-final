@@ -1,8 +1,8 @@
 // 自動生成ファイル。手で編集しない。
 // 作り直し: python3 docs/progress_hub/build_hub_data.py
 window.HUB_DATA = {
- "fingerprint": "594b4cb69523f315",
- "generated_at": "2026-11-02T16:36+09:00",
+ "fingerprint": "bda18e8d64b4c58d",
+ "generated_at": "2026-11-04T10:08+09:00",
  "thumbnail_mode": "sips",
  "settings": {
   "title": "蝉Final 制作の地図",
@@ -31,11 +31,11 @@ window.HUB_DATA = {
   ]
  },
  "progress": {
-  "date": "2026-11-02",
-  "milestone": "第41段階：最期の見せ方（v041）・Macアプリ v040／v041",
+  "date": "2026-11-04",
+  "milestone": "第42〜51段階：風景比較・季節・目印・読み込み・広域試験（v051 r1）",
   "status": "verified",
-  "details": "OBSERVATION_STAGE41.md",
-  "next": "最期の言葉・秒数を決める。近づかれたら驚く（124の残り）、素材集の色合わせ（128）、季節の型（129）、広いステージの負荷試験（130）。音は保留。",
+  "details": "OBSERVATION_STAGE51.md",
+  "next": "比較画面の見た目を持ち主が確認。未導入の128（素材集の色合わせ）・125（別種の蝉）、124の残り（驚きの自動きっかけ）が候補。音は再開依頼まで保留。",
   "other_items": "未着手または今回の対象外。101以降は採用未定。",
   "audio_status": "2026-10-30：持ち主の依頼で一旦保留。候補調査と再生部品（44項目確認）は保存済み。取得・試聴・採用と観察画面への接続は未実施。再開依頼まで音の取得・加工・組み込みは進めない。再開手順・素材配置パス・Claude/Codexの分担はdocs/audio/README.md。",
   "additional_features": [
@@ -148,6 +148,39 @@ window.HUB_DATA = {
      "/Users/mizumori/SemiFinal/builds/macOS/v040/SemiFinal_Observation_v040.app",
      "/Users/mizumori/SemiFinal/builds/macOS/v041/SemiFinal_Observation_v041.app"
     ]
+   },
+   {
+    "id": "landscape_expansion_v051",
+    "stages": [
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50,
+     51
+    ],
+    "backlog_items": [
+     "113",
+     "114",
+     "116",
+     "117",
+     "118",
+     "119",
+     "129",
+     "075",
+     "089",
+     "130"
+    ],
+    "status": "comparison_verified",
+    "details": "OBSERVATION_STAGE51.md",
+    "app": "/Users/mizumori/SemiFinal/builds/macOS/v051-r1/SemiFinal_Observation_v051_r1.app",
+    "audio": "deferred",
+    "scope": "元の川辺へ戻せる比較部品。小物の専用足場、積雪の衝突、種別の生態は未実装。",
+    "benchmark": "checks/stages42_51/stress.json"
    }
   ],
   "experiments": [
@@ -182,7 +215,7 @@ window.HUB_DATA = {
     "本編の目的と結末",
     "飛び方の型の数値（参考動画で確認）"
    ],
-   "next_candidate": "「動かなくなる」の採否。近づかれたら驚く。季節の型。"
+   "next_candidate": "風景と季節の比較を持ち主が確認。驚きの自動きっかけ、素材集との色合わせ、別種の蝉。"
   },
   "verification": {
    "pilot_checks": 40,
@@ -200,7 +233,7 @@ window.HUB_DATA = {
   },
   "main_integrated": true
  },
- "progress_details": "OBSERVATION_STAGE41.md",
+ "progress_details": "OBSERVATION_STAGE51.md",
  "sections": [
   {
    "key": "A",
@@ -2371,17 +2404,31 @@ window.HUB_DATA = {
    "title": "見つけた対象へ戻れるようにする",
    "done_when": "木・切り株・蝉など登録した目印を選び、観察位置へ移れる",
    "section": "H",
-   "status": "todo",
-   "status_source": "PROGRESS.json の completed・partial に無い（other_items：未着手または今回の対象外）",
-   "scope": null,
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v049：主木・切り株・川辺・ひまわりの名前付き目印と自作視点の永続保存・削除。蝉の位置を変えずカメラのみ移動。",
    "remaining": null,
    "remaining_source": null,
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
-   "records_auto": [],
-   "media": []
+   "records": [
+    "OBSERVATION_STAGE49.md",
+    "OBSERVATION_STAGE51.md"
+   ],
+   "records_auto": [
+    "OBSERVATION_STAGE49.md",
+    "OBSERVATION_STAGE51.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stages42_51__06_landmarks.jpg",
+     "m": "thumbs/m/stages42_51__06_landmarks.jpg",
+     "orig": "../development/checks/stages42_51/06_landmarks.png",
+     "anim": false,
+     "name": "06_landmarks.png"
+    }
+   ]
   },
   {
    "id": "076",
@@ -2725,17 +2772,31 @@ window.HUB_DATA = {
    "title": "読み込み中と素材欠損を扱う",
    "done_when": "起動中の状態が分かり、欠けたモデルや動作の名前を説明して止まれる／代替表示できる",
    "section": "I",
-   "status": "todo",
-   "status_source": "PROGRESS.json の completed・partial に無い（other_items：未着手または今回の対象外）",
-   "scope": null,
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v050：不足ファイルとSkeleton/Root/7動作を点検し、別スレッド読込と配置待ち表示。再試行と仮表示へ移れる。",
    "remaining": null,
    "remaining_source": null,
    "adoption": null,
    "stage": null,
    "prerequisites": [],
-   "records": [],
-   "records_auto": [],
-   "media": []
+   "records": [
+    "OBSERVATION_STAGE50.md",
+    "OBSERVATION_STAGE51.md"
+   ],
+   "records_auto": [
+    "OBSERVATION_STAGE50.md",
+    "OBSERVATION_STAGE51.md"
+   ],
+   "media": [
+    {
+     "s": "thumbs/s/stages42_51__07_loading.jpg",
+     "m": "thumbs/m/stages42_51__07_loading.jpg",
+     "orig": "../development/checks/stages42_51/07_loading.png",
+     "anim": false,
+     "name": "07_loading.png"
+    }
+   ]
   },
   {
    "id": "090",
@@ -3264,9 +3325,9 @@ window.HUB_DATA = {
    "title": "幹の接写区画を作り込む",
    "done_when": "蝉がとまる狭い範囲だけ樹皮・くぼみ・小さな苔を整え、全体を重くせず見応えを足せる",
    "section": "L",
-   "status": "unsorted",
-   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
-   "scope": null,
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v042：実際の幹の足場周囲へ局所的な苔64片と暗い薄片。原本樹皮を彫らず、近距離だけ表示。",
    "remaining": null,
    "remaining_source": null,
    "adoption": null,
@@ -3274,16 +3335,24 @@ window.HUB_DATA = {
    "prerequisites": [],
    "records": [],
    "records_auto": [],
-   "media": []
+   "media": [
+    {
+     "s": "thumbs/s/stages42_51__02_moss.jpg",
+     "m": "thumbs/m/stages42_51__02_moss.jpg",
+     "orig": "../development/checks/stages42_51/02_moss.png",
+     "anim": false,
+     "name": "02_moss.png"
+    }
+   ]
   },
   {
    "id": "114",
    "title": "雨上がりの比較版",
    "done_when": "同じ場面で濡れた土・小さな水たまり・控えめな滴を試し、乾いた夏との印象を比較できる",
    "section": "L",
-   "status": "unsorted",
-   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
-   "scope": null,
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v043：濡れ土4、水たまり3、滴6の雨上がり比較。停止時計を共有。",
    "remaining": null,
    "remaining_source": null,
    "adoption": null,
@@ -3291,7 +3360,15 @@ window.HUB_DATA = {
    "prerequisites": [],
    "records": [],
    "records_auto": [],
-   "media": []
+   "media": [
+    {
+     "s": "thumbs/s/stages42_51__02_rain.jpg",
+     "m": "thumbs/m/stages42_51__02_rain.jpg",
+     "orig": "../development/checks/stages42_51/02_rain.png",
+     "anim": false,
+     "name": "02_rain.png"
+    }
+   ]
   },
   {
    "id": "115",
@@ -3332,9 +3409,9 @@ window.HUB_DATA = {
    "title": "住宅地の縁の小区画",
    "done_when": "縁石・舗装の端・草のある根元を少量だけ作り、草原案と蝉の見え方を比べる",
    "section": "L",
-   "status": "unsorted",
-   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
-   "scope": null,
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v044：地形へ沿う舗装と縁石。舗装内の草・花を一時マスクして復元。景観用、専用足場は未追加。",
    "remaining": null,
    "remaining_source": null,
    "adoption": null,
@@ -3342,16 +3419,24 @@ window.HUB_DATA = {
    "prerequisites": [],
    "records": [],
    "records_auto": [],
-   "media": []
+   "media": [
+    {
+     "s": "thumbs/s/stages42_51__02_residential.jpg",
+     "m": "thumbs/m/stages42_51__02_residential.jpg",
+     "orig": "../development/checks/stages42_51/02_residential.png",
+     "anim": false,
+     "name": "02_residential.png"
+    }
+   ]
   },
   {
    "id": "117",
    "title": "公園の小区画",
    "done_when": "ベンチや低い柵を必要最小限置き、人を描かず人の暮らしの近さを表せるか比較する",
    "section": "L",
-   "status": "unsorted",
-   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
-   "scope": null,
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v045：自作ベンチ1脚と低い柵2本の比較区画。座面下の植物を一時マスク、元へ戻すと復元。",
    "remaining": null,
    "remaining_source": null,
    "adoption": null,
@@ -3359,16 +3444,24 @@ window.HUB_DATA = {
    "prerequisites": [],
    "records": [],
    "records_auto": [],
-   "media": []
+   "media": [
+    {
+     "s": "thumbs/s/stages42_51__02_park.jpg",
+     "m": "thumbs/m/stages42_51__02_park.jpg",
+     "orig": "../development/checks/stages42_51/02_park.png",
+     "anim": false,
+     "name": "02_park.png"
+    }
+   ]
   },
   {
    "id": "118",
    "title": "遠景の作り方を比較する",
    "done_when": "丘・木立・空の少数案を同一の前景で比べ、過去のコンセプト画像にあった海を必須にしない",
    "section": "L",
-   "status": "unsorted",
-   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
-   "scope": null,
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v046：同一前景のまま空・丘7個・木立44個を切替。衝突なし。",
    "remaining": null,
    "remaining_source": null,
    "adoption": null,
@@ -3376,16 +3469,24 @@ window.HUB_DATA = {
    "prerequisites": [],
    "records": [],
    "records_auto": [],
-   "media": []
+   "media": [
+    {
+     "s": "thumbs/s/stages42_51__03_vista_hills.jpg",
+     "m": "thumbs/m/stages42_51__03_vista_hills.jpg",
+     "orig": "../development/checks/stages42_51/03_vista_hills.png",
+     "anim": false,
+     "name": "03_vista_hills.png"
+    }
+   ]
   },
   {
    "id": "119",
    "title": "ローポリ感の強さを比較する",
    "done_when": "蝉と背景の面の細かさ・陰影を2案で揃え、蝉だけが浮いて見えない方向を探す",
    "section": "L",
-   "status": "unsorted",
-   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
-   "scope": null,
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v047：元の葉と陰影／実際の簡略葉メッシュ＋面方向5階調を同構図比較。蝉の形状・翅脈・Xを保つ。",
    "remaining": null,
    "remaining_source": null,
    "adoption": null,
@@ -3393,7 +3494,15 @@ window.HUB_DATA = {
    "prerequisites": [],
    "records": [],
    "records_auto": [],
-   "media": []
+   "media": [
+    {
+     "s": "thumbs/s/stages42_51__05_style_faceted.jpg",
+     "m": "thumbs/m/stages42_51__05_style_faceted.jpg",
+     "orig": "../development/checks/stages42_51/05_style_faceted.png",
+     "anim": false,
+     "name": "05_style_faceted.png"
+    }
+   ]
   },
   {
    "id": "120",
@@ -3704,9 +3813,9 @@ window.HUB_DATA = {
    "title": "季節の型",
    "done_when": "モデルを変えずに、葉や草の色・葉の量・雪・光を季節の数値で切り替えられる",
    "section": "M",
-   "status": "unsorted",
-   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
-   "scope": null,
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v048：春夏秋冬プロファイル。植物の色・葉の量・上向きの雪・光を比較。冬は夏の花を隠す。雪は表示のみ、生態や季節別ゲームルールは未実装。",
    "remaining": null,
    "remaining_source": null,
    "adoption": null,
@@ -3714,16 +3823,24 @@ window.HUB_DATA = {
    "prerequisites": [],
    "records": [],
    "records_auto": [],
-   "media": []
+   "media": [
+    {
+     "s": "thumbs/s/stages42_51__04_season_winter.jpg",
+     "m": "thumbs/m/stages42_51__04_season_winter.jpg",
+     "orig": "../development/checks/stages42_51/04_season_winter.png",
+     "anim": false,
+     "name": "04_season_winter.png"
+    }
+   ]
   },
   {
    "id": "130",
    "title": "広いステージの負荷試験",
    "done_when": "4倍の広さと蝉20匹の試験場面で、描画解像度・遠くの簡略化・かすみ等を入れたときの速さを測れる",
    "section": "M",
-   "status": "unsorted",
-   "status_source": "PROGRESS.json：101以降は採用未定。根拠となる記録が無いので要確認",
-   "scope": null,
+   "status": "done",
+   "status_source": "PROGRESS.json の completed",
+   "scope": "v051：独立した平面＋草の試験場面で36m四方/1匹と72m四方/20匹を実描画比較。解像度・遠景削減・かすみを4条件で計測。川辺全体の4複製は未実施。",
    "remaining": null,
    "remaining_source": null,
    "adoption": null,
@@ -3731,7 +3848,15 @@ window.HUB_DATA = {
    "prerequisites": [],
    "records": [],
    "records_auto": [],
-   "media": []
+   "media": [
+    {
+     "s": "thumbs/s/stages42_51__stress.jpg",
+     "m": "thumbs/m/stages42_51__stress.jpg",
+     "orig": "../development/checks/stages42_51/stress.png",
+     "anim": false,
+     "name": "stress.png"
+    }
+   ]
   }
  ],
  "records": [
@@ -4241,6 +4366,136 @@ window.HUB_DATA = {
     "anim": false,
     "name": "1_dead.jpg"
    }
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE42.md",
+   "name": "OBSERVATION_STAGE42.md",
+   "title": "第42段階：幹の接写の苔（v042）",
+   "label": "第42段階",
+   "image": {
+    "s": "thumbs/s/stages42_51__02_moss.jpg",
+    "m": "thumbs/m/stages42_51__02_moss.jpg",
+    "orig": "../development/checks/stages42_51/02_moss.png",
+    "anim": false,
+    "name": "02_moss.png"
+   }
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE43.md",
+   "name": "OBSERVATION_STAGE43.md",
+   "title": "第43段階：雨上がり（v043）",
+   "label": "第43段階",
+   "image": {
+    "s": "thumbs/s/stages42_51__02_rain.jpg",
+    "m": "thumbs/m/stages42_51__02_rain.jpg",
+    "orig": "../development/checks/stages42_51/02_rain.png",
+    "anim": false,
+    "name": "02_rain.png"
+   }
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE44.md",
+   "name": "OBSERVATION_STAGE44.md",
+   "title": "第44段階：住宅地の縁（v044）",
+   "label": "第44段階",
+   "image": {
+    "s": "thumbs/s/stages42_51__02_residential.jpg",
+    "m": "thumbs/m/stages42_51__02_residential.jpg",
+    "orig": "../development/checks/stages42_51/02_residential.png",
+    "anim": false,
+    "name": "02_residential.png"
+   }
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE45.md",
+   "name": "OBSERVATION_STAGE45.md",
+   "title": "第45段階：公園の小区画（v045）",
+   "label": "第45段階",
+   "image": {
+    "s": "thumbs/s/stages42_51__02_park.jpg",
+    "m": "thumbs/m/stages42_51__02_park.jpg",
+    "orig": "../development/checks/stages42_51/02_park.png",
+    "anim": false,
+    "name": "02_park.png"
+   }
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE46.md",
+   "name": "OBSERVATION_STAGE46.md",
+   "title": "第46段階：遠景の比較（v046）",
+   "label": "第46段階",
+   "image": {
+    "s": "thumbs/s/stages42_51__03_vista_hills.jpg",
+    "m": "thumbs/m/stages42_51__03_vista_hills.jpg",
+    "orig": "../development/checks/stages42_51/03_vista_hills.png",
+    "anim": false,
+    "name": "03_vista_hills.png"
+   }
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE47.md",
+   "name": "OBSERVATION_STAGE47.md",
+   "title": "第47段階：ローポリの形と陰影の比較（v047）",
+   "label": "第47段階",
+   "image": {
+    "s": "thumbs/s/stages42_51__05_style_faceted.jpg",
+    "m": "thumbs/m/stages42_51__05_style_faceted.jpg",
+    "orig": "../development/checks/stages42_51/05_style_faceted.png",
+    "anim": false,
+    "name": "05_style_faceted.png"
+   }
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE48.md",
+   "name": "OBSERVATION_STAGE48.md",
+   "title": "第48段階：季節の型（v048）",
+   "label": "第48段階",
+   "image": {
+    "s": "thumbs/s/stages42_51__04_season_winter.jpg",
+    "m": "thumbs/m/stages42_51__04_season_winter.jpg",
+    "orig": "../development/checks/stages42_51/04_season_winter.png",
+    "anim": false,
+    "name": "04_season_winter.png"
+   }
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE49.md",
+   "name": "OBSERVATION_STAGE49.md",
+   "title": "第49段階：名前付きの目印（v049）",
+   "label": "第49段階",
+   "image": {
+    "s": "thumbs/s/stages42_51__06_landmarks.jpg",
+    "m": "thumbs/m/stages42_51__06_landmarks.jpg",
+    "orig": "../development/checks/stages42_51/06_landmarks.png",
+    "anim": false,
+    "name": "06_landmarks.png"
+   }
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE50.md",
+   "name": "OBSERVATION_STAGE50.md",
+   "title": "第50段階：読み込みと素材不足の案内（v050）",
+   "label": "第50段階",
+   "image": {
+    "s": "thumbs/s/stages42_51__07_loading.jpg",
+    "m": "thumbs/m/stages42_51__07_loading.jpg",
+    "orig": "../development/checks/stages42_51/07_loading.png",
+    "anim": false,
+    "name": "07_loading.png"
+   }
+  },
+  {
+   "file": "../development/OBSERVATION_STAGE51.md",
+   "name": "OBSERVATION_STAGE51.md",
+   "title": "第42〜51段階：風景の比較・季節・目印・読み込み・広域試験（v051）",
+   "label": "第42〜51段階",
+   "image": {
+    "s": "thumbs/s/stages42_51__02_moss.jpg",
+    "m": "thumbs/m/stages42_51__02_moss.jpg",
+    "orig": "../development/checks/stages42_51/02_moss.png",
+    "anim": false,
+    "name": "02_moss.png"
+   }
   }
  ],
  "owner_turn": [
@@ -4342,9 +4597,19 @@ window.HUB_DATA = {
   }
  ],
  "git": {
-  "commit": "0eefe21",
-  "branch": "claude/stage-41-ending",
+  "commit": "256c298",
+  "branch": "codex/stages42-51",
   "recent": [
+   {
+    "date": "2026-11-02",
+    "hash": "256c298",
+    "subject": "Merge pull request #6 from mizumori-24522/claude/stage-41-ending"
+   },
+   {
+    "date": "2026-11-02",
+    "hash": "1b9ea6e",
+    "subject": "第41段階：最期の見せ方（v041）と Mac アプリ v040・v041"
+   },
    {
     "date": "2026-11-02",
     "hash": "0eefe21",
@@ -4374,16 +4639,6 @@ window.HUB_DATA = {
     "date": "2026-11-01",
     "hash": "9385a4a",
     "subject": "第38段階：夏の花（作る道具方式、川辺の観察v038）"
-   },
-   {
-    "date": "2026-11-01",
-    "hash": "2580d11",
-    "subject": "Merge pull request #3 from mizumori-24522/claude/walk-climb"
-   },
-   {
-    "date": "2026-11-01",
-    "hash": "dec1ae2",
-    "subject": "進捗画面に区分M（121〜130：動き・季節・素材の作り方）を追加し、第36・37段階を記録"
    }
   ]
  }

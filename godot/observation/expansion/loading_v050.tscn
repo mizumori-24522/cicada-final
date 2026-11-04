@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="PackedScene" path="res://observation/expansion/loading_observation.tscn" id="1"]
+[node name="LoadingObservation" instance=ExtResource("1")]
+target_scene = "res://observation/riverside_v050.tscn"

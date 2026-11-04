@@ -1,0 +1,57 @@
+{
+  "landmarks": {
+    "exit_code": 0,
+    "script_errors": 0,
+    "engine_errors": 0
+  },
+  "environment": {
+    "exit_code": 0,
+    "script_errors": 0,
+    "engine_errors": 0
+  },
+  "visual": {
+    "exit_code": 0,
+    "script_errors": 0,
+    "engine_errors": 0
+  },
+  "loading_stress": {
+    "exit_code": 0,
+    "script_errors": 0,
+    "engine_errors": 0
+  },
+  "integration": {
+    "exit_code": 0,
+    "script_errors": 0,
+    "engine_errors": 0
+  },
+  "ending_regression": {
+    "exit_code": 0,
+    "script_errors": 0,
+    "engine_errors": 0
+  },
+  "final_regression": {
+    "exit_code": 0,
+    "script_errors": 0,
+    "engine_errors": 0
+  },
+  "follow_regression": {
+    "exit_code": 0,
+    "script_errors": 0,
+    "engine_errors": 0
+  },
+  "flower_regression": {
+    "exit_code": 0,
+    "script_errors": 0,
+    "engine_errors": 0
+  },
+  "flight_regression": {
+    "exit_code": 0,
+    "script_errors": 0,
+    "engine_errors": 0
+  },
+  "walk_regression": {
+    "exit_code": 0,
+    "script_errors": 0,
+    "engine_errors": 0
+  }
+}
