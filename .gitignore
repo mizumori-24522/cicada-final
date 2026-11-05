@@ -3,3 +3,19 @@
 *.blend2
 # Godot のキャッシュ（開けば作り直される）
 godot/.godot/
+
+# Python等の再生成可能なキャッシュ
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 書き出した実行版。普段は /Users/mizumori/SemiFinal/builds/ に置く。
+*.app/
+*.pck
+/builds/
+/exports/
+/godot/builds/
+/godot/exports/
+
+# 制作原本(.blend/.glb)・必要な確認画像・素材の出典は追跡対象のまま。
+# 既にGitに入った過去の履歴は、この設定で削除・書換えしない。

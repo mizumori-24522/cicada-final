@@ -1,3 +1,6 @@
+> **ストレージ整理と容量ルール（2026-11-05）**
+> 追加worktree24個を正規のGit操作で整理し、本体のみへ。未コミット文書はmainと同一で元ブランチへ保全、固有のBlenderバックアップ2件は `/Users/mizumori/SemiFinal/maintenance/storage_2026-11-05/preserved/` へハッシュ照合して保存。旧app6世代を整理し、v051-r1・v041・v040を保持。空き容量は約20.93GB増。Git履歴・全ブランチ・元データは保持。SSD移動なし、box_free🍀/.gitは別件で未変更。[結果](docs/development/STORAGE_CLEANUP_2026-11-05.md)・[今後のルール](docs/development/STORAGE_POLICY.md)。完了時の片付けと3世代保持をAGENTS.mdへ追記。
+
 > **第42〜51段階：資料の未導入10案／川辺の観察 v051 r1（2026-11-04、Codex）**
 > 持ち主の依頼で案113・114・116・117・118・119・129・075・089・130を比較版として実装。幹の苔、雨上がり、住宅地の舗装、公園、遠景、簡略葉と陰影、四季の型、名前付き目印、読み込み入口、4倍面積・20匹の独立負荷試験。[使い方・画像・検証・制限](docs/development/OBSERVATION_STAGE51.md)。音は保留継続。
 > 起動：`/Users/mizumori/SemiFinal/builds/macOS/v051-r1/SemiFinal_Observation_v051_r1.app`。詳細→風景比較／目印。旧版と元モデルは保持。小物は景観用、雪は表示用、種別の生態は未実装。4条件のnative計測は約60fps上限で、速度改善は未実証。素材は自作で外部からの新規取得なし。新規154・既存164・書き出したPCKの実描画8項目、Macアプリ通常起動、33骨15動作を確認。試験用プロセスは終了。

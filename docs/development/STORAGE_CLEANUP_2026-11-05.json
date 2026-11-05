@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-05",
+  "worktrees_removed": 24,
+  "worktree_allocated_bytes_removed": 19263361024,
+  "builds_removed": 6,
+  "build_allocated_bytes_removed": 1633173504,
+  "filesystem_available_before_bytes": 59529355264,
+  "filesystem_available_after_bytes": 80463814656,
+  "filesystem_available_increase_bytes": 20934459392,
+  "remaining_worktrees": 1,
+  "retained_builds": [
+    "v051-r1",
+    "v041",
+    "v040"
+  ],
+  "preserved_unique_blender_backup_files": 2,
+  "stage3_backup_commit": "fd35ab0458d6847215751a5bcb360259de242fd0",
+  "all_previous_heads_exist": true,
+  "tracked_cache_or_app_files": [],
+  "box_git_modified": false,
+  "ssd_used": false,
+  "audit_folder": "/Users/mizumori/SemiFinal/maintenance/storage_2026-11-05"
+}

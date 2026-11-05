@@ -1,0 +1,41 @@
+{
+  "updated": "2026-11-05",
+  "policy": "最新版＋直前の安定版2世代＝計3世代",
+  "retained": [
+    {
+      "version": "v051-r1",
+      "role": "最新版・第42〜51段階の比較版",
+      "app": "/Users/mizumori/SemiFinal/builds/macOS/v051-r1/SemiFinal_Observation_v051_r1.app",
+      "allocated_bytes": 274452480,
+      "binary_sha256": "893b8589e957f9129646c474daac33194727f85657c61d909293d12d1b3a665e",
+      "exists_and_hash_verified": true
+    },
+    {
+      "version": "v041",
+      "role": "直前の安定版1・最期の演出",
+      "app": "/Users/mizumori/SemiFinal/builds/macOS/v041/SemiFinal_Observation_v041.app",
+      "allocated_bytes": 273715200,
+      "binary_sha256": "6e28f783fb2867bbdb2e36405bdf59d9f11fe5ec6e63ce0d84c92bff345f6535",
+      "exists_and_hash_verified": true
+    },
+    {
+      "version": "v040",
+      "role": "直前の安定版2・セミファイナル",
+      "app": "/Users/mizumori/SemiFinal/builds/macOS/v040/SemiFinal_Observation_v040.app",
+      "allocated_bytes": 273707008,
+      "binary_sha256": "1a3dfb18b0078f1d5a78ad4f75d930a54ebeb2a8570264d3015cb6e4d804a714",
+      "exists_and_hash_verified": true
+    }
+  ],
+  "special_exceptions": [],
+  "retired": [
+    "v026",
+    "v030",
+    "v030-pan",
+    "v035",
+    "v035-r1",
+    "v051"
+  ],
+  "retired_records": "/Users/mizumori/SemiFinal/maintenance/storage_2026-11-05/build_records",
+  "recovery_note": "過去のソース・Git履歴・ブランチは保持。旧実行版のパスは履歴文書として残るが、削除済みappへのリンクは現在開けない。"
+}
