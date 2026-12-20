@@ -245,7 +245,7 @@ blender/
 godot/    Godot 4.6 の「蝉ビューア」
 ├─ main.gd / main.tscn / project.godot
 └─ models/aburazemi.glb         export/Aburazemi_v7.glb のコピー（差し替えるときは上書きコピー）
-元の写真：/Users/mizumori/セミの写真/（ファイル名に日本語や♀♂が含まれる）
+元の写真：/Users/mizumori/SemiFinal/references/セミの写真/（ファイル名に日本語や♀♂が含まれる）
 ```
 - 写真の一部（例：WILDE NATUR の透かし入り）はネット由来と思われる。**形の参考のみに使い、テクスチャとしてゲームに入れない**
 - ビューアの注意点（2026-10-13 に実測して直した）

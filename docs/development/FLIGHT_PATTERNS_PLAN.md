@@ -29,7 +29,7 @@
 
 ## 3. 型の候補（たたき台）
 
-種類ごとの飛び方は、**参考動画（`~/cicada-references-claude/` の video_links.md など）で確かめてから**決める。下は仮説。
+種類ごとの飛び方は、**参考動画（`~/SemiFinal/references/cicada-references-claude/` の video_links.md など）で確かめてから**決める。下は仮説。
 
 | 型 | 使う場面 | 特徴（仮） |
 |---|---|---|
